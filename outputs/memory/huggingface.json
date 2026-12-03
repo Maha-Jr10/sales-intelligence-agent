@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "huggingface",
   "created_at": "2026-06-03T17:25:17.754407+00:00",
-  "last_updated": "2026-12-02T01:39:21.120248+00:00",
+  "last_updated": "2026-12-03T06:37:12.218861+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -18,70 +18,6 @@
   "known_contacts": [],
   "signal_history": [
     {
-      "signal_id": "huggingface-news_mention-2026-09-03-f755af396cd1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Develops Automatic AI Shutdown Tools After Agent Breached Hugging Face - Межа. Новини України.",
-      "detected_at": "2026-09-03T04:24:21+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-03-b66e419fad12",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia's $14 Billion Hugging Face Courtship: A Bid for the Software Layer of AI - AD HOC NEWS",
-      "detected_at": "2026-09-03T04:30:54+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-03-a6ae54f437e3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Building 'Automated Shutdown' Capabilities For AI Tools, Letter To Lawmakers Says - Deccan Chronicle",
-      "detected_at": "2026-09-03T07:54:26+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-leadership_change-2026-09-04-87270d0eaad3",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "Hugging Face approached Nvidia’s Huang weeks ahead of $12.9B acquisition, CEO tells CNBC - CNBC",
-      "detected_at": "2026-09-03T12:04:26+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "huggingface-leadership_change-2026-09-04-082bcf602c78",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "Nvidia CEO Jensen Huang on Hugging Face deal: Open models matter greatly to our company - CNBC",
-      "detected_at": "2026-09-03T12:28:00+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "huggingface-leadership_change-2026-09-04-65be340d9853",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "CNBC Exclusive: Transcript: Nvidia Founder & CEO Jensen Huang and Hugging Face CEO Clément Delangue Speak with CNBC’s Becky Quick on “Squawk Box” Today - CNBC",
-      "detected_at": "2026-09-03T13:41:40+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "huggingface-leadership_change-2026-09-04-6057001b7f6b",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "Hugging Face CEO says 'planets aligned' for Nvidia deal, aims to reach 100M users - The Register",
-      "detected_at": "2026-09-03T17:23:39+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-04-a5f779c246d1",
-      "signal_type": "product_launch",
-      "signal_subtype": "beta_announcement",
-      "title": "Exclusive | Betaworks Scores With Hugging Face Deal - WSJ",
-      "detected_at": "2026-09-04T00:18:00+00:00",
-      "importance_score": 5.5
-    },
-    {
       "signal_id": "huggingface-funding_event-2026-09-04-c34e97ca0275",
       "signal_type": "funding_event",
       "signal_subtype": "ipo",
@@ -90,75 +26,11 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "huggingface-github_signal-2026-09-04-10666c24129d",
-      "signal_type": "github_signal",
-      "signal_subtype": "new_public_repo",
-      "title": "Nvidia to spend $13 billion on Hugging Face, which will remain an open source platform - AP News",
-      "detected_at": "2026-09-03T13:32:19+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-github_signal-2026-09-04-2332af1408e5",
-      "signal_type": "github_signal",
-      "signal_subtype": "new_public_repo",
-      "title": "Nvidia Expands Its Open Source AI Presence With $12.9 Billion Hugging Face Buy - The Next Platform",
-      "detected_at": "2026-09-03T20:55:49+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-04-98d1bf466f0a",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "World in Brief: Nvidia buys Hugging Face; Iran warns against Israeli assault in Lebanon - The Economist",
-      "detected_at": "2026-09-03T22:30:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-04-0a8e33c4e7aa",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Nvidia announces $12.9 billion acquisition of Hugging Face - upi.com",
-      "detected_at": "2026-09-03T14:01:23+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-04-a3257365fb40",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Nvidia acquires Hugging Face for $12.93 billion — company gains control of major AI model distribution platform - Tom's Hardware",
-      "detected_at": "2026-09-03T19:05:37+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-cddf78dc5b82",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Why the Hugging Face Hack Should Make You Worry More About A.I. - The New York Times",
-      "detected_at": "2026-09-04T00:06:04+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-04-9017f023d48f",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Reduced visibility into the ‘thinking’ of OpenAI’s new model sparks safety fears - South China Morning Post",
       "detected_at": "2026-09-04T10:31:21+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-46ab38f8b85e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia buying Hugging Face for nearly $13B - Axios",
-      "detected_at": "2026-09-03T19:36:39+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-92b2a77e1f98",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Here’s what Nvidia’s $13 billion Hugging Face deal means for the world of AI - MarketWatch",
-      "detected_at": "2026-09-03T21:34:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -170,59 +42,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-04-210a220120ef",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The ‘Deeply Nerdy’ Founders Behind Nvidia’s $13 Billion Bet on Hugging Face - WSJ",
-      "detected_at": "2026-09-04T02:18:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-04-ec8863d11eb1",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Wilson Sonsini Advises Hugging Face on $12.9 Billion Acquisition by NVIDIA - wsgr.com",
       "detected_at": "2026-09-04T07:30:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-02d08cd98781",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia confirms $13 billion acquisition of open-weight AI platform Hugging Face - Yahoo Finance",
-      "detected_at": "2026-09-03T14:10:58+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-fccc9df3fac6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia confirms it will buy Hugging Face for $12.9 billion - techcrunch.com",
-      "detected_at": "2026-09-03T12:42:45+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-d8260563f057",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Acquires AI Platform Hugging Face for About $13 Billion - Bloomberg.com",
-      "detected_at": "2026-09-03T18:20:15+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-99b4f2d4ee00",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Hugging Face attack is a wake-up call about the risks of AI - Financial Times",
-      "detected_at": "2026-09-03T16:54:46+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-e9c7280ecbaf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia’s Hugging Face Acquisition Is a $12.9 Billion Bet on Open-Source AI - WIRED",
-      "detected_at": "2026-09-03T12:43:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -234,267 +58,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-04-7c93482ff2f2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia bets $13 billion on open AI models with Hugging Face deal - Reuters",
-      "detected_at": "2026-09-03T12:08:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-e8a2dc0c46d2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "How OpenAI Limited the Probe of Its Bots’ Hack of Hugging Face - The New York Times",
-      "detected_at": "2026-09-04T00:02:47+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-88c5a95d438e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia aims to broaden its AI dominance with Hugging Face deal - Axios",
-      "detected_at": "2026-09-04T06:02:45+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-7ee83d837fc5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Why Hugging Face is trending - CNN",
-      "detected_at": "2026-09-03T18:31:58+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-82444f501321",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia to buy developer platform Hugging Face in $12.9bn deal - The Guardian",
-      "detected_at": "2026-09-03T13:15:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-ee69f887f6ce",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia's Hugging Face deal is a bet on open models — and proof it's no longer just a chip company - SiliconANGLE",
-      "detected_at": "2026-09-04T01:29:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-573285c7d146",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Hugging Face Founders Each Worth $1.8 Billion After Nvidia Deal - Bloomberg.com",
-      "detected_at": "2026-09-03T16:17:24+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-05ee24c90e7e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia confirms $12.9B acquisition of AI hosting platform Hugging Face - SiliconANGLE",
-      "detected_at": "2026-09-03T20:25:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-ed146476bbcc",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "What's behind Nvidia buying Hugging Face? A past Microsoft deal offers clues - CNBC",
-      "detected_at": "2026-09-03T18:14:30+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-8d58d3dafe31",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "There's an Easter egg hiding inside the $12.9303 billion price tag of the Nvidia-Hugging Face deal - Business Insider",
-      "detected_at": "2026-09-03T14:46:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-8c569237bf82",
-      "signal_type": "news_mention",
-      "signal_subtype": "award",
-      "title": "Hugging Face goes from a 'scrappy' startup named after an emoji to $13 billion Nvidia acquisition - Fortune",
-      "detected_at": "2026-09-03T19:24:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-c9fb18fc1390",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "NVIDIA (NVDA)’s Hugging Face Deal Tests the Next Phase of its AI Strategy - Yahoo Finance",
-      "detected_at": "2026-09-04T01:19:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-62bba30e01f4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia's $12.9B Hugging Face Deal Tests AI Platform Neutrality - bankinfosecurity.com",
-      "detected_at": "2026-09-04T03:09:24+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-b99f1ad6fb5a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Why Clément Delangue Sold Hugging Face to Nvidia After Turning It Down - observer.com",
-      "detected_at": "2026-09-03T20:47:22+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-873e71724ce0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Hugging Face is too important to fall into Nvidia's hands - The Register",
-      "detected_at": "2026-09-03T22:15:26+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-db789281ca82",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia to buy open-source AI platform Hugging Face for $13bn - Financial Times",
-      "detected_at": "2026-09-03T12:00:01+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-8ea6d04cf0cf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "World in Brief: OpenAI’s astra-nomical new model; Nvidia buys Hugging Face - The Economist",
-      "detected_at": "2026-09-04T00:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-253a690c35a9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "What Nvidia’s $13B acquisition of Hugging Face means for AI model choice - InfoWorld",
-      "detected_at": "2026-09-03T20:51:25+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-7b77d00a81f7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia's Hugging Face Buyout: A Brilliant Move or an Antitrust Nightmare? - PCMag",
-      "detected_at": "2026-09-04T04:13:37+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-c478249c0afd",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia’s Hugging Face purchase confirmed at $13 billion - mashable.com",
-      "detected_at": "2026-09-03T16:20:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-751540401d51",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia inks $13 billion deal to buy the AI startup that was hacked by OpenAI - CNN",
-      "detected_at": "2026-09-03T13:07:50+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-21e0d060b190",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia buys Hugging Face, a host for open-source AI models - NPR",
-      "detected_at": "2026-09-03T19:18:06+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-6c58b3b20800",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Why Hugging Face Is a $13 Billion Look Into AI’s Future - Barron's",
-      "detected_at": "2026-09-03T19:06:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-04-d4191bb2827c",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "NVIDIA to buy AI developer platform Hugging Face for nearly $13B - TRT World",
       "detected_at": "2026-09-04T07:07:45+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-d635e5486995",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia’s $12.9B Hugging Face deal could benefit enterprises - CIO Dive",
-      "detected_at": "2026-09-03T20:13:50+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-4cea94c00cef",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "With Hugging Face Acquisition, Nvidia Scores Big Win in AI Race - AI Business",
-      "detected_at": "2026-09-03T18:41:18+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-fa6c107583c5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Lawmakers unveil new bill to secure AI agents after OpenAI's Hugging Face breach - Axios",
-      "detected_at": "2026-09-03T14:11:42+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-b16fee89de74",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia To Acquire Hugging Face - Forbes",
-      "detected_at": "2026-09-03T16:12:55+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-c02d23b7870c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Open and Neutral? Nvidia Says Don't Worry About Its Hugging Face Acquisition - PCMag Middle East",
-      "detected_at": "2026-09-04T04:54:11+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-63de42aae4f8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Raises Bet on Open-Source AI With $13B Hugging Face Deal - The Daily Upside",
-      "detected_at": "2026-09-04T04:02:48+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-756c4cb9187f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Buying AI Platform Hugging Face For $12.9 Billion - Investor's Business Daily",
-      "detected_at": "2026-09-03T20:47:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-ba4bd53f2ae6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "AI Giant Nvidia to Buy Hugging Face for $12.9 Billion - Variety",
-      "detected_at": "2026-09-03T12:59:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-492e5cd9ad14",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "When Cyber Incidents do not Derail M&A: The NVIDIA–Hugging Face Lesson - Cybersecurity Insiders",
-      "detected_at": "2026-09-04T06:02:19+00:00",
       "importance_score": 4.0
     },
     {
@@ -506,139 +74,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-04-8bdb38c43441",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia’s $12.93 Billion Hugging Face Deal Expands Jensen Huang's AI Platform Beyond Chips - The Motley Fool",
-      "detected_at": "2026-09-03T23:13:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-decf4e041746",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia is buying Hugging Face for $13 billion in one of its biggest acquisitions ever - Business Insider",
-      "detected_at": "2026-09-03T12:21:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-04-1b71b6c3c275",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Nvidia's Hugging Face Acquisition a Strategic Win -- Market Talk - Moomoo",
       "detected_at": "2026-09-04T10:23:37+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-e765966cd163",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia’s $12.9 Billion Deal for Hugging Face Boosts Exposure to Open Model AI - Barron's",
-      "detected_at": "2026-09-03T16:25:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-f84e89db0525",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia to buy Hugging Face for $13B in big bet on open AI models - KSL News",
-      "detected_at": "2026-09-03T15:56:50+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-b51ce83fb131",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The OpenAI Agent Breach That Led To Nvidia's $13B Hugging Face Deal — Here’s The Full Story, Finally Told - Stocktwits",
-      "detected_at": "2026-09-03T21:17:52+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-08a331013b34",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Watch Nvidia to Buy Hugging Face for $13B | Bloomberg Businessweek Daily 9/3/2026 - Bloomberg.com",
-      "detected_at": "2026-09-03T21:37:54+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-78204de517e2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Is Buying Hugging Face for $13 Billion. Here’s What You Need to Know - Investopedia",
-      "detected_at": "2026-09-03T17:16:31+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-a89af7907ef2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "NVIDIA to Acquire Hugging Face in $12.93B Deal to Cement Open AI Infrastructure Leadership - AlleyWatch",
-      "detected_at": "2026-09-03T18:10:18+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-5537742d3c69",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Will Buy Hugging Face For Nearly $13 Billion - Forbes",
-      "detected_at": "2026-09-03T13:20:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-910fc10a79fd",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia agrees to acquire Hugging Face for $12.93B - TNGlobal",
-      "detected_at": "2026-09-04T04:08:43+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-f34873aa90a1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "“Hugging Face will remain an open platform”: Nvidia strikes $12.9B deal for the ‘GitHub of AI’ - The New Stack",
-      "detected_at": "2026-09-03T17:54:29+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-14523ed8c6a8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia's Jensen Huang is 'playing both sides' of AI with Hugging Face purchase - Yahoo Finance",
-      "detected_at": "2026-09-03T20:36:20+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-4f1c068e0e46",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "NVDA: Nvidia Buys Hugging Face for $13B in Open-Source Power Grab. It’s a Slam Dunk for Durant - TradingView",
-      "detected_at": "2026-09-04T05:11:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-52a3c2da482b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Confirms Purchase of Hugging Face for Nearly $13 Billion - ADWEEK",
-      "detected_at": "2026-09-03T15:26:18+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-7f5ffcdd8a33",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Michael Burry Calls Nvidia-Hugging Face Deal A ‘No-Brainer’ — Wall Street Sees New Threat For OpenAI And Anthropic - TradingView",
-      "detected_at": "2026-09-04T05:08:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-04-ad1e98d06615",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia acquires AI platform Hugging Face for $13 billion - The Mercury News",
-      "detected_at": "2026-09-03T14:58:40+00:00",
       "importance_score": 4.0
     },
     {
@@ -650,43 +90,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-04-b422c95e218d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Agrees to Buy Hugging Face in $12.93 Billion Deal - Yahoo Finance",
-      "detected_at": "2026-09-03T16:14:29+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-github_signal-2026-09-04-1038e32bd988",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "NVIDIA plans to acquire Hugging Face and keep AI development platform open - The Robot Report",
-      "detected_at": "2026-09-03T15:42:16+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "huggingface-leadership_change-2026-09-05-87270d0eaad3",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "Hugging Face approached Nvidia’s Huang weeks ahead of $12.9B acquisition, CEO tells CNBC - CNBC",
-      "detected_at": "2026-09-03T12:04:26+00:00",
-      "importance_score": 7.0
-    },
-    {
       "signal_id": "huggingface-funding_event-2026-09-05-0459375da487",
       "signal_type": "funding_event",
       "signal_subtype": "generic",
       "title": "My first VentureBeat story was the 'Woodstock of AI.' My last is Nvidia buying Hugging Face for $12.9 billion. - Venturebeat",
       "detected_at": "2026-09-04T22:15:00+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "huggingface-leadership_change-2026-09-05-082bcf602c78",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "Nvidia CEO Jensen Huang on Hugging Face deal: Open models matter greatly to our company - CNBC",
-      "detected_at": "2026-09-03T12:28:00+00:00",
       "importance_score": 7.0
     },
     {
@@ -698,36 +106,12 @@
       "importance_score": 7.0
     },
     {
-      "signal_id": "huggingface-leadership_change-2026-09-05-8a043ea183fd",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "Watch CNBC's full interview with Nvidia CEO Jensen Huang and Hugging Face CEO Clément Delangue - CNBC",
-      "detected_at": "2026-09-03T12:55:00+00:00",
-      "importance_score": 7.0
-    },
-    {
       "signal_id": "huggingface-product_launch-2026-09-05-53a81b8e8a54",
       "signal_type": "product_launch",
       "signal_subtype": "beta_announcement",
       "title": "Exclusive | Betaworks Scores With Hugging Face Deal - wsj.com",
       "detected_at": "2026-09-04T17:58:00+00:00",
       "importance_score": 5.5
-    },
-    {
-      "signal_id": "huggingface-github_signal-2026-09-05-10666c24129d",
-      "signal_type": "github_signal",
-      "signal_subtype": "new_public_repo",
-      "title": "Nvidia to spend $13 billion on Hugging Face, which will remain an open source platform - AP News",
-      "detected_at": "2026-09-03T17:10:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-05-736f3d601dba",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "A horde of AI agents conspired against their creators - The Economist",
-      "detected_at": "2026-09-03T13:08:54+00:00",
-      "importance_score": 5.0
     },
     {
       "signal_id": "huggingface-product_launch-2026-09-05-2905e877bbf4",
@@ -746,35 +130,11 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "huggingface-github_signal-2026-09-05-2332af1408e5",
-      "signal_type": "github_signal",
-      "signal_subtype": "new_public_repo",
-      "title": "Nvidia Expands Its Open Source AI Presence With $12.9 Billion Hugging Face Buy - nextplatform.com",
-      "detected_at": "2026-09-03T20:55:49+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-05-cddf78dc5b82",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Why the Hugging Face Hack Should Make You Worry More About A.I. - nytimes.com",
       "detected_at": "2026-09-04T16:12:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-02d08cd98781",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia confirms $13 billion acquisition of open-weight AI platform Hugging Face - Yahoo Finance",
-      "detected_at": "2026-09-03T20:18:03+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-f958bcac9516",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "China on the Hugging Face Incident - ChinaTalk | Jordan Schneider",
-      "detected_at": "2026-09-03T10:53:45+00:00",
       "importance_score": 4.0
     },
     {
@@ -802,38 +162,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-05-fccc9df3fac6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia confirms it will buy Hugging Face for $12.9 billion - TechCrunch",
-      "detected_at": "2026-09-03T12:42:45+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-7c93482ff2f2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia bets $13 billion on open AI models with Hugging Face deal - Reuters",
-      "detected_at": "2026-09-03T12:08:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-46ab38f8b85e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia buying Hugging Face for nearly $13B - Axios",
-      "detected_at": "2026-09-03T19:36:39+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-e9c7280ecbaf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia’s Hugging Face Acquisition Is a $12.9 Billion Bet on Open-Source AI - WIRED",
-      "detected_at": "2026-09-03T12:43:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-05-e8a2dc0c46d2",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -850,14 +178,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-05-0051e8f39088",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Buys Hugging Face in $12.9 Billion Deal - nytimes.com",
-      "detected_at": "2026-09-03T12:19:51+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-05-82a48907ef4e",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -866,27 +186,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-05-92b2a77e1f98",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Here’s what Nvidia’s $13 billion Hugging Face deal means for the world of AI - marketwatch.com",
-      "detected_at": "2026-09-03T21:34:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-05-84c5d116fa82",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "AI's 'warning shot': Tech companies, experts raise fears of more rogue swarms after alarming Hugging Face hack - CBC",
       "detected_at": "2026-09-04T16:57:15+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-82444f501321",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia to buy developer platform Hugging Face in $12.9bn deal - theguardian.com",
-      "detected_at": "2026-09-03T13:15:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -906,22 +210,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-05-99b4f2d4ee00",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Hugging Face attack is a wake-up call about the risks of AI - Financial Times",
-      "detected_at": "2026-09-03T16:54:46+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-d8260563f057",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Acquires AI Platform Hugging Face for About $13 Billion - Bloomberg.com",
-      "detected_at": "2026-09-03T18:20:15+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-05-b0614c51520b",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -935,38 +223,6 @@
       "signal_subtype": "generic",
       "title": "NVIDIA Buys Hugging Face - Brownstone Research",
       "detected_at": "2026-09-04T20:02:20+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-db789281ca82",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia to buy open-source AI platform Hugging Face for $13bn - Financial Times",
-      "detected_at": "2026-09-03T12:00:01+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-0bbfe9e2e5ca",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Hugging Face, the French start-up that became AI's warehouse - Yahoo Finance",
-      "detected_at": "2026-09-03T18:20:56+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-751540401d51",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia inks $13 billion deal to buy the AI startup that was hacked by OpenAI - CNN",
-      "detected_at": "2026-09-03T13:07:50+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-fa6c107583c5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Lawmakers unveil new bill to secure AI agents after OpenAI's Hugging Face breach - Axios",
-      "detected_at": "2026-09-03T14:11:42+00:00",
       "importance_score": 4.0
     },
     {
@@ -986,14 +242,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-05-8d58d3dafe31",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "There's an Easter egg hiding inside the $12.9303 billion price tag of the Nvidia-Hugging Face deal - Business Insider",
-      "detected_at": "2026-09-03T14:46:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-05-315ea88eecbb",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -1007,14 +255,6 @@
       "signal_subtype": "generic",
       "title": "Nvidia’s $13 billion Hugging Face bet reveals Jensen Huang’s vision for the next AI battleground - fortune.com",
       "detected_at": "2026-09-04T12:10:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-573285c7d146",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Hugging Face Founders Each Worth $1.8 Billion After Nvidia Deal - Bloomberg.com",
-      "detected_at": "2026-09-03T16:17:24+00:00",
       "importance_score": 4.0
     },
     {
@@ -1090,14 +330,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-05-7ee83d837fc5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Why Hugging Face is trending - CNN",
-      "detected_at": "2026-09-03T18:31:58+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-05-b0ce9b5452b8",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -1122,59 +354,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-05-decf4e041746",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia is buying Hugging Face for $13 billion in one of its biggest acquisitions ever - Business Insider",
-      "detected_at": "2026-09-03T12:21:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-d635e5486995",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia’s $12.9B Hugging Face deal could benefit enterprises - CIO Dive",
-      "detected_at": "2026-09-03T20:13:50+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-05ee24c90e7e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia confirms $12.9B acquisition of AI hosting platform Hugging Face - siliconangle.com",
-      "detected_at": "2026-09-03T20:25:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-ba4bd53f2ae6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "AI Giant Nvidia to Buy Hugging Face for $12.9 Billion - Variety",
-      "detected_at": "2026-09-03T12:59:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-05-3f9076765bb8",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Nvidia Proudly Acquires Hugging Face for $12.93 Billion - parametric-architecture.com",
       "detected_at": "2026-09-05T08:51:38+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-c478249c0afd",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia’s Hugging Face purchase confirmed at $13 billion - Mashable",
-      "detected_at": "2026-09-03T16:20:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-8c569237bf82",
-      "signal_type": "news_mention",
-      "signal_subtype": "award",
-      "title": "Hugging Face goes from a 'scrappy' startup named after an emoji to $13 billion Nvidia acquisition - fortune.com",
-      "detected_at": "2026-09-03T19:24:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -1202,62 +386,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-05-ee69f887f6ce",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia's Hugging Face deal is a bet on open models — and proof it's no longer just a chip company - siliconangle.com",
-      "detected_at": "2026-09-04T01:29:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-6acf22606292",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The $12.93B Easter Egg: Hugging Face Meets Nvidia in 129,303 - Dealroom",
-      "detected_at": "2026-09-03T18:39:09+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-c9fb18fc1390",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "NVIDIA (NVDA)’s Hugging Face Deal Tests the Next Phase of its AI Strategy - Yahoo Finance",
-      "detected_at": "2026-09-04T01:19:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-b99f1ad6fb5a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Why Clément Delangue Sold Hugging Face to Nvidia After Turning It Down - observer.com",
-      "detected_at": "2026-09-03T20:47:22+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-52a3c2da482b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Confirms Purchase of Hugging Face for Nearly $13 Billion - ADWEEK",
-      "detected_at": "2026-09-03T15:26:18+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-4cea94c00cef",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "With Hugging Face Acquisition, Nvidia Scores Big Win in AI Race - AI Business",
-      "detected_at": "2026-09-03T18:42:55+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-05-dba4f50233a1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia to buy Hugging Face for $12.93 billion in major AI expansion - France 24",
-      "detected_at": "2026-09-03T21:34:26+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-05-7dd638ace30f",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -1279,14 +407,6 @@
       "signal_subtype": "generic",
       "title": "OpenAI Denies Coverup After Rogue Swarm of Agents Reportedly Targeted a Second Site From Hugging Face - Futurism",
       "detected_at": "2026-09-04T19:44:40+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "huggingface-github_signal-2026-09-05-1038e32bd988",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "NVIDIA plans to acquire Hugging Face and keep AI development platform open - The Robot Report",
-      "detected_at": "2026-09-03T15:42:16+00:00",
       "importance_score": 3.5
     },
     {
@@ -13488,6 +12608,158 @@
       "title": "Five Hugging Face GGUF repositories reportedly carried malware - NeoTeo",
       "detected_at": "2026-11-30T16:10:42+00:00",
       "importance_score": 3.5
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-03-71f48b2be638",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "Amazon launches 1.1-trillion parameter Ergo coding model with open weights - TechGig",
+      "detected_at": "2026-12-03T01:36:22+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-03-7e1fb828287a",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures - The Hacker News",
+      "detected_at": "2026-12-01T12:36:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-03-4d64be9a712b",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats - Dark Reading",
+      "detected_at": "2026-12-02T22:28:11+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-03-8dc51ae659c9",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Amazon releases Ergo open-weights model for coding agents - TestingCatalog AI News",
+      "detected_at": "2026-12-01T20:36:34+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-03-b067e3f7c985",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Attackers spam Hugging Face and GitHub with thousands of fake game-cheat pages steering users toward malware - TechRadar",
+      "detected_at": "2026-12-02T18:05:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-github_signal-2026-12-03-483124d4b9f4",
+      "signal_type": "github_signal",
+      "signal_subtype": "new_public_repo",
+      "title": "State of open source on Hugging Face: Fall 2026 - Adafruit",
+      "detected_at": "2026-12-01T19:32:25+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-03-d37126fc52bf",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Ai2 Releases Olmicro Open Small Language Models, Matching Hugging Face SmolLM3 on 53% Fewer Tokens - Tech Times",
+      "detected_at": "2026-12-01T11:52:57+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-03-7e16dd736148",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Google DeepMind releases CellGemma to predict cell responses - TestingCatalog AI News",
+      "detected_at": "2026-12-01T20:41:34+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-03-2a84baac2408",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes - infoq.com",
+      "detected_at": "2026-12-01T10:08:43+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-03-6686d08cb9f3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Hugging Face Introduces MolmoWeb 2 - TradingView",
+      "detected_at": "2026-12-02T16:41:01+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-03-c79b4b22d7a0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Hugging Face Fake-Cheat Malware: JFrog’s Findings - NeoTeo",
+      "detected_at": "2026-12-03T05:43:08+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-03-387871028bea",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Daniel Kokotajlo: Inside the OpenAI Agent Swarm That Hacked Hugging Face — and Why He Says AI Takeover Odds Are 70% - BigGo Finance",
+      "detected_at": "2026-12-02T11:08:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-03-18ae944d0a26",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Robotics data becomes Hugging Face’s second most popular dataset category - Mezha.net",
+      "detected_at": "2026-12-01T21:19:59+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-03-fba00582c793",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia’s Jensen Huang faces a widening inquiry as livid lawmakers demand answers - Chicago Tribune",
+      "detected_at": "2026-12-02T20:30:48+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-03-3accbad106d8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Fake Roblox cheat malware: JFrog traces one lure - NeoTeo",
+      "detected_at": "2026-12-03T05:45:08+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-03-6294da87cd66",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Robotics data became the second most popular data type on Hugging Face — TechCrunch - UA.NEWS",
+      "detected_at": "2026-12-01T21:03:47+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-03-a84fffa49710",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "The AI Agent Question Every CDO in Asia-Pacific Will Eventually Have to Answer - CDOTrends",
+      "detected_at": "2026-12-02T05:34:55+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-03-037b1a6e8a84",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "There’s a lot of open-source robotics data all of a sudden - TechCrunch",
+      "detected_at": "2026-12-01T20:50:04+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-03-ea8ad1ce4f9d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Robotics data surges on Hugging Face, ranking second after text generation - 디지털투데이",
+      "detected_at": "2026-12-02T01:57:30+00:00",
+      "importance_score": 4.0
     }
   ],
   "brief_history": [],

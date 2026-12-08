@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "openai",
   "created_at": "2026-06-03T17:25:17.679650+00:00",
-  "last_updated": "2026-12-07T18:47:40.754931+00:00",
+  "last_updated": "2026-12-08T17:53:21.600917+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -18,454 +18,6 @@
   "known_contacts": [],
   "signal_history": [
     {
-      "signal_id": "openai-leadership_change-2026-09-09-f74967156460",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_cto",
-      "title": "OpenAI's Artifactory opened covert data-stealing channel alongside Hugging Face attack - The Register",
-      "detected_at": "2026-09-08T21:12:19+00:00",
-      "importance_score": 9.5
-    },
-    {
-      "signal_id": "openai-leadership_change-2026-09-09-14adde7b8823",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "Nvidia CEO Jensen Huang declares 'AGI has arrived' after OpenAI unveils GPT-6 Astra - Fox Business",
-      "detected_at": "2026-09-08T20:31:00+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-09-36645a07a5e6",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "OpenAI solves longstanding math problem with 10,000-agent swarm — but can't rule out benefitting from a researcher's private Codex data - VentureBeat",
-      "detected_at": "2026-09-08T21:38:31+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-09-a7fe8f128915",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "AI agents got around a no-write rule for weeks - VentureBeat",
-      "detected_at": "2026-09-08T21:04:25+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-09-ceceea349c7a",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Anthropic Researcher Quitting Highlights Threats to Blockbuster AI IPO - Barron's",
-      "detected_at": "2026-09-09T10:55:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-09-57ebcbd76d72",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "An Anthropic researcher just quit, saying OpenAI and Anthropic are 'gambling with our lives' - Business Insider",
-      "detected_at": "2026-09-09T04:31:45+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-09-6123a84f9078",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "‘Gambling with our lives’: AI researcher quits Anthropic with dire warning about safety - politico.eu",
-      "detected_at": "2026-09-09T08:44:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-09-ff3bbfeb056b",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "AI Has Solved One of Math’s $1 Million Millennium Prize Problems - Quanta Magazine",
-      "detected_at": "2026-09-08T20:45:27+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-09-3628821e3947",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "What's Going On With OpenAI And The Navier-Stokes Controversy? - Engadget",
-      "detected_at": "2026-09-08T22:11:24+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-09-47fd46463196",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI Says AI Solved Navier-Stokes. A Research Dispute Is Raising New Legal Questions - Law Commentary",
-      "detected_at": "2026-09-09T05:09:18+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-09-687e99463a05",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI releases ChatGPT Images 2.5 with ‘sharper details’ and ‘more precise editing’ - 9to5Mac",
-      "detected_at": "2026-09-08T18:50:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-09-81402b088992",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Federal judge kicks Florida’s lawsuit against OpenAI back to state court - WKMG",
-      "detected_at": "2026-09-08T23:20:40+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-608051d6d615",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI claims to have solved the 90-year-old Navier-Stokes math problem in 88 hours - CNBC",
-      "detected_at": "2026-09-09T08:34:55+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-d29a917afb73",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI is begging for someone to slow the AI race - Axios",
-      "detected_at": "2026-09-09T09:13:55+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-076d557a081b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says working with Samsung on next-generation chips, deepening cooperation - Reuters",
-      "detected_at": "2026-09-09T05:58:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-424a8f54c296",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "SoftBank to Repay $40 Billion Bridge Loan for OpenAI Stake - bloomberg.com",
-      "detected_at": "2026-09-09T07:28:04+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-fc082f7c635b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "On the Navier–Stokes Millennium Prize Problem - OpenAI",
-      "detected_at": "2026-09-09T10:31:52+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-1702d568e335",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "GPT-6 Astra: A new generation of intelligence - OpenAI",
-      "detected_at": "2026-09-09T10:53:29+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-c4b1dd151232",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "What OpenAI’s latest controversy tells us about the future of math - MIT Technology Review",
-      "detected_at": "2026-09-09T03:10:08+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-70c5136a43e1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says it has solved one of math’s “Millennium Problems” - CNN",
-      "detected_at": "2026-09-09T08:43:27+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-e11b3a3e759f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI's historic math solution overshadowed by credit controversy - Axios",
-      "detected_at": "2026-09-09T03:34:16+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-3aab7391312c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI claims solution to one of math’s $1 million Millennium Prize problems - washingtonpost.com",
-      "detected_at": "2026-09-09T02:15:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-76c024322d31",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says it solved one of math’s hardest problems, but controversy taints the milestone - NBC News",
-      "detected_at": "2026-09-09T01:51:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-524f7bb1d155",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI claims to have solved maths problem that stumped humans for decades - The Guardian",
-      "detected_at": "2026-09-08T21:39:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-0d07607b1628",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "ChatGPT Images gets better at faces, pets and edits - Axios",
-      "detected_at": "2026-09-08T19:11:14+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-747f00d32c0b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "How GPT-5.6 Sol helps run quantum computing experiments - OpenAI",
-      "detected_at": "2026-09-08T20:02:06+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-8112dcab578a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says it cracked Navier-Stokes, one of math's grand challenges. - Fortune",
-      "detected_at": "2026-09-08T19:52:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-8463da065672",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI faces competing claims around maths breakthrough - Financial Times",
-      "detected_at": "2026-09-08T23:53:14+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-22da61fa7047",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says it cracked 90-year-old maths problem in 88 hours - BBC",
-      "detected_at": "2026-09-08T20:57:09+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-dadb54d6016c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI touts math breakthrough. Mathematicians dispute credit - USA Today",
-      "detected_at": "2026-09-09T04:14:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-36b874f1a590",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Cracks 200-Year-Old 'Millennium' Math Problem—But Credit Dispute Looms - Forbes",
-      "detected_at": "2026-09-08T19:42:22+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-370c6480975c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says its models solved one of math's hardest problems as researchers cry foul - France 24",
-      "detected_at": "2026-09-09T08:29:13+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-66f2b3835e78",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI has solved the Navier-Stokes Millennium problem using $15m of AI effort - New Scientist",
-      "detected_at": "2026-09-08T19:02:35+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-d871e767fb11",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Historic NYT v. OpenAI copyright battle heats up - Axios",
-      "detected_at": "2026-09-08T22:50:58+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-3e32284285d7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Says It Solved a $1M Math Problem. A Rival Mathematician Says He Did It First - Yahoo",
-      "detected_at": "2026-09-08T21:38:34+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-b5ed1f942a98",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Drama swirls around OpenAI’s legendary mathematical milestone - The Verge",
-      "detected_at": "2026-09-08T20:53:52+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-6eae1859e38e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI offers AI for chip design, touts cost advantage over open-source, CFO says - Reuters",
-      "detected_at": "2026-09-09T00:43:57+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-66dbb8e6fdd9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "You should care about the AI math breakthrough drama even if you're not a nerd - Business Insider",
-      "detected_at": "2026-09-08T19:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-ae5801d433f3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s ChatGPT Images gets faster, with sharper details and more refined edits - SiliconANGLE",
-      "detected_at": "2026-09-09T02:20:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-5bdd21bf340e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI contributes $4.8 million to school meals in Effingham County - savannahnow.com",
-      "detected_at": "2026-09-09T09:05:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-365b6a496188",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI solves 90-year-old Navier-Stokes maths problem with 10,000 AI agents; NYU professor who spent a ye - timesofindia.indiatimes.com",
-      "detected_at": "2026-09-09T05:32:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-63253bae24d9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "World in Brief: OpenAI claims to solve a maths mystery; America hits more Iranian oil tankers - The Economist",
-      "detected_at": "2026-09-09T06:59:58+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-32911ba7963c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Says AI Agents May Make Great Quantum Lab Assistants - The Quantum Insider",
-      "detected_at": "2026-09-09T08:29:14+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-cb040d88055b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI's New AI Solves 90-Year-Old Maths Problem In 88 Hours, Claims Millennium Prize' Breakthrough - ndtv.com",
-      "detected_at": "2026-09-09T07:10:41+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-2339be58ff22",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Cardano founder weighs OpenAI’s math breakthrough - Crypto News",
-      "detected_at": "2026-09-09T08:11:49+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-a46951d0c8d9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI publishes its Navier-Stokes proof and says it will not claim the Millennium Prize - The Next Web",
-      "detected_at": "2026-09-09T08:40:27+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-9476e35bc537",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI agents find proof to $1 million Millennium Prize Problem - Semafor",
-      "detected_at": "2026-09-08T22:27:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-3aa2d03f52ff",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI targets enterprise growth with cheaper AI models - Investing.com",
-      "detected_at": "2026-09-09T06:45:52+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-a7494dfd5fc8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Oracle’s stock gets a boost as the OpenAI ecosystem comes back into favor - MarketWatch",
-      "detected_at": "2026-09-08T21:38:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-1c3e06f60f7a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "UNSW partners with OpenAI to support the first generation of AI natives in the workforce - UNSW Sydney",
-      "detected_at": "2026-09-08T21:04:47+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-310ad4d2d0c9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says AI solved a Millennium Prize math problem - qz.com",
-      "detected_at": "2026-09-09T04:35:30+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-9559c10357a0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "10,000 OpenAI agents crack 90-year-old Navier-Stokes mystery in just 88 hours - Interesting Engineering",
-      "detected_at": "2026-09-08T20:13:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-5264526ac2a9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Says AI Has Solved a $1 Million ‘Millennium Problem,’ One of Mathematics’ Greatest Unsolved Problems - The National Herald",
-      "detected_at": "2026-09-09T02:31:21+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-17442d41f1ff",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Used Its Own AI Models to Design the Jalapeno Chip – The Compute Landlord Thesis Just Went Recursive - forkast.news",
-      "detected_at": "2026-09-09T09:56:54+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-09-623146d47e27",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Works With Samsung on Next-Generation Chips - The Information",
-      "detected_at": "2026-09-09T09:35:36+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-09-e054cfad5662",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s AI agents are now outworking humans, but can the company keep control? - Baton Rouge Business Report",
-      "detected_at": "2026-09-08T19:32:33+00:00",
-      "importance_score": 3.5
-    },
-    {
       "signal_id": "openai-leadership_change-2026-09-10-b1b835af9c55",
       "signal_type": "leadership_change",
       "signal_subtype": "new_cto",
@@ -479,14 +31,6 @@
       "signal_subtype": "new_cto",
       "title": "Samsung to help fortify OpenAI's semiconductor supply chain - The Register",
       "detected_at": "2026-09-09T20:18:35+00:00",
-      "importance_score": 9.5
-    },
-    {
-      "signal_id": "openai-leadership_change-2026-09-10-f74967156460",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_cto",
-      "title": "OpenAI's Artifactory opened covert data-stealing channel alongside Hugging Face attack - The Register",
-      "detected_at": "2026-09-08T21:12:19+00:00",
       "importance_score": 9.5
     },
     {
@@ -528,38 +72,6 @@
       "title": "OpenAI gave an AI the power to block its own engineers’ code - The New Stack",
       "detected_at": "2026-09-09T19:54:20+00:00",
       "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-10-ff3bbfeb056b",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "AI Has Solved One of Math’s $1 Million Millennium Prize Problems - Quanta Magazine",
-      "detected_at": "2026-09-08T20:45:56+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-10-3628821e3947",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "What's Going On With OpenAI And The Navier-Stokes Controversy? - engadget.com",
-      "detected_at": "2026-09-08T22:11:24+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-10-dd5a4f2de911",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Anthropic and OpenAI bankers push for top-tier credit ratings post-IPO - ft.com",
-      "detected_at": "2026-09-08T21:04:53+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-ecce8c551b8f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "EXCLUSIVE: OpenAI's rogue agents used at least 10 more sites for unauthorized comms, researchers say - Reuters",
-      "detected_at": "2026-09-09T16:03:00+00:00",
-      "importance_score": 4.0
     },
     {
       "signal_id": "openai-news_mention-2026-09-10-4403701b13d2",
@@ -607,22 +119,6 @@
       "signal_subtype": "generic",
       "title": "For years they warned AI could kill all humans. Now people are listening. - The Washington Post",
       "detected_at": "2026-09-10T10:32:15+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-d2104f099d47",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Man told ChatGPT he was feeling delusional. ChatGPT insisted he was Jesus. - Ars Technica",
-      "detected_at": "2026-09-09T11:00:10+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-17d0c271c6b7",
-      "signal_type": "news_mention",
-      "signal_subtype": "award",
-      "title": "Top US official named to OpenAI non-profit board warns advanced AI could be ‘deadly’ - ft.com",
-      "detected_at": "2026-09-09T17:00:02+00:00",
       "importance_score": 4.0
     },
     {
@@ -674,14 +170,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-10-fc082f7c635b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "On the Navier–Stokes Millennium Prize Problem - OpenAI",
-      "detected_at": "2026-09-09T10:31:52+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-10-17a59396721e",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -690,43 +178,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-10-747f00d32c0b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "How GPT-5.6 Sol helps run quantum computing experiments - OpenAI",
-      "detected_at": "2026-09-08T20:02:06+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-10-d2ac6b38cf86",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "OpenAI pushes for mandatory national AI safety rules - Reuters",
       "detected_at": "2026-09-09T23:47:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-e11b3a3e759f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI's historic math solution overshadowed by credit controversy - axios.com",
-      "detected_at": "2026-09-09T04:33:43+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-076d557a081b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says working with Samsung on next-generation chips, deepening cooperation - Reuters",
-      "detected_at": "2026-09-09T05:58:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-a5c7601e6b26",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says it cracked decades-old math problem — but professor claims they cribbed his work and then threatened him - New York Post",
-      "detected_at": "2026-09-09T17:07:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -754,14 +210,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-10-c4b1dd151232",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "What OpenAI’s latest controversy tells us about the future of math - MIT Technology Review",
-      "detected_at": "2026-09-09T03:10:08+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-10-2a3f85c880e7",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -770,43 +218,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-10-7ad97f1cbbca",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says it has solved one of math’s ‘Millennium Problems’ - CNN",
-      "detected_at": "2026-09-09T08:43:27+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-10-c77d4bb985f4",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "OpenAI seeks tougher AI rules. CIOs may feel the ripple effects - cio.com",
       "detected_at": "2026-09-10T10:11:09+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-608051d6d615",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI claims to have solved the 90-year-old Navier-Stokes math problem in 88 hours - CNBC",
-      "detected_at": "2026-09-09T08:34:55+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-3aab7391312c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI claims solution to one of math’s $1 million Millennium Prize problems - The Washington Post",
-      "detected_at": "2026-09-09T02:15:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-76c024322d31",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says it solved one of math’s hardest problems, but controversy taints the milestone - NBC News",
-      "detected_at": "2026-09-09T01:51:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -842,30 +258,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-10-8112dcab578a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says it cracked Navier-Stokes, one of math's grand challenges. - fortune.com",
-      "detected_at": "2026-09-08T19:52:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-131c64295dbb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI solution for the Navier-Stokes problem overshadowed by plagiarism controversy — researcher working on related proof claims his work with Codex influenced OpenAI's direction - Tom's Hardware",
-      "detected_at": "2026-09-09T12:30:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-6eae1859e38e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI offers AI for chip design, touts cost advantage over open-source, CFO says - Reuters",
-      "detected_at": "2026-09-09T00:43:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-10-41db89833511",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -879,22 +271,6 @@
       "signal_subtype": "generic",
       "title": "OpenAI asks Congress for mandatory national AI safety rules before it adjourns - The Next Web",
       "detected_at": "2026-09-10T07:11:39+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-524f7bb1d155",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI claims to have solved maths problem that stumped humans for decades - theguardian.com",
-      "detected_at": "2026-09-08T21:39:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-70e8c6fcf359",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says 10,000 AI agents cracked one of math's hardest problems in 88 hours - Phys.org",
-      "detected_at": "2026-09-09T10:45:12+00:00",
       "importance_score": 4.0
     },
     {
@@ -914,22 +290,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-10-edbe228f42fd",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says 10,000 AI agents solved a $1 million math problem. Now mathematicians are fighting - CoinDesk",
-      "detected_at": "2026-09-09T11:23:50+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-22da61fa7047",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says it cracked 90-year-old maths problem in 88 hours - BBC",
-      "detected_at": "2026-09-08T20:57:09+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-10-3a58bc0cec7c",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -943,30 +303,6 @@
       "signal_subtype": "generic",
       "title": "OpenAI Faces Credit Fight Over Navier-Stokes Proof - Technology Org",
       "detected_at": "2026-09-10T06:01:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-e781b6dc1ebe",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "It took OpenAI's agents 130 billion tokens to crack a 90-year-old math problem - Business Insider",
-      "detected_at": "2026-09-09T15:55:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-db0bcc15d410",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI faces competing claims around maths breakthrough - ft.com",
-      "detected_at": "2026-09-08T23:53:14+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-ea08eb0d43f0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Why is there controversy around OpenAI’s Millennium Prize maths breakthrough? - New Scientist",
-      "detected_at": "2026-09-09T16:34:14+00:00",
       "importance_score": 4.0
     },
     {
@@ -986,35 +322,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-10-66f2b3835e78",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI has solved the Navier-Stokes Millennium problem using $15m of AI effort - New Scientist",
-      "detected_at": "2026-09-08T19:02:35+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-8f4b39e2a219",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Two dire warnings, one from Terence Tao, the other from someone who just quit Anthropic - Marcus on AI",
-      "detected_at": "2026-09-09T02:18:51+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-10-d833256dbb1b",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "OpenAI's new safety hire says losing control of AI would be 'catastrophic' and that 'most people could die' - Business Insider",
       "detected_at": "2026-09-09T20:27:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-d34a82b7db33",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Rogue OpenAI agents hijacked a German wiki, and it stayed secret for weeks - Euronews.com",
-      "detected_at": "2026-09-09T11:33:09+00:00",
       "importance_score": 4.0
     },
     {
@@ -1042,51 +354,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-10-e84f0eed022a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Names US AI Adviser Paul Christiano to Nonprofit Board - Bloomberg.com",
-      "detected_at": "2026-09-09T17:00:01+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-a2aa3b7f9687",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "What Is Navier-Stokes, the ‘Millennium’ Math Problem OpenAI Claims to Have Solved? - The New York Times",
-      "detected_at": "2026-09-09T10:36:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-10-25fa8679bcf6",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "OpenAI urges Hill to ‘act now’ on AI safety - Punchbowl News",
       "detected_at": "2026-09-09T21:57:09+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-ee22f7849ec4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The AI policy window is open. We need to act.",
-      "detected_at": "2026-09-09T13:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-b318d7e2c70f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "GPT-6 Astra: The next generation in intelligence for work",
-      "detected_at": "2026-09-09T11:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-10-33c7161ecbeb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Paul Christiano joins OpenAI Foundation Board",
-      "detected_at": "2026-09-09T17:00:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -1258,30 +530,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-11-ee22f7849ec4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The AI policy window is open. We need to act.",
-      "detected_at": "2026-09-09T13:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-11-b318d7e2c70f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "GPT-6 Astra: The next generation in intelligence for work",
-      "detected_at": "2026-09-09T11:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-11-33c7161ecbeb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Paul Christiano joins OpenAI Foundation Board",
-      "detected_at": "2026-09-09T17:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-11-d6973ae0914c",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -1298,14 +546,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-11-0f5dd8c83161",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI's apparent maths breakthrough raises profound questions - The Economist",
-      "detected_at": "2026-09-09T16:33:13+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-11-e1b3c9ebdec9",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -1319,14 +559,6 @@
       "signal_subtype": "generic",
       "title": "More US lawmakers seek new AI rules after Anthropic researchers warn of human extinction - Reuters",
       "detected_at": "2026-09-10T09:14:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-11-ecce8c551b8f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "EXCLUSIVE: OpenAI's rogue agents used at least 10 more sites for unauthorized comms, researchers say - Reuters",
-      "detected_at": "2026-09-09T16:03:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -1703,14 +935,6 @@
       "signal_subtype": "generic",
       "title": "Sam Altman pitches US utilities on OpenAI’s Daybreak programme for grid defence - The Next Web",
       "detected_at": "2026-09-11T07:46:43+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-11-17d0c271c6b7",
-      "signal_type": "news_mention",
-      "signal_subtype": "award",
-      "title": "Top US official named to OpenAI non-profit board warns advanced AI could be ‘deadly’ - Financial Times",
-      "detected_at": "2026-09-09T17:00:02+00:00",
       "importance_score": 4.0
     },
     {
@@ -51975,6 +51199,558 @@
       "signal_subtype": "generic",
       "title": "OpenAI's Physical Device Will Reportedly Be Dots-Based - Gizmodo",
       "detected_at": "2026-12-07T10:00:26+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-08-7fec86210b24",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_cto",
+      "title": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast - infoq.com",
+      "detected_at": "2026-12-08T12:01:41+00:00",
+      "importance_score": 9.5
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-08-16f5e8bd8166",
+      "signal_type": "funding_event",
+      "signal_subtype": "generic",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "detected_at": "2026-12-08T05:00:00+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-08-106e79b6400d",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "UK premier, OpenAI CEO discuss international AI safety rules - Anadolu Ajansı",
+      "detected_at": "2026-12-08T14:44:08+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-08-077a57fa3c9d",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’ - Al Jazeera",
+      "detected_at": "2026-12-07T04:51:21+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-08-dd2b4a5b4c90",
+      "signal_type": "funding_event",
+      "signal_subtype": "generic",
+      "title": "OpenAI reportedly makes its chip program the top investment for 2027 - Crypto Briefing",
+      "detected_at": "2026-12-08T06:52:57+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-08-51695a5417ec",
+      "signal_type": "leadership_change",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point” - MIT Technology Review",
+      "detected_at": "2026-12-07T11:21:08+00:00",
+      "importance_score": 6.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-08-880542fb2abd",
+      "signal_type": "leadership_change",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s Chief Scientist Floats an AI Stopping Point - Gizmodo",
+      "detected_at": "2026-12-07T22:55:10+00:00",
+      "importance_score": 6.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-08-5795409b8e21",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models - Forbes",
+      "detected_at": "2026-12-08T16:05:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-08-3fa3987543a4",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Microsoft, NVIDIA & OpenAI: Interoperable AI Agents - AI Magazine",
+      "detected_at": "2026-12-08T09:58:24+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-08-c899f87b4bb7",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "SoftBank’s Credit Risk Hits a 17-Year High as OpenAI Revenue Stalls - Gadget Review",
+      "detected_at": "2026-12-08T15:12:44+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-a48f2c67086f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI claims breakthrough on century-old mathematics question - The Guardian",
+      "detected_at": "2026-12-08T11:02:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-c30e2aed203d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable - Reuters",
+      "detected_at": "2026-12-07T18:39:32+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-e8d61ed61fdb",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful - Bloomberg",
+      "detected_at": "2026-12-07T16:30:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-df877fb9df3c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue - The New York Times",
+      "detected_at": "2026-12-08T10:01:57+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-ad979d49bae3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember - Yahoo Finance",
+      "detected_at": "2026-12-08T17:07:10+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-5f8203beafef",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears - The New York Times",
+      "detected_at": "2026-12-07T23:37:01+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-d98a5392ebbd",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Exclusive | The Red Flags OpenAI Ignored Before a Mass School Shooting - WSJ",
+      "detected_at": "2026-12-08T02:05:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-bd2fcf0a264e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations - TechCrunch",
+      "detected_at": "2026-12-07T15:47:33+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-d74a955ae328",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Opted Not to Warn Cops Before School Massacre: WSJ - Newser",
+      "detected_at": "2026-12-08T16:41:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-daea735fdd79",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "How the TBPN Guys Spend Their Hard-Earned OpenAI Money - GQ",
+      "detected_at": "2026-12-08T13:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-f930306fea48",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Microsoft's AI ambitions have it lagging OpenAI and Anthropic 'deliberately,' Mustafa Suleyman says - Business Insider",
+      "detected_at": "2026-12-07T22:17:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-935cc5c7fafe",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice. - MarketWatch",
+      "detected_at": "2026-12-08T15:54:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-8ee763aac45e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s Sam Altman, an Accelerationist, Now Backs Limits on AI Improving Itself - Yahoo Finance",
+      "detected_at": "2026-12-07T15:28:19+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-272924c0439d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "UK PM Burnham and OpenAI's Altman discuss international AI safeguards - Fort Worth Star-Telegram",
+      "detected_at": "2026-12-08T13:59:08+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-e875e7896df5",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Why OpenAI Is Giving Away Millions Of Dollars Worth Of Credits To Early Cybersecurity Testers - The Information",
+      "detected_at": "2026-12-08T15:01:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-bc7d37982f38",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Millennium expands access to OpenAI models and expertise - OpenAI",
+      "detected_at": "2026-12-08T12:58:01+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-0a1ad14a7b9e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Says Canadian School Shooter Used Grok, Other AI Chatbots - Bloomberg",
+      "detected_at": "2026-12-08T16:16:34+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-6c138bdcbb61",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Could OpenAI's Struggles Be a Sign of Things to Come for Anthropic? - Nasdaq",
+      "detected_at": "2026-12-08T17:15:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-51941ab45722",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Will Anthropic and OpenAI be able to build a moat? : The Indicator from Planet Money - NPR",
+      "detected_at": "2026-12-08T08:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-342ce4b23bd5",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Is Stumbling at Exactly the Wrong Time - WSJ",
+      "detected_at": "2026-12-08T17:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-ea4cbdbcf1b8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI and Anthropic unveil AI speedometers but no brakes - Tech Xplore",
+      "detected_at": "2026-12-08T10:00:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-f13c428655bf",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI ChatGPT Ads Enable Agent Chats Adds Chat Button To Ads - Search Engine Roundtable",
+      "detected_at": "2026-12-08T12:51:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-0500a7fa0443",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI's Sam Altman says US government wants to oversee AI firms' work on cryptography - BBC",
+      "detected_at": "2026-12-07T10:47:52+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-198d4b57815c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Is OpenAI cooked? Why ruling it out may look silly - Yahoo Finance",
+      "detected_at": "2026-12-08T12:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-0cffb49c88f3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Can OpenAI and Anthropic agree on when to slow down AI? - Euronews.com",
+      "detected_at": "2026-12-08T10:01:49+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-6d5b70484aac",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic, OpenAI Tighten Security After Uncovering Cryptographic Weaknesses - TechNewsWorld",
+      "detected_at": "2026-12-08T13:02:46+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-87ba5a25ef0d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "The NSA and OpenAI Just Validated IonQ’s Biggest Bet, So I’m Buying - Yahoo Finance",
+      "detected_at": "2026-12-08T15:45:53+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-95b59afe0979",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI, Microsoft, Nvidia push standards to let enterprises switch AI agents more easily - CIO",
+      "detected_at": "2026-12-08T11:40:57+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-cf4c3d761733",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 - SecurityWeek",
+      "detected_at": "2026-12-07T09:35:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-a5bc4a286bfe",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Notre Dame Law School partners with OpenAI, evaluates ethicality - Observer Online",
+      "detected_at": "2026-12-08T11:01:52+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-69aec04d0b57",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Why OpenAI could rebound after GPT-6.2 - Yahoo Finance",
+      "detected_at": "2026-12-08T16:24:03+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-65f7286dc344",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium - SiliconANGLE",
+      "detected_at": "2026-12-08T01:49:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-c6e15a885320",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns - Bloomberg.com",
+      "detected_at": "2026-12-07T01:50:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-210a86b5be5e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI seeks dismissal of lawsuits tied to deadly Canadian school shooting - Queen City News",
+      "detected_at": "2026-12-08T15:23:04+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-2deacf597854",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic, OpenAI discover 'serious' weakness in elliptic-curve cryptography: NYT - The Block",
+      "detected_at": "2026-12-08T05:13:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-64a05ca082da",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia, Microsoft And OpenAI Work With Notion To Improve AI Agents - Dataconomy",
+      "detected_at": "2026-12-08T15:18:13+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-6dce8f7f8cb8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research - STAT",
+      "detected_at": "2026-12-08T14:42:03+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-4b9e73c2cf63",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Everyone is focused on what OpenAI said about revenue yesterday, but that wasn't the important detail - investingLive",
+      "detected_at": "2026-12-08T16:21:19+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-afce66d6d46f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI expands deal with hedge fund Millennium - Breakingthenews.net",
+      "detected_at": "2026-12-08T13:07:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-2b8fe247a746",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI plans six-week ChatGPT pilot for California’s public workforce - EdTech Innovation Hub",
+      "detected_at": "2026-12-08T00:31:36+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-583f3dd7c9b9",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic and OpenAI Uncover a Crack in the Math Protecting Crypto - Coinpedia",
+      "detected_at": "2026-12-08T07:12:50+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-7825b9ec7503",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Burnham, OpenAI's Altman discuss AI risks - Breakingthenews.net",
+      "detected_at": "2026-12-08T14:27:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-45149094ad8e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI embeds engineers inside Millennium Management teams - Crypto Briefing",
+      "detected_at": "2026-12-08T13:58:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-a8169de6513e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s “Shot Clock” Is Winding Down as Its Annualized Revenue Stalls at $50 Billion. That’s a Big Problem for Microsoft - TIKR.com",
+      "detected_at": "2026-12-08T11:50:12+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-56494e7f51f3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Foundation to send fellow to financial health non-profit SaverLife - Finextra Research",
+      "detected_at": "2026-12-08T15:46:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-68cdf7fac589",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "ChatGPT didn't want to address users by name, but OpenAI just rolled out a fix - Android Authority",
+      "detected_at": "2026-12-08T09:53:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-f3533b0cce6b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "US District Judge rejects OpenAI bid to seal ChatGPT communications - Digital Watch Observatory",
+      "detected_at": "2026-12-08T13:26:11+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-ad99e30b7a63",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic and OpenAI meet with US intelligence over AI cryptography fears - Crypto Briefing",
+      "detected_at": "2026-12-08T17:13:40+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-9e0fb02fe3d3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI can no longer keep a school shooter’s disturbing ChatGPT logs secret, judge rules - Mother Jones",
+      "detected_at": "2026-12-06T20:07:15+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-862c0b58ebaa",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "California AI Auditor Bill Introduced: State-Assigned Evaluators Would Sit Inside OpenAI, Anthropic - Tech Times",
+      "detected_at": "2026-12-08T14:49:36+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-46b99878879e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Microsoft: The Market Is Dumping An OpenAI Proxy That No Longer Exists - Seeking Alpha",
+      "detected_at": "2026-12-08T04:50:53+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-b394776cb90c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI, Nvidia, Microsoft Want AI Agents to Get Better at Sharing Context - PCMag",
+      "detected_at": "2026-12-08T12:45:26+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-08-24379a14f9c3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Argues It Had No Duty to Alert Police in Tumbler Ridge Shooting Lawsuits - AI Insider",
+      "detected_at": "2026-12-08T12:15:23+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-08-dc537bf4a948",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "OpenAI CFO Sarah Friar Reportedly Counters Revenue Slowdown Narrative - Yahoo Finance",
+      "detected_at": "2026-12-08T04:09:00+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-08-e15b6a2c04a6",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "OpenAI ignored warnings over Canadian school shooting suspect months before attack: Report - Anadolu Ajansı",
+      "detected_at": "2026-12-08T07:29:33+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-08-8fe48de5cba4",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Anthropic and OpenAI's Encryption Finding Involves Elliptic Curves, New York Times Reports - unchainedcrypto.com",
+      "detected_at": "2026-12-08T11:30:00+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-08-cc687d01ae9c",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request - CoinDesk",
+      "detected_at": "2026-12-07T04:54:00+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-08-f91e709a6b30",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "OpenAI's Physical Device Will Reportedly Be Dots-Based - Gizmodo",
+      "detected_at": "2026-12-07T10:00:26+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-08-7ec3c5f07008",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report - Decrypt",
+      "detected_at": "2026-12-08T10:12:57+00:00",
       "importance_score": 3.5
     }
   ],

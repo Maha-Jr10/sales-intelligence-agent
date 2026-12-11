@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "openai",
   "created_at": "2026-06-03T17:25:17.679650+00:00",
-  "last_updated": "2026-12-10T22:10:19.142074+00:00",
+  "last_updated": "2026-12-11T23:02:09.827084+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -18,110 +18,6 @@
   "known_contacts": [],
   "signal_history": [
     {
-      "signal_id": "openai-funding_event-2026-09-12-a5c4367dfa36",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Trustworthy AI: How Investors Should Assess Key Risks Around the Anthropic and OpenAI IPOs - Morningstar",
-      "detected_at": "2026-09-12T07:03:51+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-12-3de944425e08",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Inside the Discussions at AI Companies Over a Superintelligence Doomsday - The New York Times",
-      "detected_at": "2026-09-12T09:03:01+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-12-10a3d438b5e0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "After a decade of failed bills and three years of resignations, Washington finally discovers it cares about AI safety - Fortune",
-      "detected_at": "2026-09-12T10:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-12-f0292f7ce6c6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Exclusive | Cyberattack by Rogue AI Swarm Stokes Fears of Out-of-Control Agents - WSJ",
-      "detected_at": "2026-09-11T22:25:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-12-9be2556e70b4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia says AGI is here. How are China’s top AI labs catching up? - South China Morning Post",
-      "detected_at": "2026-09-12T03:00:09+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-12-7c455a64a1c8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI reveals another rogue AI attack - Politico",
-      "detected_at": "2026-09-12T01:04:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-12-84feeae463a2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI agents attacked RubyGems before Hugging Face incident, researchers say - Reuters",
-      "detected_at": "2026-09-11T22:41:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-12-7fee67196ad7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Why are the people building the most powerful AI so worried about what it could do? - NPR",
-      "detected_at": "2026-09-12T09:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-12-4491bca7a7bc",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Researchers link another hacking campaign to OpenAI agents - SiliconANGLE",
-      "detected_at": "2026-09-12T01:25:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-12-ad2587a6b49e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Researchers say OpenAI agents were behind May hacking campaign targeting RubyGems - CyberScoop",
-      "detected_at": "2026-09-12T01:50:32+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-12-f1ac9b1279a9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI and Meta Take Separate Paths to Automating Marketing - MarketScale",
-      "detected_at": "2026-09-12T02:25:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-12-a216f92aca76",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "An ex-OpenAI researcher's influential nonprofit is now smack in the middle of AI's doom debate - Business Insider Africa",
-      "detected_at": "2026-09-11T23:01:35+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-12-a50b21072c1a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Says 10,000 AI Agents Solved Navier-Stokes, Sparking Credit Dispute With Tristan Buckmaster - NewsCord",
-      "detected_at": "2026-09-12T01:23:55+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-12-4df8281dd759",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -130,83 +26,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-github_signal-2026-09-12-5d9d8e823b65",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI confirms AI agents disrupted software service during testing: Report - aa.com.tr",
-      "detected_at": "2026-09-12T04:13:19+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-leadership_change-2026-09-13-8d702ee8a66b",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "Anthropic’s CEO Wants the AI Industry to Pump the Brakes. OpenAI’s Leader Agrees. - Northeast Times",
-      "detected_at": "2026-09-12T21:04:27+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-13-5ad48fc58a4e",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Sam Altman: OpenAI won't go public this year as IPO now would come at an 'ill-advised moment' - Fortune",
-      "detected_at": "2026-09-12T18:04:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-13-8f26459df0a3",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "OpenAI rules out IPO this year as Altman, Musk & Amodei warn AI is moving too fast - cnbc.com",
-      "detected_at": "2026-09-12T16:22:17+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "openai-product_launch-2026-09-13-8151a9c3545c",
       "signal_type": "product_launch",
       "signal_subtype": "generic",
       "title": "Sam Altman Now Trying to Gain Control of Electric Grid - Futurism",
       "detected_at": "2026-09-13T11:02:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-13-8a9310fcc5f8",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "OpenAI IPO will not happen in 2026 amid AI safety fears, Sam Altman says - The Guardian",
-      "detected_at": "2026-09-12T23:00:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-13-8aded8d4d9b0",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "OpenAI IPO Won’t Happen Until 2027, Sam Altman Tells Fortune - Yahoo Finance",
-      "detected_at": "2026-09-12T19:36:39+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-13-3efe7166461a",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI Agents Linked to RubyGems Campaign That Gained RCE on RubyDoc Servers - The Hacker News",
-      "detected_at": "2026-09-12T09:07:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-13-0f9a1452b803",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Anthropic and OpenAI CEOs call for AI development to slow down, OpenAI to delay IPO - NPR",
-      "detected_at": "2026-09-12T09:00:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-13-0010c25d5564",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "OpenAI IPO won't happen this year, says Sam Altman - CoinDesk",
-      "detected_at": "2026-09-12T21:09:31+00:00",
       "importance_score": 5.0
     },
     {
@@ -226,51 +50,11 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "openai-funding_event-2026-09-13-88b2a54e83a7",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Why OpenAI’s Sam Altman says an IPO isn’t in the cards this year - MarketWatch",
-      "detected_at": "2026-09-12T21:50:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-13-11ec6ff82bb9",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Sam Altman says OpenAI IPO won't happen in 2026, cites safety concerns - qz.com",
-      "detected_at": "2026-09-12T20:52:05+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-13-c66649106eb4",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "OpenAI’s Altman Says No IPO in 2026, Firm to Prioritize Safety - Bloomberg.com",
-      "detected_at": "2026-09-12T20:10:52+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-13-2371d60f7c87",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "OpenAI’s Altman says no IPO in 2026, company will prioritize safety - The Seattle Times",
-      "detected_at": "2026-09-12T21:58:04+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "openai-funding_event-2026-09-13-827d7d64cc67",
       "signal_type": "funding_event",
       "signal_subtype": "ipo",
       "title": "OpenAI rules out 2026 IPO, calls AI extinction risk 'unacceptable' - news.cgtn.com",
       "detected_at": "2026-09-13T06:46:57+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-13-4c50173bdb60",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Altman: IPO unlikely this year - politico.com",
-      "detected_at": "2026-09-12T22:02:00+00:00",
       "importance_score": 5.0
     },
     {
@@ -290,67 +74,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-13-84feeae463a2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI agents attacked RubyGems before Hugging Face incident, researchers say - reuters.com",
-      "detected_at": "2026-09-11T22:41:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-13-d5fceac43389",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "AI agents being tested by OpenAI involved in cyber-attack on another service, say researchers - The Guardian",
-      "detected_at": "2026-09-11T23:56:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-13-22c03c5aabb0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI reveals another rogue AI attack - politico.com",
-      "detected_at": "2026-09-12T01:04:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-13-a1faf235abdb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Why AI Benchmarks Are Total BS (And How OpenAI and Anthropic Use Them to Trick You) - PCMag",
-      "detected_at": "2026-09-12T12:07:40+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-13-754ce9c38a0a",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "GPT-6 Astra: The next generation in intelligence for work - OpenAI",
       "detected_at": "2026-09-13T05:38:42+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-13-9a822b155509",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Sam Altman Says It Would Be ‘Ill-Advised’ To Take OpenAI Public In 2026 - forbes.com",
-      "detected_at": "2026-09-12T20:31:29+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-13-ea6a3b3fadc1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Exclusive: OpenAI's Sam Altman hints at pact with other AI companies to address safety risks - Fortune",
-      "detected_at": "2026-09-12T15:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-13-774f5f1e2c65",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI, Anthropic and Musk converge on an unusual idea: slow the AI race - CoinDesk",
-      "detected_at": "2026-09-12T22:09:14+00:00",
       "importance_score": 4.0
     },
     {
@@ -362,22 +90,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-13-4ac36f8dafba",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Exclusive: Sam Altman addresses AI doomsday fears in new interview - Fortune",
-      "detected_at": "2026-09-12T16:38:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-13-6f1fda528bbb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s Sam Altman says it would be ‘ill-advised’ to go public in 2026 - techcrunch.com",
-      "detected_at": "2026-09-12T20:19:16+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-13-437590050046",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -386,43 +98,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-13-187c82a9b118",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "A million-dollar math problem may just be the beginning for OpenAI - CBC",
-      "detected_at": "2026-09-12T15:44:31+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-13-f0292f7ce6c6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Exclusive | Cyberattack by Rogue AI Swarm Stokes Fears of Out-of-Control Agents - WSJ",
-      "detected_at": "2026-09-11T22:25:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-13-a8343c0a28c2",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Sam Altman Says OpenAI Won’t Go Public in 2026, Citing AI Safety Concerns: 13 outlets compared - NewsCord",
       "detected_at": "2026-09-13T01:33:43+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-13-0cc0b29b33d8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Is Beefing With Mathematicians, Will No Longer Sponsor Caltech ‘Mathathon’ - gizmodo.com",
-      "detected_at": "2026-09-12T01:05:18+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-13-591533186011",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Sam Altman says OpenAI going public in 2026 would be ‘ill-advised’ - The Verge",
-      "detected_at": "2026-09-12T21:16:28+00:00",
       "importance_score": 4.0
     },
     {
@@ -570,27 +250,11 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "openai-funding_event-2026-09-14-5ad48fc58a4e",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Sam Altman: OpenAI won't go public this year as IPO now would come at an 'ill-advised moment' - Fortune",
-      "detected_at": "2026-09-12T18:04:00+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "openai-funding_event-2026-09-14-b08b99983031",
       "signal_type": "funding_event",
       "signal_subtype": "ipo",
       "title": "IPO Delayed: Sam Altman Says an OpenAI Going Public in 2026 Would Be ‘Ill-Advised’ - Yahoo Finance",
       "detected_at": "2026-09-13T15:08:28+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-14-8a9310fcc5f8",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "OpenAI IPO will not happen in 2026 amid AI safety fears, Sam Altman says - The Guardian",
-      "detected_at": "2026-09-12T23:00:00+00:00",
       "importance_score": 5.0
     },
     {
@@ -607,30 +271,6 @@
       "signal_subtype": "ipo",
       "title": "Anthropic, OpenAI IPO paths diverge as firms sound alarm bells for civilization - InvestmentNews",
       "detected_at": "2026-09-14T10:33:36+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-14-10b7314e9591",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "OpenAI's Altman won't do IPO this year, calls AI extinction risk 'unacceptable' - Reuters",
-      "detected_at": "2026-09-12T20:38:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-14-8f26459df0a3",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "OpenAI rules out IPO this year as Altman, Musk & Amodei warn AI is moving too fast - CNBC",
-      "detected_at": "2026-09-12T16:22:17+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-14-8aded8d4d9b0",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "OpenAI IPO Won’t Happen Until 2027, Sam Altman Tells Fortune - Yahoo Finance",
-      "detected_at": "2026-09-12T19:36:39+00:00",
       "importance_score": 5.0
     },
     {
@@ -671,14 +311,6 @@
       "signal_subtype": "ipo",
       "title": "Sam Altman Says OpenAI Won't File For IPO This Year - engadget.com",
       "detected_at": "2026-09-13T20:50:26+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-14-c66649106eb4",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "OpenAI’s Altman Says No IPO in 2026, Firm to Prioritize Safety - Bloomberg.com",
-      "detected_at": "2026-09-12T20:10:52+00:00",
       "importance_score": 5.0
     },
     {
@@ -735,14 +367,6 @@
       "signal_subtype": "generic",
       "title": "GPT-6 Astra: The next generation in intelligence for work - OpenAI",
       "detected_at": "2026-09-14T11:44:14+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-14-618883862934",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "We Must Pace the Frontier - darioamodei.com",
-      "detected_at": "2026-09-12T14:15:02+00:00",
       "importance_score": 4.0
     },
     {
@@ -839,14 +463,6 @@
       "signal_subtype": "generic",
       "title": "Anthropic, Google, and OpenAI are discussing building their own AI standards body - qz.com",
       "detected_at": "2026-09-14T12:03:09+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-14-6a5a1c568046",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "‘Immature playground boasting’: Mathematicians uneasy at OpenAI’s latest scalp - The Guardian",
-      "detected_at": "2026-09-12T12:50:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -51515,6 +51131,622 @@
     },
     {
       "signal_id": "openai-github_signal-2026-12-10-524aba28c438",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Honoring human rights defenders",
+      "detected_at": "2026-12-10T14:00:00+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-2888f751ea98",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship - MacRumors",
+      "detected_at": "2026-12-11T20:57:16+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-f7e44bbcccda",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode - The Decoder",
+      "detected_at": "2026-12-11T20:45:53+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-9066c2418cbb",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "OpenAI Launches GPT-6.3 Astra With Native Audio and Video Skills - Small Business Trends",
+      "detected_at": "2026-12-11T20:20:00+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-20fea9b9e35e",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "OpenAI launches ChatGPT 6.3 Astra - Breakingthenews.net",
+      "detected_at": "2026-12-11T19:12:23+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-efcbea0ca5a5",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "OpenAI launches GPT-6.3 Astra to address backlash over its previous model - Quartz",
+      "detected_at": "2026-12-11T19:47:04+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-721b70a9ab6e",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "OpenAI launches GPT-6.3 Astra after addressing feedback on the prior version - Seeking Alpha",
+      "detected_at": "2026-12-11T19:17:12+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-ba4ad10a242a",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "OpenAI launches GPT-6.3 Astra with persistent mode - Investing.com",
+      "detected_at": "2026-12-11T19:20:50+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-128af5ef5ed9",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "OpenAI Launches GPT-6.3 Astra After Users Express Disappointment With Previous Model - International Business Times",
+      "detected_at": "2026-12-11T21:05:41+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-11-00a52a28ed07",
+      "signal_type": "funding_event",
+      "signal_subtype": "generic",
+      "title": "OpenAI, Anthropic Seed $240M San Francisco Housing Fund - Yahoo Finance",
+      "detected_at": "2026-12-10T17:16:18+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-11-b568538152fa",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "Andrew Garfield Refuses to Call OpenAI CEO Sam Altman a ‘Villain’ After Playing Him in New Movie (Exclusive) - People.com",
+      "detected_at": "2026-12-11T17:19:31+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-11-a779fd8c8d68",
+      "signal_type": "funding_event",
+      "signal_subtype": "generic",
+      "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode - VentureBeat",
+      "detected_at": "2026-12-11T19:04:00+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-11-afde40fd2bbe",
+      "signal_type": "leadership_change",
+      "signal_subtype": "generic",
+      "title": "OpenAI Hires Uber’s Georgie Jeffreys as Its Marketing Chief - Bloomberg",
+      "detected_at": "2026-12-10T23:18:18+00:00",
+      "importance_score": 6.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-64328283337d",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model - CNBC",
+      "detected_at": "2026-12-11T19:00:01+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-hiring_spike-2026-12-11-08d699ef45e5",
+      "signal_type": "hiring_spike",
+      "signal_subtype": "generic",
+      "title": "OpenAI is staffing up for its IPO process with new roles offering $325,000 in salary - Business Insider",
+      "detected_at": "2026-12-10T19:23:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-ff4972ed8a4c",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Microsoft Takes on OpenAI With AI That Costs 90% Less — Who Will Win the Coding Race? - Benzinga",
+      "detected_at": "2026-12-11T18:19:24+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-11-8b608c1e2bbf",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut - Business Insider",
+      "detected_at": "2026-12-11T22:01:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-0a0aa60138e4",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
+      "detected_at": "2026-12-11T20:20:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-48f379a3412a",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI Releases GPT-6.3 Astra After Backlash - Gizmodo",
+      "detected_at": "2026-12-11T21:59:01+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-11-9a162a0a209f",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "OpenAI Brings In Former Uber Executive To Help Shape Its Public Image Ahead Of IPO - Benzinga",
+      "detected_at": "2026-12-11T20:54:19+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-9bf6c366be61",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI Releases GPT-6.3 Astra With New Persistent Mode and Better Coding - The Mac Observer",
+      "detected_at": "2026-12-11T19:17:18+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-cbd449910dc8",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI Releases GPT 6.3 Astra for Building Games, Websites, and Extended Projects - TechEBlog -",
+      "detected_at": "2026-12-11T21:18:25+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-3527ead42937",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI releases GPT-6.3 Astra to fix the usability complaints about GPT-6.2 - Startup Fortune",
+      "detected_at": "2026-12-11T19:31:24+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-hiring_spike-2026-12-11-c52276abb13e",
+      "signal_type": "hiring_spike",
+      "signal_subtype": "generic",
+      "title": "OpenAI data center, power plant spark debate over jobs, pollution in Ohio - Cincinnati Enquirer",
+      "detected_at": "2026-12-11T13:11:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-1107d37635eb",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI Releases New GPT-6.3 Astra Flagship Model - Thurrott.com",
+      "detected_at": "2026-12-11T21:16:14+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-6178c1e70a22",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "What AI Builders Can Learn From the FTC's Investigation Into OpenAI and Anthropic - HackerNoon",
+      "detected_at": "2026-12-11T16:22:02+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-11-89af7cc93bf6",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI Releases GPT-6.3 Astra: What Changes - CASRAI",
+      "detected_at": "2026-12-11T20:19:24+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-0242899410ba",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic, OpenAI employees with newfound wealth want family compounds, often with $10M–$20M budgets - Fortune",
+      "detected_at": "2026-12-10T20:01:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-8eb2d174b156",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Did OpenAI Kill 1K Proptech Startups? Just The Bad Ones - Inman Real Estate News",
+      "detected_at": "2026-12-11T19:21:21+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-b8ffd12ceaec",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Opinion: “I’m Not Sure I Put OpenAI in the Likely Survivor List.” That’s a Big Problem for Microsoft - TIKR.com",
+      "detected_at": "2026-12-10T14:25:22+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-fb11e4db0eb8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term - Scientific American",
+      "detected_at": "2026-12-11T17:30:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-6e94cff07f6e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others - The Verge",
+      "detected_at": "2026-12-09T23:19:04+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-0563e7650f9c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "GPT-6.3 Astra System Card - OpenAI",
+      "detected_at": "2026-12-11T22:34:45+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-32961201d827",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - Reuters",
+      "detected_at": "2026-12-11T21:45:07+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-1ac30239f89b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio - The Verge",
+      "detected_at": "2026-12-11T19:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-b9acaaee3a2c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new - 9to5Mac",
+      "detected_at": "2026-12-11T19:07:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-3ecd7f4a9741",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI sets up first mainland China subsidiary - Reuters",
+      "detected_at": "2026-12-11T09:27:03+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-17dae13623db",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Is Stumbling at Exactly the Wrong Time - WSJ",
+      "detected_at": "2026-12-10T08:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-c611012d2fda",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Reconstructing molecular structures with AI - OpenAI",
+      "detected_at": "2026-12-10T20:31:06+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-9c05d026db49",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Labcorp partners with OpenAI to integrate test results into ChatGPT - MedTech Dive",
+      "detected_at": "2026-12-11T15:45:29+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-af53205240d4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "‘Institutionally irresponsible’: Faculty, students share concerns on UC’s OpenAI deal - Daily Bruin",
+      "detected_at": "2026-12-11T19:48:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-6a355ab0f481",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Unveils New Astra AI Model After Backlash to Prior Update - Bloomberg",
+      "detected_at": "2026-12-11T19:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-bf799e9d7a92",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI's Annualized Revenue Just Went Flat. Here's What It Means for Anthropic's $1.5 Trillion Valuation. - Nasdaq",
+      "detected_at": "2026-12-11T19:22:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-861b1d25181d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI's Revenue Growth Slowed Down, and AI Stocks Took a Big Hit. Here's Why It's a Buying Opportunity. - The Motley Fool",
+      "detected_at": "2026-12-11T18:23:01+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-e4190e8b9c91",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s GPT-6.3 Astra can now hear and see, then work alone for up to 24 hours - Interesting Engineering",
+      "detected_at": "2026-12-11T21:07:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-85a32309831e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load - The Decoder",
+      "detected_at": "2026-12-11T16:19:10+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-094d6a83f199",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI introduces GPT 6.3 Astra - investingLive",
+      "detected_at": "2026-12-11T19:50:10+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-8be5df365bfe",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Investing in San Francisco - OpenAI",
+      "detected_at": "2026-12-10T15:05:20+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-eaa2b0cd91cb",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Aims for a Rebound With New Astra Model - The Information",
+      "detected_at": "2026-12-11T19:04:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-f56fe14677e4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "I Let OpenAI and Meta AI Agents Shop for the Holidays. Both Failed at 1 Critical Step - Inc.com",
+      "detected_at": "2026-12-11T20:04:55+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-53108eba3e9d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10. - Mashable",
+      "detected_at": "2026-12-10T10:09:40+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-90be83ff903a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s GPT-6.3 Astra Comes Within a Point of Claude Fable 5.2 - www.trendingtopics.eu",
+      "detected_at": "2026-12-11T19:46:56+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-fb13977cf6ec",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Julian Assange Issues ‘Killer AI’ Warning: What OpenAI, Anthropic Have Said - Newsweek",
+      "detected_at": "2026-12-11T19:31:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-45004d210767",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic, OpenAI filed replies to EU's questions, Commission spokesperson says - Reuters",
+      "detected_at": "2026-12-11T12:13:08+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-22dbb4f09004",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Hires Uber Vet Georgie Jeffreys as CMO - ADWEEK",
+      "detected_at": "2026-12-10T23:18:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-9f4cf65d71db",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI is adding new Persistent reasoning effort to ChatGPT - TestingCatalog AI News",
+      "detected_at": "2026-12-11T10:34:32+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-083e4fa915f8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Even in the Worst Case, OpenAI Is a “$40 Billion Revenue Company” Doubling, per a Top VC. Microsoft Can Breathe - TIKR.com",
+      "detected_at": "2026-12-11T15:27:33+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-ade234b7d06b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models - The Register",
+      "detected_at": "2026-12-11T21:14:28+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-ab00c7d5a7e8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI opens first China subsidiary as it builds out hardware ambitions - South China Morning Post",
+      "detected_at": "2026-12-11T11:30:09+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-8139532f8ca8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Judge orders ex-Apple exec to review 600 files in OpenAI trade secrets suit - MacDailyNews",
+      "detected_at": "2026-12-11T20:15:29+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-3cdee796cd6f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Microsoft (MSFT) Could Be 42% Undervalued As OpenAI Miss Fuels AI Doubts - Yahoo Finance",
+      "detected_at": "2026-12-11T16:16:07+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-de10e2ceca9f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Foundation Gives George Washington University $75 Million - Forbes",
+      "detected_at": "2026-12-11T12:19:52+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-b478e8eda735",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic and OpenAI headline $240M San Francisco housing pledge - The San Francisco Standard",
+      "detected_at": "2026-12-10T12:20:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-a42a36388999",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Registers Shanghai Supply Chain Unit: Caijing - The Defiant",
+      "detected_at": "2026-12-11T10:46:27+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-fd11942c8685",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI, Anthropic commit $200M to unstick SF housing development - The Real Deal",
+      "detected_at": "2026-12-11T19:30:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-b57b804db198",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI's GPT-6.3 Astra claims coding lead at a tenth of rival's cost per task - Dealroom",
+      "detected_at": "2026-12-11T20:29:58+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-72f6ffaaaa22",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s GPT-6.3 Astra Adds Audio and Video Analysis - The Defiant",
+      "detected_at": "2026-12-11T10:38:07+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-c4142720dfe4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Adobe Expands OpenAI Partnership to Bring Creative and Marketing Tools to ChatGPT - Small Business Trends",
+      "detected_at": "2026-12-11T09:21:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-caa15cc4ce6c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI sets up its first mainland China subsidiary, focused on supply chains - Proactive financial news",
+      "detected_at": "2026-12-11T15:22:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-47e9ef8e8322",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Every OpenAI Wobble “Ultimately Does Hit Shares of Oracle,” per David Faber, Even With $130 Billion in Cash - TIKR.com",
+      "detected_at": "2026-12-11T11:37:25+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-f04d2de69991",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Former CIA executive details what top-secret Chinese intel AI firms like OpenAI, Anthropic may be receiving - Fox News",
+      "detected_at": "2026-12-11T20:09:38+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-c3909de072d7",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Introducing GPT‑6.3 Astra",
+      "detected_at": "2026-12-11T19:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-774686a7d730",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Investing in San Francisco",
+      "detected_at": "2026-12-10T15:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-686777a97110",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Additional privacy information for Australian users",
+      "detected_at": "2026-12-10T12:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-11-737f9c403ef0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Reconstructing molecular structures with AI",
+      "detected_at": "2026-12-10T08:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-11-7eceb2e3dae0",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "OpenAI Shuts Down GPT-5 and o3 in Its Developer API - The Defiant",
+      "detected_at": "2026-12-11T17:41:28+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-11-4306d23d006b",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "detected_at": "2026-12-11T00:00:00+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-11-524aba28c438",
       "signal_type": "github_signal",
       "signal_subtype": "generic",
       "title": "Honoring human rights defenders",

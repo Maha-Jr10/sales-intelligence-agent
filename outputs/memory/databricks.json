@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "databricks",
   "created_at": "2026-06-03T17:25:17.618603+00:00",
-  "last_updated": "2026-12-10T22:10:19.024405+00:00",
+  "last_updated": "2026-12-11T23:02:09.735681+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -17,14 +17,6 @@
   },
   "known_contacts": [],
   "signal_history": [
-    {
-      "signal_id": "databricks-news_mention-2026-09-12-b1b125e6b52e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "UEBA for Insider Threat Detection in Government - Deloitte",
-      "detected_at": "2026-09-12T08:01:54+00:00",
-      "importance_score": 4.0
-    },
     {
       "signal_id": "databricks-news_mention-2026-09-14-d9e8b3a50113",
       "signal_type": "news_mention",
@@ -7159,6 +7151,214 @@
       "signal_subtype": "generic",
       "title": "AWS Integrates Amazon SageMaker AI With Glue Data Catalog, AWS Context, and Databricks and Snowflake Catalogs - MLQ.ai",
       "detected_at": "2026-12-10T20:22:28+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-product_launch-2026-12-11-ee8f421b788b",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "Databricks launches specialized Financial Services AI agents - Blocks & Files",
+      "detected_at": "2026-12-11T20:49:50+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "databricks-product_launch-2026-12-11-fe08af4fc167",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "Databricks launches Genie for Financial Services to tie AI agents to a firm’s own data - SiliconANGLE",
+      "detected_at": "2026-12-10T22:19:00+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "databricks-product_launch-2026-12-11-a95a34ee16e3",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "Databricks Launches Financial Services Genie With 10 Data Partners, Targets Auditable AI - InternetNews",
+      "detected_at": "2026-12-11T10:19:37+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "databricks-product_launch-2026-12-11-6004e7e28607",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "Databricks launches AI platform to automate financial services workflows - ET Enterprise AI",
+      "detected_at": "2026-12-11T10:22:53+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "databricks-product_launch-2026-12-11-494ea5b234ee",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "Databricks Launches Genie for Bank Credit and Treasury Teams - Securities.io",
+      "detected_at": "2026-12-10T20:25:51+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "databricks-product_launch-2026-12-11-a241e9652a6f",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "Databricks launches financial AI agents built around each firm’s data and definitions - Superpower Daily",
+      "detected_at": "2026-12-11T03:30:00+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "databricks-funding_event-2026-12-11-71e40d3807dc",
+      "signal_type": "funding_event",
+      "signal_subtype": "generic",
+      "title": "Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data. - Databricks",
+      "detected_at": "2026-12-10T15:05:08+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "databricks-product_launch-2026-12-11-a49c34a2166e",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Launchmetrics unlocks new analytics capabilities on Lakehouse//RT - Databricks",
+      "detected_at": "2026-12-11T18:04:36+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "databricks-product_launch-2026-12-11-b3a88bb3e15d",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Databricks Brings Genie Code CLI to General Availability - Unite.AI",
+      "detected_at": "2026-12-10T17:41:04+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-733c3208f2fa",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Databricks Thinks You Should Trust Its New AI Agent With Sensitive Financial Data - Forbes",
+      "detected_at": "2026-12-10T15:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-1f977f16ff00",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Watch Databricks Targets Wall Street With New AI Product - Bloomberg",
+      "detected_at": "2026-12-11T00:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-cfd24b983c32",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Databricks builds a small AI model to search company data for its agents - The Next Web",
+      "detected_at": "2026-12-11T18:52:48+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-995bf1751786",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Instructed-Retriever-2: frontier-quality search across enterprise data - Databricks",
+      "detected_at": "2026-12-11T16:40:23+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-307869b65f1b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "How Traackr built AI-native creator marketing on Databricks - Databricks",
+      "detected_at": "2026-12-11T21:12:27+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-0760bd1d81dd",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Databricks bets on firm-specific context to win bank AI - FinTech Global",
+      "detected_at": "2026-12-11T11:13:39+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-c80e459ef3d0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Databricks Unifies Enterprise Search With Instructed-Retriever-2 - Unite.AI",
+      "detected_at": "2026-12-11T16:42:07+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-fc8d61ce4511",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Surface and govern cloud secrets with Unity Catalog - Databricks",
+      "detected_at": "2026-12-10T23:15:30+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-172a6efce50c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI - Databricks",
+      "detected_at": "2026-12-10T17:19:36+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-7acd8f6a142b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Running real-time analytics directly on Postgres storage - Databricks",
+      "detected_at": "2026-12-10T01:09:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-aac9bcd5d38f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Analytics and Data Science News for the Week of December 11; Updates from Databricks, DataCamp, Dataiku & More - Solutions Review",
+      "detected_at": "2026-12-11T19:33:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-656b7550bda6",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Databricks Unveils Genie for Financial Services - varindia",
+      "detected_at": "2026-12-11T14:12:38+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-b79f0fc29442",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Dubai Chamber Partners With Databricks to Accelerate Agentic AI Adoption - TechAfrica News",
+      "detected_at": "2026-12-11T08:14:38+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-dce2b08755ed",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Dun & Bradstreet joins Databricks Genie for finance - ChannelLife UK",
+      "detected_at": "2026-12-11T08:30:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-dbb335103894",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Dun & Bradstreet Partners with Databricks to Power AI Assistants for Banks and Insurers - FF News",
+      "detected_at": "2026-12-10T19:20:22+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-eec4ed1d1a22",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Traackr discloses seven-month Databricks rebuild to unify its data and AI - Superpower Daily",
+      "detected_at": "2026-12-11T22:40:42+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-11-612fa2c95c71",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Databricks & Confluent predict AI agent shift by 2027 - SecurityBrief Australia",
+      "detected_at": "2026-12-10T04:40:26+00:00",
       "importance_score": 4.0
     }
   ],

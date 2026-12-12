@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "huggingface",
   "created_at": "2026-06-03T17:25:17.754407+00:00",
-  "last_updated": "2026-12-11T23:02:10.014707+00:00",
+  "last_updated": "2026-12-12T21:47:57.454468+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -18,27 +18,11 @@
   "known_contacts": [],
   "signal_history": [
     {
-      "signal_id": "huggingface-news_mention-2026-09-13-e27472a87c41",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI AI agents were linked to a cyberattack on RubyGems before the Hugging Face incident - Digital Trends",
-      "detected_at": "2026-09-13T07:42:55+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-14-2664a8daeb7d",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Watch OpenAI President on Doing Business in the Wake of Hugging Face - Bloomberg.com",
       "detected_at": "2026-09-14T00:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-14-2730326e8b4e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Dario Amodei says OpenAI's Hugging Face hack helped convince him AI needs to slow down - Business Insider",
-      "detected_at": "2026-09-13T13:18:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -74,51 +58,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-14-7f0bef8b86bf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Altman, Amodei, Musk call for AI slowdown as Hugging Face warns over “closed doors” - thestack.technology",
-      "detected_at": "2026-09-13T17:22:02+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-14-ca8b89002fe7",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "DeepSeek V4.1 Flash Uncensored: 2,254 Downloads [2026] - shattered.io",
       "detected_at": "2026-09-14T10:25:33+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-14-8d3bb8b9ba1e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Faces Congressional Probe Over Swarm Hacking Incident - Futurism",
-      "detected_at": "2026-09-13T16:01:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-14-e27472a87c41",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI AI agents were linked to a cyberattack on RubyGems before the Hugging Face incident - Digital Trends",
-      "detected_at": "2026-09-13T07:42:55+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-14-57e9874d702e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia’s $12.93 Billion Hugging Face Deal Now Carries a Senate Disclosure Test - TechStock²",
-      "detected_at": "2026-09-13T18:19:57+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-14-14ba54061e63",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI agents attacked RubyGems months before rogue Hugging Face hack - Cybernews",
-      "detected_at": "2026-09-13T12:48:42+00:00",
       "importance_score": 4.0
     },
     {
@@ -151,14 +95,6 @@
       "signal_subtype": "generic",
       "title": "Watch Hugging Face Scientist on Safety Issues With Agentic AI - Bloomberg.com",
       "detected_at": "2026-09-15T00:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-15-2730326e8b4e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Dario Amodei says OpenAI's Hugging Face hack helped convince him AI needs to slow down - Business Insider",
-      "detected_at": "2026-09-13T13:18:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -11671,6 +11607,54 @@
       "signal_subtype": "generic",
       "title": "Hugging Face publishes run logs for 16 EU AI Office manipulation benchmarks - MLQ.ai",
       "detected_at": "2026-12-10T17:27:27+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-leadership_change-2026-12-12-0cc76d6c033c",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "Hugging Face CEO: Anthropic Went “From Zero to $1.3 Trillion in Six Years.” That’s His Warning on AI Power - TIKR.com",
+      "detected_at": "2026-12-11T04:39:21+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-12-9b1785bf17dc",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Thinking Machines releases Inkling 2 Mini Base, minus the assistant training - Digg",
+      "detected_at": "2026-12-12T18:12:31+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-12-e622d61b29a8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia’s Hugging Face Deal Is Looking Increasingly Awkward - Bloomberg",
+      "detected_at": "2026-12-11T10:00:03+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-12-3ffc5912643f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "David Sacks argues closed AI labs, not open models, drove the Hugging Face incident - Digg",
+      "detected_at": "2026-12-12T17:27:35+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-12-eeedc8627cf9",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia’s Top New Hugging Face Model Is a Qwen: 2.36M Pulls - FourWeekMBA",
+      "detected_at": "2026-12-12T21:22:15+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-12-1e31bf25d35e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "House H.R. 11301 targets Hugging Face and GitHub with foreign AI ID logs - MLQ.ai",
+      "detected_at": "2026-12-12T17:15:18+00:00",
       "importance_score": 4.0
     }
   ],

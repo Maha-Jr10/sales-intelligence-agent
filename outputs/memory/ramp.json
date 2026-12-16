@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "ramp",
   "created_at": "2026-06-03T17:25:17.612435+00:00",
-  "last_updated": "2026-12-15T00:58:26.390043+00:00",
+  "last_updated": "2026-12-16T02:02:16.738849+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -18,236 +18,12 @@
   "known_contacts": [],
   "signal_history": [
     {
-      "signal_id": "ramp-leadership_change-2026-09-16-4beec582e8dd",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "Rivian’s R2 Ramp Is Gated by Tier 2 and Tier 3 Suppliers, CEO Says - eletric-vehicles.com",
-      "detected_at": "2026-09-16T09:47:59+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "ramp-product_launch-2026-09-16-1cee011451b6",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Drivers spotted a 'gap' in this S.A. bridge. Here's the truth - MySA",
-      "detected_at": "2026-09-16T10:09:57+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-16-b8bda7cb3c2b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Grapevine Road off-ramp from northbound I-5 closed after semi-truck rollover - KBAK",
-      "detected_at": "2026-09-16T08:19:15+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-16-1cdd0f27b349",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Lufkin exit ramp on Loop 287 closed for construction - cbs19.tv",
-      "detected_at": "2026-09-16T10:44:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-16-77a80aac993f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Right lane blocked after crash on Loop 375 at Pan American southbound - kfoxtv.com",
-      "detected_at": "2026-09-16T07:18:35+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-16-c7cdfacfddc0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "New U.S. 395 off ramp to open - KTVN",
-      "detected_at": "2026-09-16T02:27:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-16-6a2398c6dcac",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Clear Path project to mark milestone this weekend - Fox 59",
-      "detected_at": "2026-09-16T10:13:44+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-16-2c53219d45cf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "ABTC Revenue Jumps 407% as Battery Recycling Operations Ramp Up - Waste360",
-      "detected_at": "2026-09-16T10:02:55+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-16-2cd7d361588e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Exclusive: Loved ones remember rider killed in Philly crash - NBC10 Philadelphia",
-      "detected_at": "2026-09-16T03:08:33+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-16-597493947433",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Car becomes lodged under semi-truck near Newtown Pike and I-75 in Lexington - LEX 18 News",
-      "detected_at": "2026-09-16T02:42:21+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-16-b85ab1ad160b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "SharonAI: The Contracts Are Real. The Stock Is Already Pricing The Ramp (NASDAQ:SHAZ) - Seeking Alpha",
-      "detected_at": "2026-09-16T10:11:05+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-16-50c8b244f720",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Newark Moves To Clear Homeless Encampment Along Busy I 280 On Ramp - News12 | New Jersey",
-      "detected_at": "2026-09-16T02:35:11+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-16-c0b0de49c1b4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Spokane man renders aid amid 3-car crash on U.S. 395 on-ramp - khq.com",
-      "detected_at": "2026-09-16T05:12:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-16-b94a06f5e008",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "UK's CT Automotive H1 revenue rises on Mexico facility ramp-up - TradingView",
-      "detected_at": "2026-09-16T06:12:02+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-github_signal-2026-09-16-3594173f150c",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "Taylor Swift and Travis Kelce reportedly ramp up security at new $5.3 million Ohio mansion - The Express Tribune",
-      "detected_at": "2026-09-16T10:58:35+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "ramp-content_signal-2026-09-16-748d1289c2a6",
-      "signal_type": "content_signal",
-      "signal_subtype": "generic",
-      "title": "Talmud Daily offers free guide to the text, offering newcomers an on-ramp for serious study - eJewishPhilanthropy",
-      "detected_at": "2026-09-16T09:12:13+00:00",
-      "importance_score": 2.5
-    },
-    {
-      "signal_id": "ramp-leadership_change-2026-09-17-07a7030f8fcf",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_cto",
-      "title": "Two-car crash temporarily closes Highway 61 connector ramp toward James Island - Live 5 News",
-      "detected_at": "2026-09-17T00:53:00+00:00",
-      "importance_score": 9.5
-    },
-    {
-      "signal_id": "ramp-leadership_change-2026-09-17-1ff6e5e902b7",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_cto",
-      "title": "VIDEO: Highway 61 connector ramp toward James Island reopens following two-vehicle crash - AZ Family",
-      "detected_at": "2026-09-17T00:17:29+00:00",
-      "importance_score": 9.5
-    },
-    {
-      "signal_id": "ramp-leadership_change-2026-09-17-2e7fe99c8c8e",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_cto",
-      "title": "Tractor-trailer rollover on I-495/Mass. Turnpike ramp backs up traffic Wednesday afternoon - MassLive.com",
-      "detected_at": "2026-09-16T17:36:00+00:00",
-      "importance_score": 9.5
-    },
-    {
-      "signal_id": "ramp-funding_event-2026-09-17-46cb885f5d61",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "Intermittent One-way Traffic Control for State Route 131 (SR-131) Capital Preventive Maintenance Project in September - California Department of Transportation | Caltrans (.gov)",
-      "detected_at": "2026-09-16T22:07:53+00:00",
-      "importance_score": 7.0
-    },
-    {
       "signal_id": "ramp-product_launch-2026-09-17-6c8f48ad401b",
       "signal_type": "product_launch",
       "signal_subtype": "generic",
       "title": "Minnesota’s legal cannabis market turns 1 as growers ramp up production - mprnews.org",
       "detected_at": "2026-09-17T09:00:00+00:00",
       "importance_score": 5.0
-    },
-    {
-      "signal_id": "ramp-funding_event-2026-09-17-72b3317a27ca",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Chipola Historical Trust receives a new wheelchair ramp - mypanhandle.com",
-      "detected_at": "2026-09-16T21:48:55+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "ramp-product_launch-2026-09-17-681ed2331cc3",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Aaron Judge exits Yankees game with leg injury: ‘We’re still trying to ramp up’ - The New York Times",
-      "detected_at": "2026-09-16T23:34:38+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "ramp-product_launch-2026-09-17-e757fd1d8072",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Mercuryo and Tangem Launch Zero-Fee USDC On-Ramp for Stellar Users - FF News",
-      "detected_at": "2026-09-16T16:09:49+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-400b293f4c86",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "'Should be removed': Democratic senators ramp up calls to impeach Education Secretary Linda McMahon - ABC News - Breaking News, Latest News and Videos",
-      "detected_at": "2026-09-16T21:58:19+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-fd4e17b870c4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Taylor Swift and Travis Kelce Ramp Up Security at New $5 Million Ohio Home With High-Tech Warning System - Realtor.com",
-      "detected_at": "2026-09-16T16:36:33+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-c1b47a2e9b99",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Ramp to Camp: What do you want to see from Paul George? - NBC Sports Boston",
-      "detected_at": "2026-09-16T14:45:46+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-2738bde37de8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Overturned truck leaking diesel blocks US 50 off-ramp - FOX40",
-      "detected_at": "2026-09-16T19:05:02+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-2ccae425a6e1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "TRAFFIC: Closure planned for I-690 off-ramp to I-81 north in Syracuse - WSYR",
-      "detected_at": "2026-09-16T18:17:09+00:00",
-      "importance_score": 4.0
     },
     {
       "signal_id": "ramp-news_mention-2026-09-17-42efa144a5a4",
@@ -290,22 +66,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "ramp-news_mention-2026-09-17-6841578f1115",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Illinois 6 temporary ramp closures for resurfacing set Sept. 18 - illinois-department-of-transportation.prezly.com",
-      "detected_at": "2026-09-16T20:36:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-e2cb8bd1adb7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Eastbound I-10 ramp at Causeway to close part of Thursday and Friday for bridge repair - fox10tv.com",
-      "detected_at": "2026-09-16T22:53:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "ramp-news_mention-2026-09-17-ab66a1162ed5",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -338,67 +98,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "ramp-news_mention-2026-09-17-6cea469c9ffb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "No near-term off ramp on horizon for U.S. in Iran war, says RBC's Helima Croft - cnbc.com",
-      "detected_at": "2026-09-16T21:55:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-8ceb7b27ccdc",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "US 24 bridge ramp closure in Washington starts Sept. 17 - illinois-department-of-transportation.prezly.com",
-      "detected_at": "2026-09-16T17:13:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-68daa920c1d0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "RAMP CLOSURE: I-20 westbound on-ramp from Traffic St - Bossier Press-Tribune",
-      "detected_at": "2026-09-16T23:29:23+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-7847dfcb1eee",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Iowa Board of Regents recommends approval to expand or replace IMU parking ramp - The Daily Iowan",
-      "detected_at": "2026-09-17T01:58:04+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "ramp-news_mention-2026-09-17-5ac49690fc42",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "INDOT to close ramps on I-74 in Shelby County - The Republic News",
       "detected_at": "2026-09-17T04:15:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-61284aa271ca",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Tennis and boat ramp pass renewal on hold in Windermere - West Orange Times Observer",
-      "detected_at": "2026-09-16T20:52:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-f8c3c0720e3b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Coeur d'Alene commuters face delays during I-90 ramp closure - NonStop Local KHQ",
-      "detected_at": "2026-09-16T22:56:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-f0f66243c13e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "A bridge ramp in Washington to close for rehabilitation work - CIProud.com",
-      "detected_at": "2026-09-16T20:12:48+00:00",
       "importance_score": 4.0
     },
     {
@@ -426,91 +130,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "ramp-news_mention-2026-09-17-e048f132612e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Fortune Media Selects Ramp to Modernize Financial Operations - PR Newswire",
-      "detected_at": "2026-09-16T13:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "ramp-news_mention-2026-09-17-d9294834e05c",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Exosens raises full-year forecasts on capacity ramp-up - TradingView",
       "detected_at": "2026-09-17T05:43:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-6436f9ec4a97",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Boeing Eyes MAX 10 Certification as 737 Ramp, 777X Tests and Labor Vote Loom - Yahoo Finance",
-      "detected_at": "2026-09-16T20:02:08+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-8851c3b41d14",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Volunteers build ramp - WV News",
-      "detected_at": "2026-09-16T18:46:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-e983ea3c3a7c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Finished mobility ramp - WV News",
-      "detected_at": "2026-09-16T18:47:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-c8aa69fef5a2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Traffic: Separate backups on Pike ramp in Hopkinton and Route 9 in Westborough - Worcester Telegram",
-      "detected_at": "2026-09-16T16:58:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-ed6a2bb945e5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Part of major Parkland intersection to shut down this weekend - Tacoma News Tribune",
-      "detected_at": "2026-09-16T18:30:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-20367a03c2e1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Semi-truck crash closes I-76 west ramp to U.S. route 224 west - Akron Beacon Journal",
-      "detected_at": "2026-09-16T19:43:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-f191e37cb323",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The Off Ramp From Per-Token Pricing - The Futurum Group",
-      "detected_at": "2026-09-16T17:50:17+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-5f9c0afe478c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Motorcyclist dies after crash with Guilford sheriff’s vehicle at NC 68 and I-40 ramp - WXLV",
-      "detected_at": "2026-09-16T21:44:38+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-53f88a21cf6b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Sacramento Highway 50 crash closes several westbound lanes near 16th Street - CBS News",
-      "detected_at": "2026-09-16T19:06:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -522,84 +146,12 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "ramp-news_mention-2026-09-17-5e84c3dc4141",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Fargo drivers face brief early Friday ramp closures on I-29, I-94 - kvrr.com",
-      "detected_at": "2026-09-16T21:03:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-0d1aa09a3d4c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Overnight ramp closures planned on Fargo interstates - The Bismarck Tribune",
-      "detected_at": "2026-09-16T22:35:40+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "ramp-news_mention-2026-09-17-103b07905d20",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Europe to reward airlines for contrail-forecasting, as avoidance trials ramp up - FlightGlobal",
       "detected_at": "2026-09-17T10:08:11+00:00",
       "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-a10232f40b06",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Overturned tanker spills fuel on W-X, closes Highway 50 lanes in Sacramento - Sacramento Bee",
-      "detected_at": "2026-09-16T20:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-741c5078b99b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Cardinals plan to ramp up JJ Wetherholt’s workload in return from IL: Extra - STLtoday.com",
-      "detected_at": "2026-09-16T18:15:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-a5c2c709b04f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Route 17 Exit Ramp To Permanently Close In Glastonbury Oct. 1 - Patch",
-      "detected_at": "2026-09-16T20:59:07+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-17-c7cdfacfddc0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "New U.S. 395 off ramp to open - KTVN",
-      "detected_at": "2026-09-16T02:27:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-github_signal-2026-09-17-311650919136",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "Best’s Market Segment Report: Value-Added Tax to Ramp Up Pressure on Mexico Insurers’ 2026 Earnings - Business Wire",
-      "detected_at": "2026-09-16T14:39:00+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "ramp-leadership_change-2026-09-18-20c8591782ab",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_cto",
-      "title": "Highway 61 connector ramp toward James Island reopens following two-vehicle crash - live5news.com",
-      "detected_at": "2026-09-17T00:53:00+00:00",
-      "importance_score": 9.5
-    },
-    {
-      "signal_id": "ramp-leadership_change-2026-09-18-1ff6e5e902b7",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_cto",
-      "title": "VIDEO: Highway 61 connector ramp toward James Island reopens following two-vehicle crash - AZ Family",
-      "detected_at": "2026-09-17T00:17:29+00:00",
-      "importance_score": 9.5
     },
     {
       "signal_id": "ramp-leadership_change-2026-09-18-e32f5a30c0ca",
@@ -666,14 +218,6 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "ramp-hiring_spike-2026-09-18-21224122a7d7",
-      "signal_type": "hiring_spike",
-      "signal_subtype": "generic",
-      "title": "NBA, EuroLeague in ‘ongoing negotiations’ as plans for NBA Europe ramp up - The Athletic - The New York Times",
-      "detected_at": "2026-09-16T21:41:45+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "ramp-product_launch-2026-09-18-6fff27a641dc",
       "signal_type": "product_launch",
       "signal_subtype": "generic",
@@ -688,22 +232,6 @@
       "title": "Ramp Scales North American Reach via Ingram Micro Partnership and Microsoft Marketplace Launch - FF News",
       "detected_at": "2026-09-17T15:50:33+00:00",
       "importance_score": 5.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-18-400b293f4c86",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "'Should be removed': Democratic senators ramp up calls to impeach Education Secretary Linda McMahon - ABC News - Breaking News, Latest News and Videos",
-      "detected_at": "2026-09-16T21:58:19+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-18-c1b47a2e9b99",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Ramp to Camp: What do you want to see from Paul George? - NBC Sports Boston",
-      "detected_at": "2026-09-16T14:45:46+00:00",
-      "importance_score": 4.0
     },
     {
       "signal_id": "ramp-news_mention-2026-09-18-ec144154fd56",
@@ -735,14 +263,6 @@
       "signal_subtype": "generic",
       "title": "L.A. firefighters build new wheelchair ramp after woman’s is stolen - KTLA",
       "detected_at": "2026-09-17T16:26:11+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-18-6b5fb0af8b5c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Traffic alert: I-690 off-ramp toward Syracuse to be closed for a week - WSTM",
-      "detected_at": "2026-09-16T21:41:24+00:00",
       "importance_score": 4.0
     },
     {
@@ -930,14 +450,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "ramp-news_mention-2026-09-18-6cea469c9ffb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "No near-term off ramp on horizon for U.S. in Iran war, says RBC's Helima Croft - CNBC",
-      "detected_at": "2026-09-16T21:55:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "ramp-news_mention-2026-09-18-6c3a0e70d99c",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -962,27 +474,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "ramp-news_mention-2026-09-18-e048f132612e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Fortune Media Selects Ramp to Modernize Financial Operations - PR Newswire",
-      "detected_at": "2026-09-16T13:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "ramp-news_mention-2026-09-18-41231cc1dcdf",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Priority is to reach off-ramp with the Houthis: former U.S. envoy - CNBC",
       "detected_at": "2026-09-17T06:56:38+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-18-2738bde37de8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Overturned truck leaking diesel blocks US 50 off-ramp - fox40.com",
-      "detected_at": "2026-09-16T19:05:02+00:00",
       "importance_score": 4.0
     },
     {
@@ -1007,14 +503,6 @@
       "signal_subtype": "generic",
       "title": "Interstate 5 lane, on-ramp closures to cause delays in Sacramento this weekend - Sacramento Bee",
       "detected_at": "2026-09-17T14:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "ramp-news_mention-2026-09-18-6e449357117c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Semi-truck crash closes I-76 west ramp to U.S. route 224 west - Centre Daily Times",
-      "detected_at": "2026-09-16T19:07:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -42360,6 +41848,654 @@
       "title": "Sioux Falls Drivers, Good News! Downtown Parking Just Got Cheaper - ESPN Sioux Falls",
       "detected_at": "2026-12-14T13:17:40+00:00",
       "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-leadership_change-2026-12-16-8aa4910b28f7",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_cto",
+      "title": "55-Hour Weekend Closure of SB I-280 Connector Ramp and Lane Reduction in San Francisco Begins Friday Night, December 18 - California Department of Transportation | Caltrans (.gov)",
+      "detected_at": "2026-12-15T02:36:15+00:00",
+      "importance_score": 9.5
+    },
+    {
+      "signal_id": "ramp-leadership_change-2026-12-16-149c810aaaf4",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_cto",
+      "title": "Tractor-trailer crash closes I-90 eastbound exit ramp at Syracuse interchange - WSTM",
+      "detected_at": "2026-12-15T20:58:15+00:00",
+      "importance_score": 9.5
+    },
+    {
+      "signal_id": "ramp-leadership_change-2026-12-16-4febba93b3fb",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_cto",
+      "title": "Overnight closures on I-405 through Factoria lead this week’s WSDOT projects - MyNorthwest.com",
+      "detected_at": "2026-12-15T15:40:51+00:00",
+      "importance_score": 9.5
+    },
+    {
+      "signal_id": "ramp-funding_event-2026-12-16-9d8ab1447f07",
+      "signal_type": "funding_event",
+      "signal_subtype": "generic",
+      "title": "M&S Opens Automated Returns Hub As Retailers Ramp Up Warehouse Investment - Bisnow",
+      "detected_at": "2026-12-15T18:17:38+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "ramp-product_launch-2026-12-16-96cce7e2e3bb",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "School closings ramp up as cold rolls in, snow blankets Michigan - The Detroit News",
+      "detected_at": "2026-12-15T02:56:47+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "ramp-product_launch-2026-12-16-91bfa3e7913d",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Flooding on ramp to GA-400 Southbound from Lenox Road in Buckhead - 11Alive.com",
+      "detected_at": "2026-12-14T10:59:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "ramp-product_launch-2026-12-16-5a8708a68123",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities - Infosecurity Magazine",
+      "detected_at": "2026-12-15T11:15:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "ramp-product_launch-2026-12-16-aa892647d3e1",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Restaurant owners are weighing the risks of video gambling machines as burglaries ramp up - WBEZ Chicago",
+      "detected_at": "2026-12-15T16:37:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "ramp-product_launch-2026-12-16-d2a39ce612a4",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Desert Jet opens 3.5 acres of new ramp at Thermal. Hangars come next - GlobalAir.com",
+      "detected_at": "2026-12-15T22:21:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "ramp-product_launch-2026-12-16-e0448e6bea76",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "KYTC announces traffic changes in Covington as 12th Street on-ramp set to reopen in December - NKyTribune",
+      "detected_at": "2026-12-14T05:42:57+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "ramp-product_launch-2026-12-16-6828fea62cc7",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Traffic patterns shift again on I-25 in Northern Colorado as expansion work continues - CBS News",
+      "detected_at": "2026-12-16T01:14:25+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "ramp-product_launch-2026-12-16-02e902030b2d",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Here’s How Democrats Plan To Investigate Epstein And His Associates Next Year—Including Trump - Forbes",
+      "detected_at": "2026-12-15T16:10:32+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "ramp-product_launch-2026-12-16-e7a4bac3ae4f",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Caltrans Announces Daytime 101 Off-Ramp Closures Near Wildlife Crossing - MyNewsLA.com",
+      "detected_at": "2026-12-14T14:27:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-986057fbaa87",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "2 dead after 13-vehicle crash on I-69 at I-465 ramp on Indianapolis' southwest side - WTHR",
+      "detected_at": "2026-12-15T09:52:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-559e2097f833",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "School bus involved in crash on Interstate 490 entrance ramp in LeRoy - 13WHAM-TV",
+      "detected_at": "2026-12-16T01:07:30+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-e65b53b8c8eb",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Pedestrian dies after being hit by 18-wheeler on ramp from I-45 to Hardy Toll Road southbound, Harris County Pct. 4 says - ABC13 Houston",
+      "detected_at": "2026-12-15T16:35:59+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-2a1dea6e6414",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "I-20 westbound ramp near I-285 to close for 6 months, GDOT says - Atlanta News First",
+      "detected_at": "2026-12-14T23:42:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-dcd22fa84f55",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Rollover crash blocks northbound I-15 off-ramp in North Salt Lake - KUTV",
+      "detected_at": "2026-12-14T13:59:17+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-4046fda109a8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Tanker rollover closes Kansas highway ramp, sends two to the hospital - KSN.com",
+      "detected_at": "2026-12-14T20:52:18+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-064e8d2b1b45",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Truck submerged at Marina Park Boat Ramp in Venice - ABC7 WWSB",
+      "detected_at": "2026-12-14T14:43:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-4b873c6e6a7d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Lee County commissioners vote to keep Mullock Creek boat ramp project moving forward - Gulf Coast News and Weather",
+      "detected_at": "2026-12-15T23:01:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-e905839a9f07",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Traffic realignment, ramp closure planned for I-90/I-495 interchange Wednesday - Hopkinton Independent",
+      "detected_at": "2026-12-16T00:55:39+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-15333b723bc4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Harlem Avenue at 95th Street stage change - illinois-department-of-transportation.prezly.com",
+      "detected_at": "2026-12-15T22:17:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-51c21dbdb02c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Marin supervisors ramp up immigrant protections - Marin Independent Journal",
+      "detected_at": "2026-12-15T23:50:26+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-d735685998f0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Buffalo-bound plane hit by another jet in ramp area at NYC airport - WKBW",
+      "detected_at": "2026-12-15T23:33:59+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-01e1dd4b804c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Currituck-Knotts Island ferry route on amended schedule Dec. 15 for ramp repairs - WITN",
+      "detected_at": "2026-12-15T14:29:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-0f156104e31e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Car goes into West Lake in Sandisfield; 1 evaluated - Berkshire Eagle",
+      "detected_at": "2026-12-15T19:53:03+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-925101988f76",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Airbus invests $200 million in US plant to support A350 production ramp-up - Air Data News",
+      "detected_at": "2026-12-15T18:10:05+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-0f1025f6b5a0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "13-vehicle pileup on I-69/I-465 ramp serves as warning for winter travels - WRTV",
+      "detected_at": "2026-12-15T22:50:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-9db14409040a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Tanker Truck Rollover Closes K-61 On-Ramp in McPherson - KCLY Radio",
+      "detected_at": "2026-12-15T21:47:46+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-f1b8cf13573b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Two dead in 13-car pileup on I-69 ramp to I-465 - WISH-TV",
+      "detected_at": "2026-12-15T10:48:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-fae4d28da938",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Highway ramp off 501 in Myrtle Beach area closed after storm damage - Myrtle Beach Sun News",
+      "detected_at": "2026-12-15T15:21:06+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-d2eeb4a8bebb",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Heart health often overlooked as holiday stress and celebrations ramp up - CBS News",
+      "detected_at": "2026-12-15T21:38:27+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-f9916684e4b5",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Aurubis pushes Georgia smelter ramp-up into 2028 - Resource Recycling",
+      "detected_at": "2026-12-14T14:44:08+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-f2344bf5830b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Right Lane Of On-Ramp From Forestbrook Road To US 501 South Closed - WFXB",
+      "detected_at": "2026-12-15T19:04:59+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-03c15c91432e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "13-Car Pileup Closes I-465 Ramp, Two People Killed - WIBC 93.1 FM",
+      "detected_at": "2026-12-15T12:25:03+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-d931caa82344",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "State to conduct I-65 ramp closure for moving barrier rail - WSMV",
+      "detected_at": "2026-12-14T20:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-9a0f8df54ce8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Beltway Ramp Closure in Montgomery County Expected to Last Through Mid-January - The MoCo Show -",
+      "detected_at": "2026-12-15T16:00:29+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-c6461c0dbd06",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Business owners, city leaders debate future of downtown Fargo parking - Valley News Live",
+      "detected_at": "2026-12-15T21:01:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-d29038a21341",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Temporary ramp closure on interstates - KTSM 9 News",
+      "detected_at": "2026-12-15T11:46:05+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-0ecf23575b65",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Officials celebrate new 88th/Cork Avenue ramps on Tri-State in Justice - Southwest Regional Publishing",
+      "detected_at": "2026-12-15T23:00:11+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-f0de912dbe5a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Temporary ramp closures this week on I-88 in Aurora - Daily Herald",
+      "detected_at": "2026-12-14T20:31:55+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-3966077cdac4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Truxtun Avenue on-ramp to Westside Parkway temporary closed starting Dec. 14 - KBAK",
+      "detected_at": "2026-12-14T17:23:29+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-64149ed2e4a5",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Desert Jet completes 3.5-acre ramp expansion at Jacqueline Cochran Regional Airport - Corporate Jet Investor",
+      "detected_at": "2026-12-15T11:38:06+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-572909875644",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "2 planes clip tails on ramp at JFK International Airport - WPLG Local 10",
+      "detected_at": "2026-12-15T12:16:35+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-d901bab1ce68",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Desert Jet Completes First Phase of Expansion at KTRM - Aviation International News",
+      "detected_at": "2026-12-15T19:06:54+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-640bfc0181a8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Caltrans sets daytime 101 off-ramp closures near wildlife crossing - NBC Los Angeles",
+      "detected_at": "2026-12-14T18:53:05+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-f817ac0fca3f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Man arrested after disturbance on boat ramp - keysnews.com",
+      "detected_at": "2026-12-15T16:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-2570aa8c5ac2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Simandou iron-ore ramp-up outpaces expectations, weighs on prices - Mining Weekly",
+      "detected_at": "2026-12-15T10:31:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-f00edd9ebd61",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Rotary constructs ramp for Lomax - mainstreetnews.com",
+      "detected_at": "2026-12-15T11:53:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-33ed56cafb09",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Man steals vehicle at knifepoint near I-65 ramp - fox10tv.com",
+      "detected_at": "2026-12-15T03:25:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-4128dd256d59",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "WJJQ - WJJQ Radio",
+      "detected_at": "2026-12-15T22:04:45+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-152f22edda12",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Investors ramp up short bets across major global equity markets: Citi By Investing.com - Investing.com",
+      "detected_at": "2026-12-15T11:40:46+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-dfea4cfff69f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp - MarketWatch",
+      "detected_at": "2026-12-14T21:39:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-756cca6a129c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "MPD: Man steals vehicle at knifepoint near I-65 ramp - FOX10 News",
+      "detected_at": "2026-12-14T17:59:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-0ee43700f447",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "JFK's El Al and Delta collision shows how planes move on the ground - qz.com",
+      "detected_at": "2026-12-15T15:26:28+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-82bdce4d1499",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "NB I-69E ramp at Harlingen interchange to close Tuesday, Dec. 15 - Texas Border Business",
+      "detected_at": "2026-12-14T16:59:37+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-3c704ce3814d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "KYTC will close ramp Tuesday for work at US 42, I-264 - WDRB",
+      "detected_at": "2026-12-14T21:53:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-ce6e6cc02fdf",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Snow chances ramp up midweek with colder air in place this week - WSAW",
+      "detected_at": "2026-12-14T23:57:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-8e6c710e7fef",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Multi-vehicle crash on I-465 ramp kills 2 amid icy conditions - NewsBreak: Local News & Alerts",
+      "detected_at": "2026-12-15T17:57:55+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-6b13784e06f6",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Hot Waters Boat Ramp will keep two docks open this winter - Morning Journal",
+      "detected_at": "2026-12-14T21:46:48+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-ac6aee19d338",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Icy ramps lead to Columbia crashes - Republic-Times",
+      "detected_at": "2026-12-15T17:20:19+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-f147dcee8ea0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Person arrested after pro-Palestinian protesters block Melbourne road - ABC News & Headlines – Australian Broadcasting Corporation",
+      "detected_at": "2026-12-15T22:13:23+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-eafb69f35ff3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Ramp lane from Forestbrook Rd to US 501 South closed for repairs in Horry County - WPDE",
+      "detected_at": "2026-12-14T23:07:05+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-044cc43a7d94",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "LG Innotek to invest record $2.2 bn to ramp up chip substrate output - KED Global",
+      "detected_at": "2026-12-15T11:29:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-603db097b57c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Texas Avenue exit moves overnight - KBTX News 3",
+      "detected_at": "2026-12-15T04:57:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-60e9849479c5",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "I-25 Ramp Closures Near Mead and Berthoud Start Dec. 15 - deeparrival.com",
+      "detected_at": "2026-12-15T14:46:13+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-918ba232e035",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "405 Freeway Drivers Face Major Overnight Closures, Ramp Shutdowns This Week - Patch",
+      "detected_at": "2026-12-14T19:53:32+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-cda8b088c96e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "The danger of providing an off-ramp to Putin - The Telegraph",
+      "detected_at": "2026-12-15T20:42:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-5158f9d7f4b1",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Shoulder repairs to trigger temporary I-25 to I-10 ramp closure in Las Cruces - KTSM 9 News",
+      "detected_at": "2026-12-15T00:44:07+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-8148620770f7",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "A ramp built with love: Love INC brings community together to help make senior citizen’s life a little easier - The Daily Chronicle",
+      "detected_at": "2026-12-14T23:50:44+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-c36c089ee9da",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Sioux Falls Cuts Downtown Parking Ramp Rates in Half to 75 Cents per Hour - KWSN",
+      "detected_at": "2026-12-14T11:05:13+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-c50f786070b7",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Road closes near US 501 as Horry County crews work to repair ramp - WMBF",
+      "detected_at": "2026-12-14T23:07:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-d3a9ab6c7c13",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nightly closures start Monday on US-75 in Grayson County - KXII",
+      "detected_at": "2026-12-14T04:10:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-d532ac40efce",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Two dead in 13-car pileup on I-69 ramp to I-465 - Yahoo",
+      "detected_at": "2026-12-15T10:48:25+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-e421ecfd630a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Two dead in multiple-vehicle crash on I-69 ramp to I-465 - Yahoo",
+      "detected_at": "2026-12-15T10:48:25+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-65d6abf0f99b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Solana stablecoin ramp volume hits daily record of $152.6 million - Crypto Briefing",
+      "detected_at": "2026-12-15T14:54:20+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-d05b990f134f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "US 75 southbound entrance ramp nightly closures notification - North Texas e-News",
+      "detected_at": "2026-12-14T23:25:18+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-news_mention-2026-12-16-1ab701d5ebe2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Attempts at state data center rules renewed as fights ramp up across SC counties - Lexington County Chronicle",
+      "detected_at": "2026-12-14T22:24:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "ramp-github_signal-2026-12-16-db133c412f5e",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Two more states report unemployment system cyberattacks as others ramp up defenses amid barrage - StateScoop",
+      "detected_at": "2026-12-15T21:33:02+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "ramp-github_signal-2026-12-16-2b593b87170d",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Mercer Slough Bridge rehab will affect some Island I-90 lanes and ramps - Mercer Island Reporter",
+      "detected_at": "2026-12-15T23:14:38+00:00",
+      "importance_score": 3.5
     }
   ],
   "brief_history": [],

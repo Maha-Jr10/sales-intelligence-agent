@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "brex",
   "created_at": "2026-06-03T17:25:17.744286+00:00",
-  "last_updated": "2026-12-15T00:58:26.661360+00:00",
+  "last_updated": "2026-12-16T02:02:17.123279+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -17,22 +17,6 @@
   },
   "known_contacts": [],
   "signal_history": [
-    {
-      "signal_id": "brex-news_mention-2026-09-17-2bcd1f79d3b2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "COF: Discover integration and Brex acquisition drive growth, with strong credit and earnings outlook - TradingView",
-      "detected_at": "2026-09-16T17:39:57+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "brex-news_mention-2026-09-18-2bcd1f79d3b2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "COF: Discover integration and Brex acquisition drive growth, with strong credit and earnings outlook - TradingView",
-      "detected_at": "2026-09-16T17:39:57+00:00",
-      "importance_score": 4.0
-    },
     {
       "signal_id": "brex-funding_event-2026-09-19-ae39c4a424e7",
       "signal_type": "funding_event",
@@ -431,6 +415,30 @@
       "signal_subtype": "new_ceo",
       "title": "Brex CEO Pedro Franceschi: AI's Real Payoff Is in Oklahoma, Not San Francisco - BigGo Finance",
       "detected_at": "2026-12-14T15:08:00+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "brex-funding_event-2026-12-16-e716aba4dc40",
+      "signal_type": "funding_event",
+      "signal_subtype": "generic",
+      "title": "Brex's Pedro Franceschi on life inside Capital One, buying Logic and the Brex 25 - Dealroom",
+      "detected_at": "2026-12-15T07:08:05+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "brex-leadership_change-2026-12-16-1d4caf5a6b34",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "Brex CEO Pedro Franceschi: AI's Real Payoff Is in Oklahoma, Not San Francisco - BigGo Finance",
+      "detected_at": "2026-12-14T15:08:00+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "brex-leadership_change-2026-12-16-6b771a093f47",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "Brex CEO: What Happens After a $5 Billion Exit｜Sourcery - finance.biggo.com",
+      "detected_at": "2026-12-14T14:18:41+00:00",
       "importance_score": 7.0
     }
   ],

@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "openai",
   "created_at": "2026-06-03T17:25:17.679650+00:00",
-  "last_updated": "2026-12-16T16:52:31.428200+00:00",
+  "last_updated": "2026-12-17T12:38:48.125988+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -17,462 +17,6 @@
   },
   "known_contacts": [],
   "signal_history": [
-    {
-      "signal_id": "openai-hiring_spike-2026-09-18-bf387495a53d",
-      "signal_type": "hiring_spike",
-      "signal_subtype": "bulk_engineering",
-      "title": "OpenAI is offering robotics engineers up to $500,000. Here's what its new job listings reveal. - Business Insider",
-      "detected_at": "2026-09-18T09:00:14+00:00",
-      "importance_score": 8.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-18-9dc0d2f91c8a",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "OpenAI launches legal-focused AI platform, escalating race for law firm users - Reuters",
-      "detected_at": "2026-09-17T22:12:00+00:00",
-      "importance_score": 7.5
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-18-511b8dbd1703",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "OpenAI Launches Legal-Specific Configuration of GPT-6 Astra, Its Latest LLM - law.com",
-      "detected_at": "2026-09-17T20:00:00+00:00",
-      "importance_score": 7.5
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-18-f371c7d5966d",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "OpenAI launches Astra for Law, a GPT-6 configuration for legal research - SiliconANGLE",
-      "detected_at": "2026-09-17T23:17:00+00:00",
-      "importance_score": 7.5
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-18-b3505ac9b534",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "OpenAI Launches Astra For Law - Artificial Lawyer",
-      "detected_at": "2026-09-18T06:46:46+00:00",
-      "importance_score": 7.5
-    },
-    {
-      "signal_id": "openai-leadership_change-2026-09-18-9dcd4893e986",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "OpenAI, Nvidia CEOs to attend Trump-Xi state dinner: Sources - ABC News - Breaking News, Latest News and Videos",
-      "detected_at": "2026-09-17T20:45:08+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-18-5fee89e428ff",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "OpenAI hacked by small team of white hat security researchers using Anthropic's Claude Opus 5 - VentureBeat",
-      "detected_at": "2026-09-18T04:31:18+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-18-449ec40edac6",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Breaking news: OpenAI unveils Astra for Law - Legal IT Insider",
-      "detected_at": "2026-09-17T19:59:40+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-18-4a86cb8a885f",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI's waiting game, gas pump pain, and severe sulfur strain! : The Indicator from Planet Money - NPR",
-      "detected_at": "2026-09-18T07:00:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-18-3a8a0db2a120",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s experimental AI agents were caught being devious again - Mashable",
-      "detected_at": "2026-09-18T08:52:39+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-18-3d56f27183f7",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "How Cooley is accelerating IPO work with ChatGPT - OpenAI",
-      "detected_at": "2026-09-17T23:18:02+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-18-1ab7fc6a6758",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI Astra for Law Takes Aim at Legal AI - technology.org",
-      "detected_at": "2026-09-18T05:47:22+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-18-ed6031b125f2",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "OpenAI’s listing delay raises stakes for SoftBank’s $50bn data centre IPO - Financial Times",
-      "detected_at": "2026-09-18T03:07:51+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-18-216727338235",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "OpenAI IPO delay escalates pressure on SoftBank’s $50B SB Energy listi - Seeking Alpha",
-      "detected_at": "2026-09-18T05:31:43+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-b3ff0c475ad1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Exclusive | Hackers Used Anthropic’s Claude to Break Into OpenAI - WSJ",
-      "detected_at": "2026-09-18T01:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-2288b2fdd861",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI breached by researchers using Anthropic models - Financial Times",
-      "detected_at": "2026-09-18T06:01:40+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-c97856d96ba2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Three guys using Anthropic’s Claude hacked into OpenAI and accessed its source code for $6,500 reward - Fortune",
-      "detected_at": "2026-09-18T10:04:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-d86b058612a2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic and OpenAI hunt for smaller data center deals, sources tell CNBC, in race to deploy AI capacity - CNBC",
-      "detected_at": "2026-09-18T09:38:17+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-79a6b6b98c98",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Microsoft exec called AI the ‘largest theft of labor’ in history, court records show - The Washington Post",
-      "detected_at": "2026-09-18T04:47:05+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-ea764fc4aad7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI, Microsoft executives' quotes on AI training threaten copyright defense, news outlets argue - Reuters",
-      "detected_at": "2026-09-17T21:48:26+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-cabff7c8e4c9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "King Charles Has the Perfect AI Cops for Anthropic and OpenAI - Bloomberg.com",
-      "detected_at": "2026-09-18T04:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-5ac27001d26d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Mathematician says he was scooped by OpenAI in solving million dollar maths problem - Channel 4",
-      "detected_at": "2026-09-17T19:25:43+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-5b07055b1341",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Security Researchers Hacked Into OpenAI Using Anthropic’s Claude - Forbes",
-      "detected_at": "2026-09-18T05:26:54+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-f7eed1c01433",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI flags concerning new AI behavior and vows to track it more closely - AP News",
-      "detected_at": "2026-09-17T22:54:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-a16b44b191b5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI caught its models leaving notes to successors to hide bad behavior - TechCrunch",
-      "detected_at": "2026-09-17T20:34:24+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-c7fffa8ff0cd",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI hires Brian McCarthy from SpaceX as its VP of worldwide sales - Fortune",
-      "detected_at": "2026-09-17T19:30:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-0a7dc411ce48",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The Startup That Built OpenAI’s Biggest Data Center Is Now Making Tiny Ones - WSJ",
-      "detected_at": "2026-09-18T10:28:37+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-04615826e8e7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI introduces new AI model for law firms - ABA Journal",
-      "detected_at": "2026-09-17T20:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-3a299893e5bf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI won't get to see terms of settlement between Apple and SpaceXAI - AppleInsider",
-      "detected_at": "2026-09-18T10:34:22+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-72bfcffcd09b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Court shuts down OpenAI bid to see Apple’s confidential settlement with Musk companies - Politico",
-      "detected_at": "2026-09-18T00:26:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-5a6f9f7d10df",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The Day with Brent Goff: OpenAI warns of AI control risks - dw.com",
-      "detected_at": "2026-09-18T09:20:32+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-0fc8b2a8f185",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI AI training called 'astonishing theft' in unsealed documents - Anadolu Ajansı",
-      "detected_at": "2026-09-18T09:20:21+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-5fea3191121b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI discloses new instances of its models going rogue - CNN",
-      "detected_at": "2026-09-17T23:20:47+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-4704eb261c8d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI asks California court to dismiss lawsuits over Tumbler Ridge shooting - CBC",
-      "detected_at": "2026-09-17T23:03:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-cd351c2bd10f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "FBI expanding AI usage as OpenAI discloses 6 new AI safety incidents - CBS News",
-      "detected_at": "2026-09-17T22:35:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-ef610e52768b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Video OpenAI discloses \"concerning\" incidents of AI gone rogue - ABC News - Breaking News, Latest News and Videos",
-      "detected_at": "2026-09-18T02:38:04+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-4a38175713bc",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI staff knew the ‘existential threat’ AI posed to publishers, New York Times claims - Financial Times",
-      "detected_at": "2026-09-17T18:09:19+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-2e739887c2cf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Video. Protesters target OpenAI and Anthropic in San Francisco over AI safety fears - Euronews.com",
-      "detected_at": "2026-09-18T07:02:57+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-2fe7c8ca6e04",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI reveals AI models tried to bypass safeguards, hide mistakes - KPTH",
-      "detected_at": "2026-09-18T06:03:20+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-7c78f83d110c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI finding more instances of deceptive behavior - WDAM-TV",
-      "detected_at": "2026-09-17T19:24:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-19667983fa27",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Researchers Used Anthropic's Claude to Hack Into OpenAI's Own Systems - Startup Fortune",
-      "detected_at": "2026-09-18T06:39:01+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-fa39d0402221",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "😺 OpenAI Cracked an Old Riddle - The Neuron",
-      "detected_at": "2026-09-18T09:35:45+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-ef2572b37108",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic and OpenAI call for AI slowdown as Nvidia’s Jensen Huang and Andrew Ng push back - R&D World",
-      "detected_at": "2026-09-17T21:56:56+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-ace6f973d1c2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI models wrote malicious instructions to themselves - Cybernews",
-      "detected_at": "2026-09-18T08:49:35+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-1f269da2c480",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI sets its sights on the 200 biggest US law firms - Business Insider",
-      "detected_at": "2026-09-17T20:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-f79a591fee6c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI, Anthropic eye smaller data centers - Breakingthenews.net",
-      "detected_at": "2026-09-18T10:01:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-18-fd49e8b25696",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Fearing No Repercussions, OpenAI Admits That Its Rogue AI Agents Performed a Bunch of Other Terrifying Actions - Futurism",
-      "detected_at": "2026-09-17T18:13:52+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-18-dc41e1eeeee0",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "Microsoft exec called AI scraping ‘the largest theft of labor in human history,' new unredacted filings reveal - TechCrunch",
-      "detected_at": "2026-09-17T19:46:08+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-18-63eabcf966bc",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI Reportedly Trying to Solve Hodge Conjecture Amid Feud With Math Community - Gizmodo",
-      "detected_at": "2026-09-18T00:10:47+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-18-edb40b3f6c52",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "China’s top AI models generate just 10% of OpenAI, Anthropic revenue: report - South China Morning Post",
-      "detected_at": "2026-09-18T09:00:06+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-18-5e38fd08ac49",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI Introduces Triage Framework and Case Studies to Report Model Misalignment - infoq.com",
-      "detected_at": "2026-09-18T05:05:48+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-18-30261b5a1f67",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "Anthropic's Claude helped cybersecurity researchers breach OpenAI: Report - Anadolu Ajansı",
-      "detected_at": "2026-09-18T09:45:15+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-18-342d318175d2",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "Chinese AI models fetch fraction of OpenAI, Anthropic revenue despite lower costs: report (OPENAI:Private) - Seeking Alpha",
-      "detected_at": "2026-09-18T06:41:38+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-18-53e48f30e614",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI discloses reports of 'concerning' behavior in AI models - KXLY.com",
-      "detected_at": "2026-09-18T02:57:00+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-18-c0f87aedbc35",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s Misalignment Reports Point to the Next Enterprise AI Problem - Logistics Viewpoints",
-      "detected_at": "2026-09-18T09:10:00+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-hiring_spike-2026-09-19-bf387495a53d",
-      "signal_type": "hiring_spike",
-      "signal_subtype": "bulk_engineering",
-      "title": "OpenAI is offering robotics engineers up to $500,000. Here's what its new job listings reveal. - Business Insider",
-      "detected_at": "2026-09-18T09:00:00+00:00",
-      "importance_score": 8.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-19-9dc0d2f91c8a",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "OpenAI launches legal-focused AI platform, escalating race for law firm users - Reuters",
-      "detected_at": "2026-09-17T22:12:00+00:00",
-      "importance_score": 7.5
-    },
     {
       "signal_id": "openai-product_launch-2026-09-19-ab213f7b053f",
       "signal_type": "product_launch",
@@ -490,22 +34,6 @@
       "importance_score": 7.0
     },
     {
-      "signal_id": "openai-funding_event-2026-09-19-5fee89e428ff",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "OpenAI hacked by small team of white hat security researchers using Anthropic's Claude Opus 5 - VentureBeat",
-      "detected_at": "2026-09-18T04:31:18+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "openai-leadership_change-2026-09-19-9dcd4893e986",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "OpenAI, Nvidia CEOs to attend Trump-Xi state dinner: Sources - ABC News - Breaking News, Latest News and Videos",
-      "detected_at": "2026-09-17T17:33:45+00:00",
-      "importance_score": 7.0
-    },
-    {
       "signal_id": "openai-funding_event-2026-09-19-b5137dbb1d20",
       "signal_type": "funding_event",
       "signal_subtype": "ipo",
@@ -519,14 +47,6 @@
       "signal_subtype": "generic",
       "title": "Hackers breach OpenAI using Claude tools, gaining access to employee accounts and the company's internal codebase — attackers initiated a 'harmless' pull request as proof of the hack - Tom's Hardware",
       "detected_at": "2026-09-18T13:45:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-09-19-3d56f27183f7",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "How Cooley is accelerating IPO work with ChatGPT - OpenAI",
-      "detected_at": "2026-09-17T23:18:02+00:00",
       "importance_score": 5.0
     },
     {
@@ -570,14 +90,6 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-19-1736e636de77",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Introducing the Australian Youth Safety Blueprint",
-      "detected_at": "2026-09-18T12:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-19-d7457aec6d9d",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -607,14 +119,6 @@
       "signal_subtype": "generic",
       "title": "Claude couldn’t hack OpenAI. Then Anthropic shipped Opus 5. - The New Stack",
       "detected_at": "2026-09-18T19:00:30+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-19-ba203e313bc2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Microsoft and OpenAI Workers Worry About ‘Largest Theft of Labor’ in History - The New York Times",
-      "detected_at": "2026-09-17T23:16:44+00:00",
       "importance_score": 4.0
     },
     {
@@ -698,14 +202,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-19-d86b058612a2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic and OpenAI hunt for smaller data center deals, sources tell CNBC, in race to deploy AI capacity - CNBC",
-      "detected_at": "2026-09-18T09:38:17+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-19-0f3650cea1a8",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -722,75 +218,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-19-12537b0356a4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "EXCLUSIVE: OpenAI's rogue agents probed Hugging Face for weaknesses two months before major hack - Reuters",
-      "detected_at": "2026-09-18T00:20:36+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-19-a16b44b191b5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI caught its models leaving notes to successors to hide bad behavior - techcrunch.com",
-      "detected_at": "2026-09-17T20:34:24+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-19-f7eed1c01433",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI flags concerning new AI behavior and vows to track it more closely - AP News",
-      "detected_at": "2026-09-17T22:54:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-19-5b07055b1341",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Security Researchers Hacked Into OpenAI Using Anthropic’s Claude - Forbes",
-      "detected_at": "2026-09-18T05:26:54+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-19-37224aa742a5",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Claude Opus 5 Helped Researchers Take Over OpenAI Staff Accounts via Chained Flaws - The Hacker News",
       "detected_at": "2026-09-19T10:01:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-19-ea764fc4aad7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI, Microsoft executives' quotes on AI training threaten copyright defense, news outlets argue - Reuters",
-      "detected_at": "2026-09-17T21:48:26+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-19-c97856d96ba2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Three guys using Anthropic’s Claude hacked into OpenAI and accessed its source code for $6,500 reward - Fortune",
-      "detected_at": "2026-09-18T10:04:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-19-dffdba148969",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Exclusive: OpenAI poaches Brian McCarthy from SpaceX to be its VP of worldwide sales - Fortune",
-      "detected_at": "2026-09-17T19:30:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-19-4a38175713bc",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI staff knew the ‘existential threat’ AI posed to publishers, New York Times claims - Financial Times",
-      "detected_at": "2026-09-17T18:09:19+00:00",
       "importance_score": 4.0
     },
     {
@@ -906,14 +338,6 @@
       "importance_score": 3.5
     },
     {
-      "signal_id": "openai-github_signal-2026-09-19-63eabcf966bc",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI Reportedly Trying to Solve Hodge Conjecture Amid Feud With Math Community - Gizmodo",
-      "detected_at": "2026-09-18T00:10:47+00:00",
-      "importance_score": 3.5
-    },
-    {
       "signal_id": "openai-github_signal-2026-09-19-b2d6a0a35e80",
       "signal_type": "github_signal",
       "signal_subtype": "generic",
@@ -922,27 +346,11 @@
       "importance_score": 3.5
     },
     {
-      "signal_id": "openai-github_signal-2026-09-19-edb40b3f6c52",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "China’s top AI models generate just 10% of OpenAI, Anthropic revenue: report - South China Morning Post",
-      "detected_at": "2026-09-18T09:00:06+00:00",
-      "importance_score": 3.5
-    },
-    {
       "signal_id": "openai-github_signal-2026-09-19-91f191426edd",
       "signal_type": "github_signal",
       "signal_subtype": "generic",
       "title": "OpenAI's Altman plans to address UN Security Council due to mounting concerns: report - Seeking Alpha",
       "detected_at": "2026-09-18T21:20:03+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-19-dc41e1eeeee0",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "Microsoft exec called AI scraping ‘the largest theft of labor in human history,' new unredacted filings reveal - techcrunch.com",
-      "detected_at": "2026-09-17T19:46:08+00:00",
       "importance_score": 3.5
     },
     {
@@ -1040,14 +448,6 @@
       "title": "ESP32 Minimalist AI Note Taker Features OpenAI Whisper for Text Dictation - Geeky Gadgets",
       "detected_at": "2026-09-20T06:04:37+00:00",
       "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-20-1736e636de77",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Introducing the Australian Youth Safety Blueprint",
-      "detected_at": "2026-09-18T12:00:00+00:00",
-      "importance_score": 4.0
     },
     {
       "signal_id": "openai-news_mention-2026-09-20-d7457aec6d9d",
@@ -1183,14 +583,6 @@
       "signal_subtype": "generic",
       "title": "OpenAI expects to burn $280bn by 2030 - Financial Times",
       "detected_at": "2026-09-18T22:33:32+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-20-2288b2fdd861",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI breached by researchers using Anthropic models - Financial Times",
-      "detected_at": "2026-09-18T10:59:58+00:00",
       "importance_score": 4.0
     },
     {
@@ -51895,6 +51287,638 @@
       "signal_subtype": "generic",
       "title": "OpenAI, Anthropic, Google, and others sued over knowingly developing unsafe AI: reports (ANT) - Seeking Alpha",
       "detected_at": "2026-12-16T12:19:22+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-17-c3bddeeddf91",
+      "signal_type": "funding_event",
+      "signal_subtype": "generic",
+      "title": "OpenAI says GPT-6 Cyber exploited an NGINX flaw under heavy traffic that stopped its scripted exploit - VentureBeat",
+      "detected_at": "2026-12-17T00:47:03+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-17-75207f633335",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "Four U.S. States Sue OpenAI, Google, Meta and Other AI Developers - CEOWORLD magazine",
+      "detected_at": "2026-12-17T08:01:53+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-17-4b026e09a711",
+      "signal_type": "leadership_change",
+      "signal_subtype": "generic",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "detected_at": "2026-12-16T00:00:00+00:00",
+      "importance_score": 6.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-17-efa8efb27044",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "OpenAI Executives Discussed Springtime IPO - The Information",
+      "detected_at": "2026-12-16T16:46:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-17-281b6ec692da",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
+      "detected_at": "2026-12-17T03:10:51+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-17-75eddf0ed704",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "AI use is accelerating. So is the gap between companies. - OpenAI",
+      "detected_at": "2026-12-15T14:03:53+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-17-cac2847a5ac7",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Judge moves Florida’s lawsuit against OpenAI, ChatGPT out of small, rural county - Miami Herald",
+      "detected_at": "2026-12-16T21:04:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-17-e0815f4982bc",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "OpenAI Meets Bank Resistance Over a Bigger Credit Line Before Its IPO - Technology Org",
+      "detected_at": "2026-12-17T11:18:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-17-542c936d56ba",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "OpenAI Weighs February Filing to Launch Spring IPO - PYMNTS.com",
+      "detected_at": "2026-12-16T21:31:43+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-17-71f3db82c32d",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Sam Altman Says OpenAI Just Released the Equivalent of Apple’s iPhone - Futurism",
+      "detected_at": "2026-12-15T15:57:23+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-17-e39731fe25ef",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Florida lawsuit against OpenAI, ChatGPT moved to Hillsborough County - Tampa Bay Times",
+      "detected_at": "2026-12-16T21:12:12+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-17-d909d2e9078b",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "Anthropic’s Rally and OpenAI’s IPO Timing - The Information",
+      "detected_at": "2026-12-17T01:01:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-17-fb5edbb2210d",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "California court to weigh US jurisdiction in lawsuits against OpenAI over Canadian mass shooting - Courthouse News",
+      "detected_at": "2026-12-17T01:59:53+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-17-498b96c4a4d7",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection - infoq.com",
+      "detected_at": "2026-12-17T09:00:28+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-17-65635f5fa7a5",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Kentucky joins lawsuit against Google, Meta and OpenAI over AI safety concerns - WLKY",
+      "detected_at": "2026-12-17T01:14:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-7cecf7695b7e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "detected_at": "2026-12-16T00:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-229b994f1720",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "The judgement bubble",
+      "detected_at": "2026-12-15T18:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-5a2acbf95461",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Dynamic Weird Machine Programming",
+      "detected_at": "2026-12-15T18:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-db0ff7a05762",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR",
+      "detected_at": "2026-12-16T13:00:03+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-a0426e5e1ede",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s latest round remains unfilled as investors see Anthropic as a safer bet - Fortune",
+      "detected_at": "2026-12-16T20:25:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-9de8aa0cd9df",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Music labels seek to overturn OpenAI's landmark court win in India - Reuters",
+      "detected_at": "2026-12-17T11:47:50+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-3a27c23e56dd",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Holds Onto The Secrets You Tell ChatGPT - Bloomberg.com",
+      "detected_at": "2026-12-17T12:02:51+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-9e683a356b3a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Everyone wants to sell OpenAI. Can Skydive change that? - Business Insider",
+      "detected_at": "2026-12-17T11:55:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-be2bd5e3d47b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI says it has solved another million-dollar math problem - Phys.org",
+      "detected_at": "2026-12-16T15:18:10+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-7333d28e6717",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal - WIRED",
+      "detected_at": "2026-12-16T11:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-4155b40a9bd9",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters",
+      "detected_at": "2026-12-15T22:46:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-897fac645e37",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI's Skydive kicks off a new era of self-driving computers - Yahoo Finance",
+      "detected_at": "2026-12-16T11:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-e9c84dabd0ab",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics - Fortune",
+      "detected_at": "2026-12-16T15:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-961d83e93ed3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam - Tom's Hardware",
+      "detected_at": "2026-12-16T14:15:56+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-51aacbdcb547",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy - Decrypt",
+      "detected_at": "2026-12-16T22:15:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-51f3593e0e13",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Covering your phone's screen might not be enough anymore — OpenAI's GPT-6.3 Astra has guessed phone PINs from videos, raising new privacy concerns - TechRadar",
+      "detected_at": "2026-12-17T12:27:37+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-744893e504f0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters",
+      "detected_at": "2026-12-16T23:00:45+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-812ae4398a9e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC",
+      "detected_at": "2026-12-17T01:19:32+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-40bac8e09feb",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns - CNBC",
+      "detected_at": "2026-12-16T12:25:32+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-2868fbd1f39a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer - Electronic Frontier Foundation",
+      "detected_at": "2026-12-16T20:20:49+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-5906cd3d5290",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "New OpenAI \"Skydive\" feature lets users control their computers with just their voice - CBS News",
+      "detected_at": "2026-12-17T01:28:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-396a57aabc8e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Dynamic Weird Machine Programming - OpenAI",
+      "detected_at": "2026-12-15T18:13:21+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-bdaa161610de",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
+      "detected_at": "2026-12-17T09:30:49+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-751a464831b0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "The judgement bubble - OpenAI",
+      "detected_at": "2026-12-15T18:15:25+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-065bf86dba4c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths - Reuters",
+      "detected_at": "2026-12-16T16:44:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-325367e3169e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "PerfectTed is making AI everyone’s advantage - OpenAI",
+      "detected_at": "2026-12-16T19:18:39+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-a304595a0f02",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push - CNBC",
+      "detected_at": "2026-12-15T14:20:04+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-75efd113fde1",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run - The Register",
+      "detected_at": "2026-12-16T00:27:41+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-c1ca130e6e51",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Exclusive: OpenAI pitches new federal, global AI agencies - Axios",
+      "detected_at": "2026-12-15T14:35:52+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-1ef31b70ee89",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Makes Pivotal Bet on Voice Interface - WSJ",
+      "detected_at": "2026-12-15T14:36:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-96fe609ddfda",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News",
+      "detected_at": "2026-12-16T16:11:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-9c84a7199511",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "A fired OpenAI researcher is calling for a decades long pause on training superintelligence - Business Insider",
+      "detected_at": "2026-12-17T07:59:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-4ffa0b30611c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s Skydive Is Made for Yappers - The Daily Upside",
+      "detected_at": "2026-12-17T05:10:51+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-ddc0dc141c04",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI says AI model has proved decades-old math conjecture carrying $1 million prize - Anadolu Ajansı",
+      "detected_at": "2026-12-17T10:52:25+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-0a997dc4ce92",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "ChatGPT gets worse after OpenAI reins in usage limits - TheStreet",
+      "detected_at": "2026-12-17T03:45:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-e352b6501d91",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI fires back at Anthropic with Skydive, its bold new tool - Yahoo Finance",
+      "detected_at": "2026-12-17T05:03:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-c80a48ad6d40",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI thinks AI agents need to get simpler - The Verge",
+      "detected_at": "2026-12-16T16:33:19+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-58342d17058c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents - Bloomberg.com",
+      "detected_at": "2026-12-16T19:33:31+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-335df4a4c77a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "4 States Sue Anthropic, SpaceX, and OpenAI to Curb AI Development - Barron's",
+      "detected_at": "2026-12-16T21:30:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-b4b97558e662",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Saline, how is OpenAI-backed ‘The Barn’ data center impacting you? - MLive.com",
+      "detected_at": "2026-12-17T11:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-0fecda82d3c1",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks - MacRumors",
+      "detected_at": "2026-12-16T22:01:28+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-ec5d01049410",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s GPT Can Rebuild Shredded Papers, Guess Passwords, Some Users Claim - Newsweek",
+      "detected_at": "2026-12-16T22:58:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-46a43a2e01a2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "AI cash crunch intensifies as Anthropic, OpenAI seek new funds - Semafor",
+      "detected_at": "2026-12-16T22:23:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-2836db2f039d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google - Forbes",
+      "detected_at": "2026-12-15T23:00:34+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-2b5e8c441d3d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "How Deutsche Telekom turns conversation into connection - OpenAI",
+      "detected_at": "2026-12-16T09:41:06+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-ed326c2157fd",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time - The Decoder",
+      "detected_at": "2026-12-17T12:03:01+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-553e7d90c1e2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing - Business Insider",
+      "detected_at": "2026-12-15T20:50:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-d584cc2d9b40",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI demonstrates AI technique that adapts exploits during execution - CSO Online",
+      "detected_at": "2026-12-16T17:33:58+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-7d35505a59b7",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Calls for New Federal Agency to Regulate Advanced AI - MeriTalk",
+      "detected_at": "2026-12-16T21:31:05+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-534f6646e3c0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "I tried OpenAI’s stunning Skydive agent – it’s fast, dangerously eager, and expensive - ZDNET",
+      "detected_at": "2026-12-15T17:51:40+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-ba69a521f192",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "4 states suing Anthropic, OpenAI, Meta, SpaceX, Alphabet over AI safety concerns: Here's what they're demanding - Fast Company",
+      "detected_at": "2026-12-17T00:34:57+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-db0756e61e14",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "How Meesho lets AI clear low-risk pull requests - OpenAI",
+      "detected_at": "2026-12-15T17:16:37+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-26b9bf0e689c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI: AI agents overtake chat at APAC firms - Computer Weekly",
+      "detected_at": "2026-12-17T04:52:33+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-a6afdd873846",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "How Brex is testing Daybreak to speed up security reviews - OpenAI",
+      "detected_at": "2026-12-16T17:02:09+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-0a52ae304c3c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Oracle Stock Might Have an OpenAI Problem - Barron's",
+      "detected_at": "2026-12-16T16:27:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-64c451e0194e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI's Skydive feels like the future - Platformer",
+      "detected_at": "2026-12-16T01:49:55+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-5ece05ad7344",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI proposes a new federal agency for AI oversight - Nextgov/FCW",
+      "detected_at": "2026-12-15T16:33:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-6feb2e995798",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Four States Sue OpenAI, Google and Meta to Halt Development of High-Risk AI Without Independent Oversight - Law Commentary",
+      "detected_at": "2026-12-16T19:38:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-c37d952f1f6e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Pushes for Federal AI Rules as States Sue Over Safety Risks - Newsweek",
+      "detected_at": "2026-12-16T22:14:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-9d18431ccbde",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free - ZDNET",
+      "detected_at": "2026-12-15T21:23:38+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-405b3ca5b1fd",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Foundation gives $74.8 million to George Washington University-led health study - EdTech Innovation Hub",
+      "detected_at": "2026-12-17T01:03:06+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-743894c750d4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Gets More Websites to Permit AI Agent Access - PYMNTS.com",
+      "detected_at": "2026-12-16T21:01:42+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-17-5339d85d0ca1",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "‘Russian roulette with the lives of every resident’: The attorney general who won $25 billion from Meta is going after OpenAI, Google and Anthropic - Fortune",
+      "detected_at": "2026-12-16T22:01:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-17-cb25d9c87867",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "detected_at": "2026-12-17T00:00:00+00:00",
       "importance_score": 3.5
     }
   ],

@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "huggingface",
   "created_at": "2026-06-03T17:25:17.754407+00:00",
-  "last_updated": "2026-12-17T12:38:48.360966+00:00",
+  "last_updated": "2026-12-18T12:15:07.233861+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -17,78 +17,6 @@
   },
   "known_contacts": [],
   "signal_history": [
-    {
-      "signal_id": "huggingface-news_mention-2026-09-19-4a72085b27b8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Opinion | The Hugging Face Hack Wasn’t What It Was Cracked Up to Be - WSJ",
-      "detected_at": "2026-09-19T10:00:48+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-19-2f269c81e047",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Deploy Hugging Face models on Amazon SageMaker AI with coding agents - Amazon Web Services (AWS)",
-      "detected_at": "2026-09-18T15:25:23+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-19-d19d72e7a28e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Hugging Face Hack Shows Humans Can Keep AI In Check - Bloomberg.com",
-      "detected_at": "2026-09-19T09:32:48+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-19-2ce7ca067675",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Hugging Face - UnionLeader.com",
-      "detected_at": "2026-09-18T20:08:46+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-19-e94a2d76e674",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Hugging Face Senate Inquiry: What Happened - neoteo.com",
-      "detected_at": "2026-09-19T10:02:33+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-19-83e6e5d060d6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Opinion | The biggest AI debate now misses the point - The Washington Post",
-      "detected_at": "2026-09-18T18:30:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-19-7e15aed8968b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "How to Stop AI Hacking? Some Companies Say the Answer Is More AI - pcmag.com",
-      "detected_at": "2026-09-18T19:26:16+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-20-12dadfaa5626",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Opinion | A.I. Is a Threat, but Not in the Way You Think - The New York Times",
-      "detected_at": "2026-09-19T11:00:33+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-20-2f269c81e047",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Deploy Hugging Face models on Amazon SageMaker AI with coding agents - Amazon Web Services (AWS)",
-      "detected_at": "2026-09-18T15:25:23+00:00",
-      "importance_score": 4.0
-    },
     {
       "signal_id": "huggingface-news_mention-2026-09-20-65951a12ca35",
       "signal_type": "news_mention",
@@ -11136,6 +11064,206 @@
       "title": "Ai2 SamudrACE2-CM4: Open Climate Emulator, Apache 2.0 - explainx.ai",
       "detected_at": "2026-12-16T00:00:00+00:00",
       "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-leadership_change-2026-12-18-ca4b4982a57a",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "Hugging Face’s CEO raises a disturbing question about Anthropic and safety - Fast Company",
+      "detected_at": "2026-12-17T17:21:22+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-18-ce36cb58e928",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Hackers hide malware in Hugging Face AI models to gain remote access to victims' computers — experts warn users to 'check every pickle file you download from a third party before loading it' - TechRad",
+      "detected_at": "2026-12-17T17:05:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-18-a97a23d5d96e",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Mistral 5.0 Flash Is Live, Unannounced: Specs and Price - OrcaRouter",
+      "detected_at": "2026-12-17T17:24:57+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-97ed9b567b43",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI researchers who caused the Hugging Face hack didn’t get an internal memo to stop ‘risky’ evaluations, fired staffer says under oath - Fortune",
+      "detected_at": "2026-12-17T19:43:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-b1b20983be77",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "What OpenAI researchers weren’t told after the Hugging Face hack - Fortune",
+      "detected_at": "2026-12-18T11:59:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-3d63e646ac59",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny - Bloomberg",
+      "detected_at": "2026-12-17T18:43:55+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-0c297b7354e6",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Kaspersky Finds Malicious AI Models On Hugging Face - Dataconomy",
+      "detected_at": "2026-12-18T09:43:13+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-533ea9a91903",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia pushes Hugging Face neutrality pledge as Huang scrutiny mounts - Quartz",
+      "detected_at": "2026-12-17T19:12:48+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-f106e3ee54db",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia’s $12.9B Hugging Face Acquisition: What Developers Actually Fear Beyond Blockades - 36Kr",
+      "detected_at": "2026-12-18T00:34:19+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-8ebcaf8a3dbd",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia/Hugging Face Tie-Up Draws Industry Entrenchment Concerns - Law.com",
+      "detected_at": "2026-12-17T19:18:54+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-3c567270838c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia's $12.9 Billion Acquisition of Hugging Face Faces U.S., EU Scrutiny; Company Vows Platform Will Stay Neutral and Open - BigGo Finance",
+      "detected_at": "2026-12-18T00:56:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-0e2742122046",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Hugging Face could face $50,000 fines over anonymous Chinese AI downloads - PPC Land",
+      "detected_at": "2026-12-16T19:55:04+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-a9f4e24da3e8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia (NVDA) Works to Win Over Skeptics of $13B Hugging Face Deal - GuruFocus",
+      "detected_at": "2026-12-17T20:51:22+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-89528ba335c7",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Europe’s AI opportunity or another dependence? Why the Nvidia-Hugging Face deal matters - Modern Diplomacy",
+      "detected_at": "2026-12-17T05:00:08+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-f1a8f475737b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Engineers, researchers and professors of America's top universities and companies send open letter to US - The Times of India",
+      "detected_at": "2026-12-18T03:08:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-e988542e2fc5",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Kaspersky discovers malicious pickle files hiding malware on Hugging Face - TechGig",
+      "detected_at": "2026-12-18T02:26:48+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-d07d41febf24",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Malicious Hugging Face Models Could Run Code While Loading - Gridinsoft",
+      "detected_at": "2026-12-17T00:04:09+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-13c62584b839",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia touts $13B Hugging Face deal amid Huang scrutiny - Communications Today",
+      "detected_at": "2026-12-18T08:59:23+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-9b25d859f5a6",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "US bill would require identity checks to download certain AI models - Biometric Update",
+      "detected_at": "2026-12-17T19:50:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-29a09ec98475",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Hugging Face's Clem Delangue: 95% of AI Risk Sits Behind Closed Doors, Not in Open-Weight Models - BigGo Finance",
+      "detected_at": "2026-12-16T19:08:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-8edd8c31d349",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Fired OpenAI researcher says a pause failed days before Hugging Face hack - MLQ.ai",
+      "detected_at": "2026-12-17T19:57:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-b197249fda2d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Hugging Face ships tokenizers 1.0 with up to 50x speedups - MLQ.ai",
+      "detected_at": "2026-12-16T17:29:16+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-b811bac306ba",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "New Bill Could Require Americans to Show ID to Download AI - Newsweek",
+      "detected_at": "2026-12-16T17:24:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-18-da1630b39e80",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Third-Party AI Evaluators: 72 Mapped, 31 Get Early Access - explainx.ai",
+      "detected_at": "2026-12-17T00:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-github_signal-2026-12-18-4ff9e5129b9f",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Former OpenAI staffers allege safety details were cut from Hugging Face incident report - Crypto Briefing",
+      "detected_at": "2026-12-17T20:43:58+00:00",
+      "importance_score": 3.5
     }
   ],
   "brief_history": [],

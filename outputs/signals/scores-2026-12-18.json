@@ -1,0 +1,413 @@
+[
+  {
+    "company_id": "ramp",
+    "company_name": "Ramp",
+    "scored_at": "2026-12-18T12:14:30.109738+00:00",
+    "score": {
+      "total": 80.0,
+      "max": 100,
+      "tier": "A",
+      "breakdown": {
+        "icp_fit": 30.0,
+        "icp_detail": {
+          "employee_count": 5.0,
+          "funding_stage": 5.0,
+          "industry": 20.0,
+          "geography": 0.0
+        },
+        "signal_strength": 35.0,
+        "signal_detail": {
+          "leadership_change:new_cto": 9.5,
+          "funding_event:generic": 35.0,
+          "leadership_change:generic": 12.0,
+          "hiring_spike:generic": 5.0,
+          "product_launch:generic": 20.0,
+          "news_mention:media_coverage": 5.0,
+          "news_mention:generic": 244.0,
+          "github_signal:generic": 3.5
+        },
+        "timing_bonus": 15.0
+      }
+    },
+    "top_signals": [
+      "leadership_change:new_cto",
+      "funding_event:generic",
+      "funding_event:generic",
+      "funding_event:generic",
+      "funding_event:generic"
+    ],
+    "urgency": "high",
+    "action_window_days": 30,
+    "signals_count": 76
+  },
+  {
+    "company_id": "anthropic",
+    "company_name": "Anthropic",
+    "scored_at": "2026-12-18T12:14:30.129373+00:00",
+    "score": {
+      "total": 75.0,
+      "max": 100,
+      "tier": "A",
+      "breakdown": {
+        "icp_fit": 25.0,
+        "icp_detail": {
+          "employee_count": 5.0,
+          "funding_stage": 0.0,
+          "industry": 20.0,
+          "geography": 0.0
+        },
+        "signal_strength": 35.0,
+        "signal_detail": {
+          "leadership_change:new_cto": 9.5,
+          "product_launch:new_product": 15.0,
+          "leadership_change:new_ceo": 21.0,
+          "funding_event:generic": 14.0,
+          "leadership_change:generic": 6.0,
+          "product_launch:generic": 25.0,
+          "funding_event:ipo": 10.0,
+          "hiring_spike:generic": 5.0,
+          "news_mention:generic": 276.0,
+          "github_signal:generic": 10.5
+        },
+        "timing_bonus": 15.0
+      }
+    },
+    "top_signals": [
+      "leadership_change:new_cto",
+      "product_launch:new_product",
+      "product_launch:new_product",
+      "leadership_change:new_ceo",
+      "funding_event:generic"
+    ],
+    "urgency": "high",
+    "action_window_days": 30,
+    "signals_count": 89
+  },
+  {
+    "company_id": "stripe",
+    "company_name": "Stripe",
+    "scored_at": "2026-12-18T12:14:30.103795+00:00",
+    "score": {
+      "total": 70.0,
+      "max": 100,
+      "tier": "B",
+      "breakdown": {
+        "icp_fit": 20.0,
+        "icp_detail": {
+          "employee_count": 0.0,
+          "funding_stage": 0.0,
+          "industry": 20.0,
+          "geography": 0.0
+        },
+        "signal_strength": 35.0,
+        "signal_detail": {
+          "hiring_spike:sales_leadership": 7.5,
+          "funding_event:generic": 7.0,
+          "product_launch:generic": 15.0,
+          "news_mention:generic": 116.0,
+          "github_signal:generic": 10.5
+        },
+        "timing_bonus": 15.0
+      }
+    },
+    "top_signals": [
+      "hiring_spike:sales_leadership",
+      "funding_event:generic",
+      "product_launch:generic",
+      "product_launch:generic",
+      "product_launch:generic"
+    ],
+    "urgency": "medium",
+    "action_window_days": 60,
+    "signals_count": 37
+  },
+  {
+    "company_id": "databricks",
+    "company_name": "Databricks",
+    "scored_at": "2026-12-18T12:14:30.114946+00:00",
+    "score": {
+      "total": 70.0,
+      "max": 100,
+      "tier": "B",
+      "breakdown": {
+        "icp_fit": 20.0,
+        "icp_detail": {
+          "employee_count": 0.0,
+          "funding_stage": 0.0,
+          "industry": 20.0,
+          "geography": 0.0
+        },
+        "signal_strength": 35.0,
+        "signal_detail": {
+          "leadership_change:new_cto": 28.5,
+          "funding_event:generic": 77.0,
+          "leadership_change:new_ceo": 7.0,
+          "funding_event:ipo": 10.0,
+          "product_launch:generic": 15.0,
+          "news_mention:generic": 196.0,
+          "news_mention:award": 8.0
+        },
+        "timing_bonus": 15.0
+      }
+    },
+    "top_signals": [
+      "leadership_change:new_cto",
+      "leadership_change:new_cto",
+      "leadership_change:new_cto",
+      "funding_event:generic",
+      "funding_event:generic"
+    ],
+    "urgency": "medium",
+    "action_window_days": 60,
+    "signals_count": 71
+  },
+  {
+    "company_id": "snowflake",
+    "company_name": "Snowflake",
+    "scored_at": "2026-12-18T12:14:30.117432+00:00",
+    "score": {
+      "total": 70.0,
+      "max": 100,
+      "tier": "B",
+      "breakdown": {
+        "icp_fit": 20.0,
+        "icp_detail": {
+          "employee_count": 0.0,
+          "funding_stage": 0.0,
+          "industry": 20.0,
+          "geography": 0.0
+        },
+        "signal_strength": 35.0,
+        "signal_detail": {
+          "leadership_change:new_cto": 28.5,
+          "product_launch:new_product": 7.5,
+          "funding_event:generic": 7.0,
+          "leadership_change:new_ceo": 7.0,
+          "product_launch:generic": 10.0,
+          "news_mention:generic": 80.0,
+          "news_mention:award": 4.0,
+          "github_signal:generic": 3.5
+        },
+        "timing_bonus": 15.0
+      }
+    },
+    "top_signals": [
+      "leadership_change:new_cto",
+      "leadership_change:new_cto",
+      "leadership_change:new_cto",
+      "product_launch:new_product",
+      "funding_event:generic"
+    ],
+    "urgency": "medium",
+    "action_window_days": 60,
+    "signals_count": 30
+  },
+  {
+    "company_id": "openai",
+    "company_name": "OpenAI",
+    "scored_at": "2026-12-18T12:14:30.122529+00:00",
+    "score": {
+      "total": 70.0,
+      "max": 100,
+      "tier": "B",
+      "breakdown": {
+        "icp_fit": 20.0,
+        "icp_detail": {
+          "employee_count": 0.0,
+          "funding_stage": 0.0,
+          "industry": 20.0,
+          "geography": 0.0
+        },
+        "signal_strength": 35.0,
+        "signal_detail": {
+          "product_launch:new_product": 7.5,
+          "funding_event:generic": 7.0,
+          "product_launch:generic": 70.0,
+          "hiring_spike:generic": 10.0,
+          "funding_event:ipo": 15.0,
+          "news_mention:generic": 172.0,
+          "github_signal:generic": 14.0
+        },
+        "timing_bonus": 15.0
+      }
+    },
+    "top_signals": [
+      "product_launch:new_product",
+      "funding_event:generic",
+      "product_launch:generic",
+      "product_launch:generic",
+      "product_launch:generic"
+    ],
+    "urgency": "medium",
+    "action_window_days": 60,
+    "signals_count": 68
+  },
+  {
+    "company_id": "huggingface",
+    "company_name": "Hugging Face",
+    "scored_at": "2026-12-18T12:14:30.134339+00:00",
+    "score": {
+      "total": 69.0,
+      "max": 100,
+      "tier": "B",
+      "breakdown": {
+        "icp_fit": 19.0,
+        "icp_detail": {
+          "employee_count": 10.0,
+          "funding_stage": 5.0,
+          "industry": 4.0,
+          "geography": 0.0
+        },
+        "signal_strength": 35.0,
+        "signal_detail": {
+          "leadership_change:new_ceo": 7.0,
+          "product_launch:generic": 10.0,
+          "news_mention:generic": 84.0,
+          "github_signal:generic": 3.5
+        },
+        "timing_bonus": 15.0
+      }
+    },
+    "top_signals": [
+      "leadership_change:new_ceo",
+      "product_launch:generic",
+      "product_launch:generic",
+      "news_mention:generic",
+      "news_mention:generic"
+    ],
+    "urgency": "medium",
+    "action_window_days": 60,
+    "signals_count": 25
+  },
+  {
+    "company_id": "plaid",
+    "company_name": "Plaid",
+    "scored_at": "2026-12-18T12:14:30.131343+00:00",
+    "score": {
+      "total": 67.9,
+      "max": 100,
+      "tier": "B",
+      "breakdown": {
+        "icp_fit": 30.0,
+        "icp_detail": {
+          "employee_count": 5.0,
+          "funding_stage": 5.0,
+          "industry": 20.0,
+          "geography": 0.0
+        },
+        "signal_strength": 22.9,
+        "signal_detail": {
+          "product_launch:new_product": 7.5,
+          "product_launch:generic": 10.0,
+          "news_mention:generic": 48.0
+        },
+        "timing_bonus": 15.0
+      }
+    },
+    "top_signals": [
+      "product_launch:new_product",
+      "product_launch:generic",
+      "product_launch:generic",
+      "news_mention:generic",
+      "news_mention:generic"
+    ],
+    "urgency": "medium",
+    "action_window_days": 60,
+    "signals_count": 15
+  },
+  {
+    "company_id": "brex",
+    "company_name": "Brex",
+    "scored_at": "2026-12-18T12:14:30.132105+00:00",
+    "score": {
+      "total": 55.8,
+      "max": 100,
+      "tier": "B",
+      "breakdown": {
+        "icp_fit": 30.0,
+        "icp_detail": {
+          "employee_count": 5.0,
+          "funding_stage": 5.0,
+          "industry": 20.0,
+          "geography": 0.0
+        },
+        "signal_strength": 10.8,
+        "signal_detail": {
+          "funding_event:generic": 7.0,
+          "news_mention:generic": 24.0
+        },
+        "timing_bonus": 15.0
+      }
+    },
+    "top_signals": [
+      "funding_event:generic",
+      "news_mention:generic",
+      "news_mention:generic",
+      "news_mention:generic",
+      "news_mention:generic"
+    ],
+    "urgency": "medium",
+    "action_window_days": 60,
+    "signals_count": 7
+  },
+  {
+    "company_id": "adyen",
+    "company_name": "Adyen",
+    "scored_at": "2026-12-18T12:14:30.129927+00:00",
+    "score": {
+      "total": 40.9,
+      "max": 100,
+      "tier": "C",
+      "breakdown": {
+        "icp_fit": 20.0,
+        "icp_detail": {
+          "employee_count": 0.0,
+          "funding_stage": 0.0,
+          "industry": 20.0,
+          "geography": 0.0
+        },
+        "signal_strength": 5.9,
+        "signal_detail": {
+          "product_launch:generic": 5.0,
+          "news_mention:generic": 12.0
+        },
+        "timing_bonus": 15.0
+      }
+    },
+    "top_signals": [
+      "product_launch:generic",
+      "news_mention:generic",
+      "news_mention:generic",
+      "news_mention:generic"
+    ],
+    "urgency": "low",
+    "action_window_days": 90,
+    "signals_count": 4
+  },
+  {
+    "company_id": "confluent",
+    "company_name": "Confluent",
+    "scored_at": "2026-12-18T12:14:30.132288+00:00",
+    "score": {
+      "total": 20.0,
+      "max": 100,
+      "tier": "D",
+      "breakdown": {
+        "icp_fit": 20.0,
+        "icp_detail": {
+          "employee_count": 0.0,
+          "funding_stage": 0.0,
+          "industry": 20.0,
+          "geography": 0.0
+        },
+        "signal_strength": 0.0,
+        "signal_detail": {},
+        "timing_bonus": 0.0
+      }
+    },
+    "top_signals": [],
+    "urgency": "monitor",
+    "action_window_days": 90,
+    "signals_count": 0
+  }
+]

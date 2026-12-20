@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "huggingface",
   "created_at": "2026-06-03T17:25:17.754407+00:00",
-  "last_updated": "2026-12-19T11:41:05.253735+00:00",
+  "last_updated": "2026-12-20T11:48:56.773684+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -18,27 +18,11 @@
   "known_contacts": [],
   "signal_history": [
     {
-      "signal_id": "huggingface-funding_event-2026-09-21-4a7895e58b02",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "NVIDIA to Acquire Hugging Face for Approximately $12.7 Billion in Strategic Pivot After Earlier Investment Rejection - finance.biggo.com",
-      "detected_at": "2026-09-21T00:05:00+00:00",
-      "importance_score": 7.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-21-143242de9df1",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Worried About Hugging Face? Microsoft and Amazon Got Exposed Most Among Hyperscalers - 24/7 Wall St.",
       "detected_at": "2026-09-21T12:12:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-21-7c9419a69ebe",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Dig: Hugging Face — Nvidia ACQ premature (agreement ≠ closed; H1 2027) - Dealroom",
-      "detected_at": "2026-09-20T14:35:16+00:00",
       "importance_score": 4.0
     },
     {
@@ -87,14 +71,6 @@
       "signal_subtype": "generic",
       "title": "Treasury Secretary Says OpenAI Managers Are to Blame for Hugging Face Breach, Not AI Agents - Gizmodo",
       "detected_at": "2026-09-21T19:50:44+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-58c529819875",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Thematic Brief on AI Agents, Misalignment and the Risk of Losing Human Control - Welcome to the United Nations",
-      "detected_at": "2026-09-21T10:20:02+00:00",
       "importance_score": 4.0
     },
     {
@@ -183,22 +159,6 @@
       "signal_subtype": "generic",
       "title": "OpenAI and Anthropic Neared Deal to Stress-Test Each Other’s AI - The Information",
       "detected_at": "2026-09-21T13:55:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-7c9419a69ebe",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Dig: Hugging Face — Nvidia ACQ premature (agreement ≠ closed; H1 2027) - Dealroom",
-      "detected_at": "2026-09-20T14:35:16+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-937156d45652",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "UN says AI safeguards can’t wait for certainty - The Verge",
-      "detected_at": "2026-09-21T10:18:06+00:00",
       "importance_score": 4.0
     },
     {
@@ -11439,6 +11399,78 @@
       "signal_subtype": "generic",
       "title": "Former OpenAI staffers allege safety details were cut from Hugging Face incident report - Crypto Briefing",
       "detected_at": "2026-12-17T20:43:58+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "huggingface-leadership_change-2026-12-20-4fa7a271669b",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "Hugging Face’s CEO raises a disturbing question about Anthropic and safety - LinkedIn",
+      "detected_at": "2026-12-18T15:30:14+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-20-2c01064ed4c0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
+      "detected_at": "2026-12-19T10:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-20-36e98e4ee67a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Security researchers identify malicious AI models on Hugging Face - SC Media",
+      "detected_at": "2026-12-18T16:50:58+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-20-7b2421374a2a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "China Opens Great Firewall to Google Scholar, Hugging Face - Seoul Economic Daily",
+      "detected_at": "2026-12-20T06:04:13+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-20-8826e0cc337e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "PyTorch and vLLM Bet on Hugging Face to Fix AI's Container Problem - futurumgroup.com",
+      "detected_at": "2026-12-19T12:10:14+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-20-b1b20983be77",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "What OpenAI researchers weren’t told after the Hugging Face hack - Fortune",
+      "detected_at": "2026-12-18T11:59:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-20-17d8dffac847",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "INTELLECT-4 - Prime Intellect",
+      "detected_at": "2026-12-19T04:15:55+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-20-f03cafcccf0f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end - The Guardian",
+      "detected_at": "2026-12-19T14:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-github_signal-2026-12-20-5ed5ab020522",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Three Ex-OpenAI Researchers Swear Hugging Face Attack Report Is Incomplete - Pasquale Pillitteri",
+      "detected_at": "2026-12-19T16:57:59+00:00",
       "importance_score": 3.5
     }
   ],

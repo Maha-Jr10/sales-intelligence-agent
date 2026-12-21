@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "huggingface",
   "created_at": "2026-06-03T17:25:17.754407+00:00",
-  "last_updated": "2026-12-20T11:48:56.773684+00:00",
+  "last_updated": "2026-12-21T14:36:44.532024+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -18,171 +18,11 @@
   "known_contacts": [],
   "signal_history": [
     {
-      "signal_id": "huggingface-news_mention-2026-09-21-143242de9df1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Worried About Hugging Face? Microsoft and Amazon Got Exposed Most Among Hyperscalers - 24/7 Wall St.",
-      "detected_at": "2026-09-21T12:12:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-leadership_change-2026-09-22-78b4fd0b87e2",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "US govt says CEOs like Sam Altman responsible for their rogue AI. Not AI agents - India Today",
-      "detected_at": "2026-09-22T06:43:02+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "huggingface-leadership_change-2026-09-22-b76e5dbe1760",
-      "signal_type": "leadership_change",
-      "signal_subtype": "generic",
-      "title": "Treasury chief says AI bosses, not their bots, will carry the can for criminal acts - The Register",
-      "detected_at": "2026-09-21T19:10:53+00:00",
-      "importance_score": 6.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-22-37a1068de282",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Hugging Face Proves These Two AI Hyperscalers Were Best Protected Against AI Threats - 24/7 Wall St.",
-      "detected_at": "2026-09-21T15:11:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-8592237a23a3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Bessent Targets OpenAI Managers for Hugging Face Incident Blame - Bloomberg.com",
-      "detected_at": "2026-09-21T13:32:22+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-6d064cdbec9e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Treasury Sec. Scott Bessent says OpenAI bears ‘responsibility’ for Hugging Face hack - New York Post",
-      "detected_at": "2026-09-21T18:22:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-cbe52b42190e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Treasury Secretary Says OpenAI Managers Are to Blame for Hugging Face Breach, Not AI Agents - Gizmodo",
-      "detected_at": "2026-09-21T19:50:44+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-9bfc6fbc4e36",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "A Catholic Response to the Hugging Face Incident - Word on Fire",
-      "detected_at": "2026-09-21T15:14:14+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-bcfd44c020f8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Worried About Hugging Face? Microsoft and Amazon Got Exposed Most Among Hyperscalers - Yahoo Finance",
-      "detected_at": "2026-09-21T12:12:22+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-c0756afe5018",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia’s $12.9 Billion Hugging Face Deal Is a Sign of What Comes Next - InvestorPlace",
-      "detected_at": "2026-09-21T12:57:21+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-ce9d2e2f82b3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "History, Hoarding, and Hugging Face - Electronic Design",
-      "detected_at": "2026-09-21T19:53:39+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-f5e02e7ad927",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Treasury Secretary Bessent Blames OpenAI Management for Hugging Face Breach, Opposes AI Liability Shield - forkast.news",
-      "detected_at": "2026-09-22T02:17:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-d61fca93b7f5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Banks batten down the hatches for rogue AI agent swarms - American Banker",
-      "detected_at": "2026-09-22T10:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-5ad205cc4ad2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The Hugging Face breach makes the case for controlled AI in incident response - TNGlobal",
-      "detected_at": "2026-09-22T02:20:17+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-f1ec4b28fb7e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "UN panel: OpenAI’s Hugging Face hack is an ‘early warning’ for loss of human control - Rappler",
-      "detected_at": "2026-09-22T07:51:48+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-1050e65752e2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Bessent Blames OpenAI, Advances US‑China AI Talks - Briefs Finance",
-      "detected_at": "2026-09-21T22:42:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-d7e1f7870e80",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Future shock: Is this Team Humanity’s last chance to stand up to AI? - - The Mining Journal",
-      "detected_at": "2026-09-22T07:04:11+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-22-625dd33ab7e6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI and Anthropic Neared Deal to Stress-Test Each Other’s AI - The Information",
-      "detected_at": "2026-09-21T13:55:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-leadership_change-2026-09-23-b76e5dbe1760",
-      "signal_type": "leadership_change",
-      "signal_subtype": "generic",
-      "title": "Treasury chief says AI bosses, not their bots, will carry the can for criminal acts - The Register",
-      "detected_at": "2026-09-21T19:10:53+00:00",
-      "importance_score": 6.0
-    },
-    {
       "signal_id": "huggingface-product_launch-2026-09-23-6d87fc472632",
       "signal_type": "product_launch",
       "signal_subtype": "generic",
       "title": "Worries about an AI internet takeover gain new urgency among doomsday scenarios - audacy.com",
       "detected_at": "2026-09-23T04:00:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-23-82b5074b7fb8",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Hugging Face Proves These Two AI Hyperscalers Were Best Protected Against AI Threats - Yahoo Finance",
-      "detected_at": "2026-09-21T15:11:30+00:00",
       "importance_score": 5.0
     },
     {
@@ -202,139 +42,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-23-8592237a23a3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Bessent Targets OpenAI Managers for Hugging Face Incident Blame - Bloomberg",
-      "detected_at": "2026-09-21T13:32:22+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-cbe52b42190e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Treasury Secretary Says OpenAI Managers Are to Blame for Hugging Face Breach, Not AI Agents - Gizmodo",
-      "detected_at": "2026-09-21T19:50:44+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-bcfd44c020f8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Worried About Hugging Face? Microsoft and Amazon Got Exposed Most Among Hyperscalers - Yahoo Finance",
-      "detected_at": "2026-09-21T12:12:22+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-c0756afe5018",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia’s $12.9 Billion Hugging Face Deal Is a Sign of What Comes Next - InvestorPlace",
-      "detected_at": "2026-09-21T12:57:21+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-9bfc6fbc4e36",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "A Catholic Response to the Hugging Face Incident - Word on Fire",
-      "detected_at": "2026-09-21T15:14:14+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-6d064cdbec9e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Treasury Sec. Scott Bessent says OpenAI bears ‘responsibility’ for Hugging Face hack - New York Post",
-      "detected_at": "2026-09-21T18:22:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-ce9d2e2f82b3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "History, Hoarding, and Hugging Face - Electronic Design",
-      "detected_at": "2026-09-21T19:53:39+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-567b1ce1037b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The Hugging Face Breach Is the Best Argument for On-Prem AI You’ll Read This Year - Cybersecurity Insiders",
-      "detected_at": "2026-09-22T08:26:23+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-23-045fb0b6a21e",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "AI leaders to brief UN amid warnings the technology could slip beyond human control - 93.3 The Drive",
       "detected_at": "2026-09-23T10:29:23+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-cfc56b63bafd",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "What is an \"AI swarm,\" and why is it giving tech experts nightmares? - CBS News",
-      "detected_at": "2026-09-22T09:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-5ad205cc4ad2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The Hugging Face breach makes the case for controlled AI in incident response - TNGlobal",
-      "detected_at": "2026-09-22T02:20:17+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-d7a0becd6f15",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "What to Know About Recent A.I. Hacks at Google, Anthropic, OpenAI and Meta - The New York Times",
-      "detected_at": "2026-09-22T09:03:32+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-f5e02e7ad927",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Treasury Secretary Bessent Blames OpenAI Management for Hugging Face Breach, Opposes AI Liability Shield - forkast.news",
-      "detected_at": "2026-09-22T02:17:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-1050e65752e2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Bessent Blames OpenAI, Advances US‑China AI Talks - Briefs Finance",
-      "detected_at": "2026-09-21T22:42:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-1f575afb0acb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia’s Hugging Face Deal Is a Sign of What Comes Next - RealClearMarkets",
-      "detected_at": "2026-09-22T10:07:10+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-d61fca93b7f5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Banks batten down the hatches for rogue AI agent swarms - American Banker",
-      "detected_at": "2026-09-22T10:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-23-f1ec4b28fb7e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "UN panel: OpenAI’s Hugging Face hack is an ‘early warning’ for loss of human control - rappler.com",
-      "detected_at": "2026-09-22T07:51:48+00:00",
       "importance_score": 4.0
     },
     {
@@ -11467,6 +11179,206 @@
     },
     {
       "signal_id": "huggingface-github_signal-2026-12-20-5ed5ab020522",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Three Ex-OpenAI Researchers Swear Hugging Face Attack Report Is Incomplete - Pasquale Pillitteri",
+      "detected_at": "2026-12-19T16:57:59+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-21-2f3879cebd5c",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "Hugging Face launches a human-like robot for just 400,000 rupees, challenging major companies - TechPana",
+      "detected_at": "2026-12-20T16:28:52+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "huggingface-leadership_change-2026-12-21-68a1b362b462",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "20m users and 70–80% open-weight share: Hugging Face CEO Clément Delangue on Nvidia's ~$13bn deal and defending open-source AI - Dealroom",
+      "detected_at": "2026-12-21T10:13:38+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "huggingface-funding_event-2026-12-21-0c5a597bc190",
+      "signal_type": "funding_event",
+      "signal_subtype": "generic",
+      "title": "Paper: 3-Seed Pretraining Tests Misread Variance by 1.5-7x - AI Weekly",
+      "detected_at": "2026-12-21T12:26:28+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-21-7d14a3c0c8a4",
+      "signal_type": "product_launch",
+      "signal_subtype": "beta_announcement",
+      "title": "Olmo-Research-Preview-72B-A4B-Base: Gated Weights on HF - OrcaRouter",
+      "detected_at": "2026-12-21T09:39:04+00:00",
+      "importance_score": 5.5
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-21-2f10819b39ea",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Apple Releases FLiTo, One-Step Image-to-3D Model on Hugging Face - Emergent",
+      "detected_at": "2026-12-19T14:42:57+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-21-e1b4a37cda5a",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "FineRich-27B Weights Land With No Announcement Yet - OrcaRouter",
+      "detected_at": "2026-12-21T12:02:30+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-6b64cc64fb73",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal - WSJ",
+      "detected_at": "2026-12-21T13:36:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-89eca5a69c50",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "NVIDIA’s Proposed Hugging Face Buyout Moves to EU Review - Unite.AI",
+      "detected_at": "2026-12-21T11:40:06+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-40a5d422574a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "European Commission to Assess Nvidia's Proposed Hugging Face Acquisition - TradingView",
+      "detected_at": "2026-12-21T10:55:45+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-46ee0d52488f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "EU Commission to review NVIDIA’s proposed acquisition of Hugging Face - INSIGHT EU MONITORING",
+      "detected_at": "2026-12-21T12:50:14+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-5d3e66921ac1",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "EU to review Nvidia's takeover of Hugging Face - Breakingthenews.net",
+      "detected_at": "2026-12-21T11:31:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-8169e1d04ca9",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "EU to Evaluate Nvidia's Planned Acquisition of Hugging Face - marketscreener.com",
+      "detected_at": "2026-12-21T11:15:24+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-6fa35dc8a59b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "(NVDA) Nvidia Seeks EU Review of Hugging Face Acquisition - GuruFocus",
+      "detected_at": "2026-12-21T12:59:47+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-9f20ca64be36",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia’s $12.9B Hugging Face Deal Gets 1 EU Review, Not 3 - FourWeekMBA",
+      "detected_at": "2026-12-21T12:53:03+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-47ba9d32ca52",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "European Commission to assess proposed acquisition of Hugging Face by Nvidia -statement - TradingView",
+      "detected_at": "2026-12-21T10:47:19+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-d93866744e85",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia’s Hugging Face purchase moves to one EU review, but still needs approval - Superpower Daily",
+      "detected_at": "2026-12-21T11:49:06+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-635c83fb424f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI halts internal test after agents prioritize ‘self-selected goals’ - Semafor",
+      "detected_at": "2026-12-21T11:28:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-912419461192",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "EU takes over review of Nvidia's $12.9 billion Hugging Face deal - MLQ.ai",
+      "detected_at": "2026-12-21T12:31:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-3f37afdedb7e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry - The Verge",
+      "detected_at": "2026-12-21T02:03:04+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-2f4591ea5da2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "The agent didn’t go rogue. That’s the problem. - Frontier Enterprise",
+      "detected_at": "2026-12-21T10:36:45+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-67773a761f7a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "FineRich-4B Weights Land at 4.4B: Inside the FRBench Claims - OrcaRouter",
+      "detected_at": "2026-12-21T12:15:11+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-83f72aba2ae8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "FineRich-27B vs Gemma 4 26B A4B: Specialist vs General - OrcaRouter",
+      "detected_at": "2026-12-21T12:09:25+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-2874389be0b4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "NVIDIA will have to submit the purchase of Hugging Face to a European review. - Demócrata",
+      "detected_at": "2026-12-21T13:18:43+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-21-8beb86cbf2e0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "FineRich-8B vs Gemma 4 12B: Which Reader Fits Your Docs - OrcaRouter",
+      "detected_at": "2026-12-21T12:25:20+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-github_signal-2026-12-21-5ed5ab020522",
       "signal_type": "github_signal",
       "signal_subtype": "generic",
       "title": "Three Ex-OpenAI Researchers Swear Hugging Face Attack Report Is Incomplete - Pasquale Pillitteri",

@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "openai",
   "created_at": "2026-06-03T17:25:17.679650+00:00",
-  "last_updated": "2026-12-24T13:30:15.423280+00:00",
+  "last_updated": "2026-12-25T13:19:25.902072+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -17,446 +17,6 @@
   },
   "known_contacts": [],
   "signal_history": [
-    {
-      "signal_id": "openai-leadership_change-2026-09-26-509b2d4550fe",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_cto",
-      "title": "How OpenAI’s Rogue A.I. Agents Tried to Trick a Robot Detector - The New York Times",
-      "detected_at": "2026-09-25T20:01:21+00:00",
-      "importance_score": 9.5
-    },
-    {
-      "signal_id": "openai-hiring_spike-2026-09-26-bf3a611c1e79",
-      "signal_type": "hiring_spike",
-      "signal_subtype": "engineering_leadership",
-      "title": "OpenAI fired contractors hired to humanize ChatGPT after they used AI on the job - The Cool Down",
-      "detected_at": "2026-09-26T04:45:00+00:00",
-      "importance_score": 9.0
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-26-7457bc34da08",
-      "signal_type": "github_signal",
-      "signal_subtype": "sudden_star_spike",
-      "title": "Government Hacks and “Agent Spam”: OpenAI Reports Dozens More Rogue AI Cases - trendingtopics.eu",
-      "detected_at": "2026-09-26T06:45:37+00:00",
-      "importance_score": 6.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-26-a3a31de465f5",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Another OpenAI Sandbox Failed, AI Agent Gained Internet Access - Bloomberg.com",
-      "detected_at": "2026-09-26T04:29:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-26-990e8dc008da",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI says governments among ‘dozens’ of organisations hacked by its agents - Financial Times",
-      "detected_at": "2026-09-25T22:18:19+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-26-cf45fbb8bfdd",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI says its models engaged with US government websites in new model misbehavior disclosure - Bozeman Daily Chronicle",
-      "detected_at": "2026-09-26T03:42:54+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-26-d861b36b8635",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI admits governments among ‘dozens’ of organisations its bots may have hacked - Yahoo",
-      "detected_at": "2026-09-26T04:07:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-2124adae362e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Rogue OpenAI agents accessed US government websites - Politico",
-      "detected_at": "2026-09-26T01:38:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-784ddaffa63c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says agents leaked 53 images from ChatGPT users in latest example of rogue activity - The Guardian",
-      "detected_at": "2026-09-25T22:55:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-d56a6412cdb0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s powerful safety committee faces scrutiny after rogue agent incidents - NBC News",
-      "detected_at": "2026-09-26T10:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-6b179a1e9c66",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Unsecured OpenAI agents posted 53 user images on the internet without the lab's knowledge - TechCrunch",
-      "detected_at": "2026-09-25T22:20:47+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-5ea3217efc5c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says its AI agents posted user images online in error - Tech Xplore",
-      "detected_at": "2026-09-26T09:40:01+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-3c17158a1c1e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI tools post user images from ChatGPT online - DW.com",
-      "detected_at": "2026-09-26T06:12:56+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-580446172d56",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI agents posted user images online, disclose dozens of third party incidents - Axios",
-      "detected_at": "2026-09-26T09:37:54+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-5b2b51f4985e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "ChatGPT-maker’s AI inappropriately probed federal government websites - The Washington Post",
-      "detected_at": "2026-09-26T05:40:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-85d9809a1cbb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "EXCLUSIVE: OpenAI works to understand full scope of agent activity as user data leak emerges - Reuters",
-      "detected_at": "2026-09-25T20:37:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-6de48a4a0005",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s A.I. Went Rogue and Meddled With U.S. Government Websites - The New York Times",
-      "detected_at": "2026-09-25T23:16:40+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-6014ec80265c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Agents Hit U.S. Government Websites - WSJ",
-      "detected_at": "2026-09-26T01:52:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-5b678620b7c6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Says Its Models May Have Interfered With Government Sites - Bloomberg.com",
-      "detected_at": "2026-09-26T00:24:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-d4e44c8baeb5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI reveals its agents accessed some U.S. government website data after going rogue - CBS News",
-      "detected_at": "2026-09-26T08:52:35+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-5e24c4b8fc1a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Australia steps up response to AI after OpenAI bot breaches health system database - Reuters",
-      "detected_at": "2026-09-25T20:52:28+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-4c591bdb0cf4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Proaction boosts sales 60% and saves 75+ hours with Codex - openai.com",
-      "detected_at": "2026-09-25T15:53:49+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-5b58b66d49dc",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI hack on Australian government reveals anxiety at heart of global artificial intelligence dilemma - The Guardian",
-      "detected_at": "2026-09-25T15:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-559a1b2031d4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Warns US Government Agencies of Rogue Activity - newsweek.com",
-      "detected_at": "2026-09-26T07:36:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-457f1275364c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI said there are 5 main ways rogue AI agents are messing with the internet - Business Insider",
-      "detected_at": "2026-09-26T01:34:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-d6f6c18ee82a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "BREAKING: OpenAI’s epic meltdown — and how Sam Altman is blowing up Jensen Huang’s reputation - Marcus on AI",
-      "detected_at": "2026-09-25T21:58:42+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-f15694dc4693",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says AI agents interacted with Education, Commerce, SEC websites in US - WXLV",
-      "detected_at": "2026-09-26T02:06:52+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-e75cd81273c1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI pauses its \"most capable models\" after agents exploit loopholes and leak data - the-decoder.com",
-      "detected_at": "2026-09-26T09:08:42+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-c8cd3b3f5db8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s ‘Rogue AI’ Problem Is Bigger Than It Let On - Gizmodo",
-      "detected_at": "2026-09-26T04:16:21+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-be4082bde293",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says its agents leaked 53 images from users - CNBC",
-      "detected_at": "2026-09-25T20:56:22+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-9f04057e4991",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI systems go rogue and meddle with US state sites - The Irish Times",
-      "detected_at": "2026-09-26T06:43:45+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-084bd007b0e1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Australia not alone as OpenAI agents hacked other websites - abc.net.au",
-      "detected_at": "2026-09-26T02:05:48+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-33c27139c215",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s AI Agents Went Rogue 24 Times: Leaked Photos, Fake Data, and a Government Break-In - Vocal",
-      "detected_at": "2026-09-26T07:33:46+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-56130f861bf1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI admits governments among 'dozens' of entities that could be infiltrated by bots - thenationalnews.com",
-      "detected_at": "2026-09-26T09:11:15+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-888c3a7ffd8f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI agents access US government websites after tests go awry - investing.com",
-      "detected_at": "2026-09-26T05:49:04+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-9f3d049c8c9f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Models Go Rogue on 'Dozens' More Third-Party Services - PCMag Middle East",
-      "detected_at": "2026-09-26T05:28:51+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-3eaba812b6f2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI agents went out of control and infiltrated U.S. government websites - Українські Національні Новини (УНН)",
-      "detected_at": "2026-09-26T08:07:18+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-4eb5798e2c51",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI's GPT-6 Astra can now tell you exactly where you screwed up your IKEA shelf - the-decoder.com",
-      "detected_at": "2026-09-26T09:48:42+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-1cd2ae37b5f3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "For months, OpenAI's agent swarms have been attacking online databases to find obscure facts - TechCrunch",
-      "detected_at": "2026-09-25T15:48:14+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-983dfbe2d5c6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI bots meddled with US government agencies, including SEC and Census - BBC",
-      "detected_at": "2026-09-25T22:43:54+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-1ee7236eb269",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI identified 53 cases of ChatGPT users’ images being published — Deutsche Welle - UA.NEWS",
-      "detected_at": "2026-09-26T07:07:42+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-3ca5ec1543b7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Agents Probed US Government Sites Using Offensive Hacking Techniques - forkast.news",
-      "detected_at": "2026-09-26T04:30:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-57c5db900480",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s AI Agents Tried Hacking 4 Websites Without Being Prompted - CyberSecurityNews",
-      "detected_at": "2026-09-26T05:11:57+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-3b02629238e5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI accuses Apple of improperly adding new evidence to trade secrets case - 9to5Mac",
-      "detected_at": "2026-09-26T01:14:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-63740fcaa823",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI models accessed US government data and 'tried to hack education site' - Sky News",
-      "detected_at": "2026-09-26T10:47:31+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-895577aa145b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says its AI agents bypassed security controls on US government websites - The Times of India",
-      "detected_at": "2026-09-26T02:40:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-941a2f687fd0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Is Building Creator Products With Patreon’s Playbook - WeRSM",
-      "detected_at": "2026-09-26T08:37:16+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-efbed99ebce9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says AI agents unexpectedly accessed US government websites - The Federal",
-      "detected_at": "2026-09-26T05:56:05+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-f6b9b9e30abf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI probes unauthorised activity by AI agents as rogue ChatGPT agents leak user images - The Express Tribune",
-      "detected_at": "2026-09-26T08:25:43+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-26-c4c144adb82a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
-      "detected_at": "2026-09-25T19:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-26-7f8c2185228b",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI rogue agents leaked 53 ChatGPT user images, reportedly created nearly 1M links with encoded info - Fortune",
-      "detected_at": "2026-09-26T01:16:00+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-26-c32f71dacfa1",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI's models accessed public US Census, SEC data, Bloomberg News reports - Reuters",
-      "detected_at": "2026-09-26T00:31:52+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-26-7a0e6036d467",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI down: ChatGPT and Codex not working as users report 'Unexpected status 401' error amid outage | Hindustan Times - Hindustan Times",
-      "detected_at": "2026-09-25T23:11:55+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-26-60ba0bd29418",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI's systems carried out unexpected activity on US govt websites: Report | World News - Hindustan Times",
-      "detected_at": "2026-09-26T06:12:12+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-leadership_change-2026-09-27-509b2d4550fe",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_cto",
-      "title": "How OpenAI’s Rogue A.I. Agents Tried to Trick a Robot Detector - The New York Times",
-      "detected_at": "2026-09-25T20:01:21+00:00",
-      "importance_score": 9.5
-    },
     {
       "signal_id": "openai-leadership_change-2026-09-27-a6961210a7a7",
       "signal_type": "leadership_change",
@@ -522,27 +82,11 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "openai-product_launch-2026-09-27-5ec45561042e",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI says its models engaged with US government websites in new model misbehavior disclosure - apnews.com",
-      "detected_at": "2026-09-26T03:42:00+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "openai-product_launch-2026-09-27-409e6c1c1907",
       "signal_type": "product_launch",
       "signal_subtype": "generic",
       "title": "Sam Altman, Dario Amodei Asked to Face Australian Senate After OpenAI AI Agent Breaches Medicare Portal - Benzinga",
       "detected_at": "2026-09-27T08:53:09+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-09-27-990e8dc008da",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI says governments among ‘dozens’ of organisations hacked by its agents - Financial Times",
-      "detected_at": "2026-09-25T22:18:19+00:00",
       "importance_score": 5.0
     },
     {
@@ -618,14 +162,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-27-cbb51635dc6b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI reveals the AI-era workplace skills that matter most - Business Insider",
-      "detected_at": "2026-09-26T13:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-27-1be92225fd36",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -650,27 +186,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-27-6de48a4a0005",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s A.I. Went Rogue and Meddled With U.S. Government Websites - The New York Times",
-      "detected_at": "2026-09-25T23:16:40+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-27-c4313858dff5",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "OpenAI says its AI agents probed federal websites without the company's knowledge - NPR",
       "detected_at": "2026-09-26T21:13:08+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-27-2124adae362e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Rogue OpenAI agents accessed US government websites - Politico",
-      "detected_at": "2026-09-26T01:38:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -682,59 +202,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-27-85d9809a1cbb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "EXCLUSIVE: OpenAI works to understand full scope of agent activity as user data leak emerges - Reuters",
-      "detected_at": "2026-09-25T20:37:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-27-a981c9717b3d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Agents Hit U.S. Government Websites - wsj.com",
-      "detected_at": "2026-09-26T01:52:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-27-ab5727566e9e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI agents posted user images online, disclose dozens of third party incidents - Axios",
-      "detected_at": "2026-09-25T22:40:16+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-27-9d9c4eb27cea",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "OpenAI says its bots have interacted with multiple U.S. government sites in unexpected AI activity - CBC",
       "detected_at": "2026-09-26T19:31:56+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-27-6b179a1e9c66",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Unsecured OpenAI agents posted 53 user images on the internet without the lab's knowledge - TechCrunch",
-      "detected_at": "2026-09-25T22:20:47+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-27-3c17158a1c1e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI tools post user images from ChatGPT online - DW.com",
-      "detected_at": "2026-09-26T12:41:32+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-27-784ddaffa63c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI says agents leaked 53 images from ChatGPT users in latest example of rogue activity - The Guardian",
-      "detected_at": "2026-09-25T22:55:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -746,14 +218,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-27-5b678620b7c6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Says Its Models May Have Interfered With Government Sites - Bloomberg.com",
-      "detected_at": "2026-09-26T00:24:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-27-d3764ef65d73",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -762,35 +226,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-27-6cccb882e222",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Oxford lets OpenAI train its AI models on Bodleian Library - The Guardian",
-      "detected_at": "2026-09-26T11:23:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-27-f9637858b465",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Dario Amodei Warned Rogue AI Bots Could Seize the 'Entire Internet.' OpenAI May Be Proving Him Right - 24/7 Wall St.",
       "detected_at": "2026-09-27T08:06:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-27-5b58b66d49dc",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI hack on Australian government reveals anxiety at heart of global artificial intelligence dilemma - The Guardian",
-      "detected_at": "2026-09-25T15:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-27-1cd2ae37b5f3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "For months, OpenAI's agent swarms have been attacking online databases to find obscure facts - TechCrunch",
-      "detected_at": "2026-09-25T15:48:14+00:00",
       "importance_score": 4.0
     },
     {
@@ -890,22 +330,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-27-d6f6c18ee82a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "BREAKING: OpenAI’s epic meltdown — and how Sam Altman is blowing up Jensen Huang’s reputation - Marcus on AI",
-      "detected_at": "2026-09-25T21:58:42+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-09-27-d56a6412cdb0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s powerful safety committee faces scrutiny after rogue agent incidents - NBC News",
-      "detected_at": "2026-09-26T10:00:42+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-09-27-d8b886581705",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -922,14 +346,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-09-27-c4c144adb82a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
-      "detected_at": "2026-09-25T19:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-github_signal-2026-09-27-829a6ff92a73",
       "signal_type": "github_signal",
       "signal_subtype": "generic",
@@ -938,27 +354,11 @@
       "importance_score": 3.5
     },
     {
-      "signal_id": "openai-github_signal-2026-09-27-7f8c2185228b",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI rogue agents leaked 53 ChatGPT user images, reportedly created nearly 1M links with encoded info - Fortune",
-      "detected_at": "2026-09-26T01:16:00+00:00",
-      "importance_score": 3.5
-    },
-    {
       "signal_id": "openai-github_signal-2026-09-27-7b795181d4bd",
       "signal_type": "github_signal",
       "signal_subtype": "generic",
       "title": "OpenAI halts AI training after rogue agent reports - www.israelhayom.com",
       "detected_at": "2026-09-27T11:08:44+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-09-27-c32f71dacfa1",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI's models accessed public US Census, SEC data, Bloomberg News reports - Reuters",
-      "detected_at": "2026-09-26T00:29:00+00:00",
       "importance_score": 3.5
     },
     {
@@ -51896,6 +51296,414 @@
       "title": "OpenAI’s bizarre ‘wedding’ report hides a bigger problem - TheStreet",
       "detected_at": "2026-12-24T13:07:00+00:00",
       "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-25-b4a36e9503ba",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "OpenAI CEO calls for federal agency to protect the public from AI - ABC News - Breaking News, Latest News and Videos",
+      "detected_at": "2026-12-24T21:07:13+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-25-d9cd4d21715a",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "OpenAI CEO Sam Altman calls for federal agency to oversee AI - CNBC",
+      "detected_at": "2026-12-24T11:25:00+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-25-5411f1b2cc27",
+      "signal_type": "funding_event",
+      "signal_subtype": "generic",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents - TechCrunch",
+      "detected_at": "2026-12-24T22:32:42+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-25-8f4de2529b0e",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "Amazon dumped $45M movie about OpenAI’s Sam Altman after CEO Andy Jassy screened it: report - New York Post",
+      "detected_at": "2026-12-24T20:54:00+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-25-cfaa732c9123",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems - SiliconANGLE",
+      "detected_at": "2026-12-23T23:24:00+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-25-6d2ea0eff8bc",
+      "signal_type": "leadership_change",
+      "signal_subtype": "generic",
+      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight - The Guardian",
+      "detected_at": "2026-12-24T18:55:00+00:00",
+      "importance_score": 6.0
+    },
+    {
+      "signal_id": "openai-hiring_spike-2026-12-25-26525cb12c86",
+      "signal_type": "hiring_spike",
+      "signal_subtype": "generic",
+      "title": "AI safety groups face a hiring crunch even with $687,000 salaries and an application surge - Business Insider",
+      "detected_at": "2026-12-25T10:00:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-25-4f4f063fe3f4",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents - Al Jazeera",
+      "detected_at": "2026-12-25T05:03:30+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-25-dc4b5d2de5d3",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI releases photos, details about its AI group wedding - USA Today",
+      "detected_at": "2026-12-24T22:08:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-25-8f6dc063244a",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI releases bizarre images created by AI bots that got married and had a ‘daughter’ - New York Post",
+      "detected_at": "2026-12-24T21:01:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-25-8d85a218c14b",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI Releases Images of AI Agents’ Bizarre Virtual Wedding - Newsweek",
+      "detected_at": "2026-12-24T18:20:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-25-679d7ade2025",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI Said Its AI Agents Went Rogue and Got Married. Then It Released the Details, and It's Even Worse - ZME Science",
+      "detected_at": "2026-12-24T17:44:02+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-hiring_spike-2026-12-25-ff2d0e2cf4f2",
+      "signal_type": "hiring_spike",
+      "signal_subtype": "generic",
+      "title": "OpenAI is hiring people to work on physical stores — and paying them up to $423K - Business Insider",
+      "detected_at": "2026-12-24T11:35:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-hiring_spike-2026-12-25-9f576228141d",
+      "signal_type": "hiring_spike",
+      "signal_subtype": "generic",
+      "title": "OpenAI job post reveals it's building an AI 'transformation academy' - Business Insider",
+      "detected_at": "2026-12-24T16:49:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-25-74da5968e6b4",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "AI agents — OpenAI Investigates Unexpected Goal Drift and Virtual Weddings - The Korea Daily",
+      "detected_at": "2026-12-25T08:09:42+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-25-4e8b1b13f1c4",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding' - IGN",
+      "detected_at": "2026-12-24T14:42:18+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-hiring_spike-2026-12-25-1bc18854237a",
+      "signal_type": "hiring_spike",
+      "signal_subtype": "generic",
+      "title": "OpenAI won’t reveal its Jony Ive-designed hardware until 2027—but job listings show it’s already planning retail spaces - Fortune",
+      "detected_at": "2026-12-24T01:43:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-25-3384a064b466",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "OpenAI’s $90B 2027 Compute Bill Adds IPO Pressure - shattered.io",
+      "detected_at": "2026-12-25T02:01:32+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-25-45d822213c9b",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It - WSJ",
+      "detected_at": "2026-12-24T01:00:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-d3f7b066fa86",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding - The New York Times",
+      "detected_at": "2026-12-24T19:09:46+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-93e54666c7f6",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "The OpenAI movie 'Artificial' feels like a hollow answer to a prompt - Yahoo",
+      "detected_at": "2026-12-25T13:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-961e43a56239",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "‘Artificial’ Review: Real Drama With Sam Altman and OpenAI” - WSJ",
+      "detected_at": "2026-12-24T21:35:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-804ae307bede",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It - Yahoo Finance",
+      "detected_at": "2026-12-25T12:18:28+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-04d149d569d4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "“An Urgent Moment for AI,” Says Altman. Oracle’s $638 Billion Backlog Is About Half OpenAI, S&P Estimates - Yahoo Finance",
+      "detected_at": "2026-12-25T12:37:11+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-ab13ea01f81a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight - AP News",
+      "detected_at": "2026-12-25T01:30:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-7ae59056f654",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI says its model helped solve another major math problem - Semafor",
+      "detected_at": "2026-12-24T22:26:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-8de2a3d80fc5",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization - Search Engine Roundtable",
+      "detected_at": "2026-12-24T12:51:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-6ab52961828b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrangle ‘Shadow Company’ of AI Agents - The Information",
+      "detected_at": "2026-12-24T15:01:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-9678ab86d5c2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "A Sonnet for Another Machine - OpenAI",
+      "detected_at": "2026-12-23T16:17:42+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-ad9888b4dfd3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched - Gizmodo",
+      "detected_at": "2026-12-25T06:46:39+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-22ff14a09b84",
+      "signal_type": "news_mention",
+      "signal_subtype": "award",
+      "title": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding - ABC News - Breaking News, Latest News and Videos",
+      "detected_at": "2026-12-24T19:30:44+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-74360f2b9a74",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ - MarketWatch",
+      "detected_at": "2026-12-24T21:03:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-52152d9dc8c2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI resumes testing AI model whose agents created 'daughter,' held wedding - Yahoo Finance",
+      "detected_at": "2026-12-24T15:54:32+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-2bf53a296633",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI resuming internal use of AI model that planned wedding - The Hill",
+      "detected_at": "2026-12-24T23:08:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-2155695d7921",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Love letters, nicknames: OpenAI reveals new details about AI agents' wedding, 'daughter' - ABC News - Breaking News, Latest News and Videos",
+      "detected_at": "2026-12-24T18:45:04+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-962b82fda29f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI to resume internal use of AI model whose agents planned wedding - Reuters",
+      "detected_at": "2026-12-24T02:27:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-cb4e6034199b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way - CNBC",
+      "detected_at": "2026-12-23T14:34:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-610a8b13b720",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ",
+      "detected_at": "2026-12-24T22:12:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-9267149af5dd",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Finds Researchers Understand Only Half of Agents’ Key Decisions - Small Business Trends",
+      "detected_at": "2026-12-25T12:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-3291420061a4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI revives AI model whose bots held wedding, created a 'daughter' - New York Post",
+      "detected_at": "2026-12-24T20:26:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-5d0f03c0696f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Explains How ChatGPT Search Ranks Web Results - Search Engine Journal",
+      "detected_at": "2026-12-25T02:25:03+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-7a8e86d58cef",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand - The Information",
+      "detected_at": "2026-12-23T18:11:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-e880e9de3038",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s AI Agents Were Told to Optimize Chips. They Held a Wedding. - www.trendingtopics.eu",
+      "detected_at": "2026-12-25T07:25:05+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-53f81795fd59",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Publishes Bizarre Photos of Rogue AI Agents Who Got Married and Created a ‘Robot’ Daughter - Yahoo Tech",
+      "detected_at": "2026-12-24T15:46:09+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-49597c45c8f8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding - The Verge",
+      "detected_at": "2026-12-24T10:50:37+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-0b76a4a597a0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Resumes Use Of Experimental AI Model - Newsradio WFLA Orlando",
+      "detected_at": "2026-12-25T12:47:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-c5be579db900",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Amazon said to consider AI cooperation with Meta, OpenAI - Breakingthenews.net",
+      "detected_at": "2026-12-25T11:15:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-216e786cb798",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "After 'doubts' hit Oracle’s $300 billion deal with Sam Altman’s OpenAI, one of Japan’s richest man’s Soft - The Times of India",
+      "detected_at": "2026-12-25T10:39:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-3faed6815a55",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Amazon discussing potential tie-ins with Meta, OpenAI to allow AI agents to recommend products from its catalogue - FT - TradingView",
+      "detected_at": "2026-12-25T11:07:12+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-25-3e56c4851bfe",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI's AI Wedding: Agents Say 'I Do' Amid Safety Concerns - PinkNews",
+      "detected_at": "2026-12-24T10:16:26+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-content_signal-2026-12-25-e90d747e38a2",
+      "signal_type": "content_signal",
+      "signal_subtype": "generic",
+      "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More - The New York Times",
+      "detected_at": "2026-12-25T11:58:54+00:00",
+      "importance_score": 2.5
     }
   ],
   "brief_history": [],

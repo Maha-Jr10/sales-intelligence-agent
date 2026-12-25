@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "stripe",
   "created_at": "2026-06-03T17:25:17.440750+00:00",
-  "last_updated": "2026-12-24T13:30:15.171329+00:00",
+  "last_updated": "2026-12-25T13:19:25.756890+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -18,123 +18,11 @@
   "known_contacts": [],
   "signal_history": [
     {
-      "signal_id": "stripe-funding_event-2026-09-26-46929df6a295",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "Tech Moves: Microsoft AI exec joins Niantic Spatial; Allen fund names first investment chief; Zillow AI leader heads to Stripe - GeekWire",
-      "detected_at": "2026-09-25T14:14:34+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "stripe-leadership_change-2026-09-26-a3a7a00f3171",
-      "signal_type": "leadership_change",
-      "signal_subtype": "generic",
-      "title": "Stripe Design Chief Katie Dill: AI Can Help Us Raise the Ceiling, Not Just the Floor - finance.biggo.com",
-      "detected_at": "2026-09-25T18:08:00+00:00",
-      "importance_score": 6.0
-    },
-    {
-      "signal_id": "stripe-product_launch-2026-09-26-f8b6b62f20fb",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Georgia announces plans to Stripe Sanford for Saturday’s game against Oklahoma - saturdaydownsouth.com",
-      "detected_at": "2026-09-25T16:17:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "stripe-product_launch-2026-09-26-8aed018ab93e",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "PayPal gains on report of renewed takeover interest - TradingView",
-      "detected_at": "2026-09-25T14:02:26+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "stripe-news_mention-2026-09-26-91e11dbfcdf0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "PayPal Stock Jumps on Fresh Takeover Chatter After Stripe Walks Away - Yahoo Finance",
-      "detected_at": "2026-09-25T17:00:28+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "stripe-news_mention-2026-09-26-58a5474af18f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "PYPL Stock Climbs On West Coast Takeover Rumors After Stripe Walk-Away Leaves Room For A New Bidder - stocktwits.com",
-      "detected_at": "2026-09-25T22:14:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "stripe-news_mention-2026-09-26-53946be9115a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Stripe Is Now a Security Company: Why OpenRouter's Alex Atallah Says Token Fraud Is About to Hit Tsunami Scale - finance.biggo.com",
-      "detected_at": "2026-09-26T01:08:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "stripe-news_mention-2026-09-26-4d47f59bb2b3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Indulge in spring fashion’s stripe hype with pieces from $7 - SMH.com.au",
-      "detected_at": "2026-09-25T19:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "stripe-funding_event-2026-09-27-46929df6a295",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "Tech Moves: Microsoft AI exec joins Niantic Spatial; Allen fund names first investment chief; Zillow AI leader heads to Stripe - GeekWire",
-      "detected_at": "2026-09-25T14:14:34+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "stripe-product_launch-2026-09-27-f8b6b62f20fb",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Georgia announces plans to Stripe Sanford for Saturday’s game against Oklahoma - Saturday Down South",
-      "detected_at": "2026-09-25T16:17:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "stripe-product_launch-2026-09-27-8aed018ab93e",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "PayPal gains on report of renewed takeover interest - TradingView",
-      "detected_at": "2026-09-25T14:02:26+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "stripe-news_mention-2026-09-27-91e11dbfcdf0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "PayPal Stock Jumps on Fresh Takeover Chatter After Stripe Walks Away - Yahoo Finance",
-      "detected_at": "2026-09-25T17:00:28+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "stripe-news_mention-2026-09-27-82652429b504",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "PYPL Stock Climbs On West Coast Takeover Rumors After Stripe Walk-Away Leaves Room For A New Bidder - TradingView",
-      "detected_at": "2026-09-25T22:14:35+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "stripe-news_mention-2026-09-27-762c5e3ebf7b",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "New addition to Sanford Stadium is perfect for Georgia's stripe out vs Oklahoma - Dawn of the Dawg",
       "detected_at": "2026-09-26T16:45:51+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "stripe-news_mention-2026-09-27-53946be9115a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Stripe Is Now a Security Company: Why OpenRouter's Alex Atallah Says Token Fraud Is About to Hit Tsunami Scale - finance.biggo.com",
-      "detected_at": "2026-09-26T01:08:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -12632,6 +12520,102 @@
       "title": "MSI Monitor with QD-OLED: Up to 750 Hz and RGB Stripe - Basic Tutorials",
       "detected_at": "2026-12-23T12:46:55+00:00",
       "importance_score": 2.5
+    },
+    {
+      "signal_id": "stripe-product_launch-2026-12-25-bb65f32afb47",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "Aave launches bank transfers for US users through Stripe’s Bridge - Crypto Briefing",
+      "detected_at": "2026-12-23T17:44:27+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "stripe-funding_event-2026-12-25-fce90b6e6a07",
+      "signal_type": "funding_event",
+      "signal_subtype": "generic",
+      "title": "Stripe's Bridge Opens a US Trust Bank Under a $45M Capital Floor - Cryptonews.net",
+      "detected_at": "2026-12-25T01:45:29+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "stripe-funding_event-2026-12-25-ff080e8cae13",
+      "signal_type": "funding_event",
+      "signal_subtype": "generic",
+      "title": "US OCC grants Stripe’s Bridge trust bank charter with $45m capital floor - LeapRate",
+      "detected_at": "2026-12-24T17:15:56+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "stripe-product_launch-2026-12-25-926a0a48bf5d",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Stripe Hype Christmas Eve Mailbag: Your Bengals questions answered - stripehype.com",
+      "detected_at": "2026-12-24T21:00:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "stripe-product_launch-2026-12-25-dfd5c673372a",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Stripe’s Bridge trust bank opened with a scaled-back launch, OCC letter shows - Cryptonews",
+      "detected_at": "2026-12-23T22:47:28+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "stripe-news_mention-2026-12-25-f4273f8e5fcc",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Stripe’s Bridge National Trust Bank Receives Federal Approval to Operate - Small Business Trends",
+      "detected_at": "2026-12-24T14:52:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "stripe-news_mention-2026-12-25-586b79de08df",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "PayPal Turned Down $60.50 From Stripe. Its Stock Is Still Down 4.3% in 2026 - TIKR.com",
+      "detected_at": "2026-12-24T16:04:38+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "stripe-news_mention-2026-12-25-243fb21f9022",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Revolut, Stripe, Qonto: Why Are All Fintechs Becoming Banks? - WEEX",
+      "detected_at": "2026-12-24T14:30:23+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "stripe-news_mention-2026-12-25-7c6d32ecb814",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Supreme Tonal Stripe Crewneck Sweater \"Red\" - SNKRDUNK",
+      "detected_at": "2026-12-24T13:16:43+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "stripe-news_mention-2026-12-25-3d99c7f339c3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Sandpoint Martial Arts — December Beginner and Advanced Youth Belt Testing - Bonner County Daily Bee",
+      "detected_at": "2026-12-24T09:11:49+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "stripe-news_mention-2026-12-25-e1fdc80058c1",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "MK Pick | KIRSH HOME Offers Up to 55% Off Bedding, Striped Comforters Under ₩100,000 - 매일경제",
+      "detected_at": "2026-12-25T00:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "stripe-github_signal-2026-12-25-294a7f8b0f81",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Japan's UKIYO-E ORIPA Reports Stripe Auto-Refunds and Losses Exceeding $123,500 - TradingView",
+      "detected_at": "2026-12-25T05:53:00+00:00",
+      "importance_score": 3.5
     }
   ],
   "brief_history": [],

@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "anthropic",
   "created_at": "2026-06-03T17:25:17.685609+00:00",
-  "last_updated": "2026-12-24T13:30:15.549123+00:00",
+  "last_updated": "2026-12-25T13:19:25.975562+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -17,486 +17,6 @@
   },
   "known_contacts": [],
   "signal_history": [
-    {
-      "signal_id": "anthropic-product_launch-2026-09-26-28a0a65b46e0",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Anthropic’s Blacklisting by the Pentagon Was Legal, Federal Judges Rule - The New York Times",
-      "detected_at": "2026-09-25T16:36:46+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-09-26-89cb54ed1797",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Anthropic’s founders seek voting control ahead of IPO - TechCrunch",
-      "detected_at": "2026-09-25T15:40:03+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-09-26-e27c26083b11",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Anthropic IPO 2026: What Investors Need To Know & How To Get Exposure Today With AI ETF AGIX - KraneShares",
-      "detected_at": "2026-09-25T19:25:41+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-09-26-27fd4cb722f3",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Anthropic IPO 2026: What Investors Need To Know And How To Get Exposure Today With AI ETF AGIX - Seeking Alpha",
-      "detected_at": "2026-09-26T04:30:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-09-26-571895dac0ac",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Appeals Court Sides With Pentagon Against Anthropic - Newser",
-      "detected_at": "2026-09-25T17:50:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-09-26-f57f7cbf415c",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Akamai Stock Surges. Why Its $11.6 Billion Anthropic Deal Is a Game Changer. - Barron's",
-      "detected_at": "2026-09-25T19:54:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-09-26-b95626487e3c",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Anthropic Signs $11.6 Billion Cloud Contract With Akamai, Gains Path to Stock Stake - Northeast Times",
-      "detected_at": "2026-09-25T20:38:05+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-09-26-7d99f6aab70f",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "AI Safety or Market Control? Anthropic Investor Joe Lonsdale Takes Aim at Tech Giants - Open Magazine",
-      "detected_at": "2026-09-26T04:55:32+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-09-26-df8ad46e084a",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Anthropic loses legal fight to shed DOD's designation as a 'supply-chain risk' - defenseone.com",
-      "detected_at": "2026-09-25T21:57:36+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-a8414598f3af",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "U.S. appeals court upholds Pentagon designation of Anthropic as supply chain risk - CNBC",
-      "detected_at": "2026-09-25T15:25:01+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-87c794e21cd5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "He’s Completely Terrified of AI—and He’s About to Make Billions Off It - WSJ",
-      "detected_at": "2026-09-25T23:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-88713cbea7e7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic to pay Akamai $11.6 billion over seven years in cloud deal - TechCrunch",
-      "detected_at": "2026-09-25T19:13:38+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-dd2ac5dccb74",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Shares of Akamai surge after deal with Anthropic. What Wall Street is saying - CNBC",
-      "detected_at": "2026-09-25T15:32:12+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-f21020cf4268",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "One company is at the center of a wave of rogue AI attacks - The Verge",
-      "detected_at": "2026-09-25T15:39:48+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-cde48406dbd2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Federal court says Pentagon can label Anthropic a supply chain risk - AP News",
-      "detected_at": "2026-09-25T17:03:55+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-388736448cbf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "US appeals court upholds Pentagon's blacklisting of Anthropic - Reuters",
-      "detected_at": "2026-09-25T17:54:58+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-c260da85fa04",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "DC appeals court sides with Pentagon on blacklist of Anthropic - The Hill",
-      "detected_at": "2026-09-25T15:48:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-638b2deda8fe",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "US court upholds Pentagon’s blacklisting of Anthropic - Al Jazeera",
-      "detected_at": "2026-09-25T17:18:05+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-150075da1e17",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "DC Circuit panel upholds Pentagon’s ban on Anthropic – so what comes next? - breakingdefense.com",
-      "detected_at": "2026-09-25T19:56:22+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-f7d797ccf022",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Court rules Pentagon can blacklist Anthropic for refusing to enable Claude features - Ars Technica",
-      "detected_at": "2026-09-25T21:36:20+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-ce192c761bcd",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Federal appeals court upholds Pentagon designation of Anthropic as supply chain risk - ABC News - Breaking News, Latest News and Videos",
-      "detected_at": "2026-09-25T22:29:01+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-d522c47ddb6c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Federal court says U.S. government can label Anthropic a supply chain risk - CBS News",
-      "detected_at": "2026-09-25T23:33:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-714bb9e7b848",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Claude computes a nine-loop amplitude in N=4 super-Yang-Mills - Anthropic",
-      "detected_at": "2026-09-25T17:44:53+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-af8663794641",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic investor Lonsdale says AI firms stoking fear to sway policy - Reuters",
-      "detected_at": "2026-09-25T18:55:20+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-1eed2b76bd47",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Federal appeals court rules Pentagon can blacklist Anthropic - The Washington Post",
-      "detected_at": "2026-09-26T00:58:51+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-877a5b8ea550",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic's Pentagon blacklist upheld in US appeals court: How the conflict unfolded - Reuters",
-      "detected_at": "2026-09-25T20:09:21+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-f56d59650574",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic rolls out up to $250 in free Claude Code credits, but only for cloud sessions - BleepingComputer",
-      "detected_at": "2026-09-25T16:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-166069ffd9c3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic Loses Appeals Court Bid to Overturn Pentagon ‘Supply Chain Risk’ Label - lawcommentary.com",
-      "detected_at": "2026-09-25T22:49:47+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-67dd6f613c21",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "DC Circuit finds Pentagon justified in labeling Anthropic ‘supply chain risk’ - Courthouse News",
-      "detected_at": "2026-09-25T18:13:48+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-7ed745c644f7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic Faces Court Setback on US Supply Chain Risk Label - Bloomberg.com",
-      "detected_at": "2026-09-25T19:15:41+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-2e7e4deace9a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Appeals Court Lets the Pentagon Designate Anthropic a Supply-Chain Risk - WIRED",
-      "detected_at": "2026-09-25T16:58:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-59666bacc93b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Appeals Court Allows Pentagon to Label Anthropic a National Security Risk - Business Insider",
-      "detected_at": "2026-09-25T16:19:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-0110e870caee",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Accenture (ACN) Joins Anthropic’s AI Safety Effort. Can it Turn Evaluation into Profits? - Yahoo Finance",
-      "detected_at": "2026-09-25T23:36:31+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-90e11100b742",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "U.S. Appeals Court Upholds Pentagon Labeling Anthropic a Security Risk - WSJ",
-      "detected_at": "2026-09-25T17:40:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-8bfef01a1e24",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Federal Appeals Court Backs Pentagon’s Anthropic Blacklisting - Gizmodo",
-      "detected_at": "2026-09-25T19:50:08+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-8f5064ee4f83",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Appeals court declines to block Pentagon’s blacklisting of Anthropic - New York Post",
-      "detected_at": "2026-09-25T18:57:25+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-067ae98378d0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Federal court allows the U.S. government to label Anthropic a supply chain risk - Fast Company",
-      "detected_at": "2026-09-25T18:35:21+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-e3d20880d235",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "US Appeals Court Backs Pentagon Blacklisting of Anthropic - BankInfoSecurity",
-      "detected_at": "2026-09-25T22:19:23+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-c7a4c978779d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Akamai: Deal With Anthropic Boosts Existing AI-Driven Tailwind, But Risks Cloud Horizon - Seeking Alpha",
-      "detected_at": "2026-09-26T06:42:22+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-3ad1fdafffbe",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Appeals court sides with Pentagon on labeling Anthropic security risk - upi.com",
-      "detected_at": "2026-09-25T18:42:57+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-445c86dc8107",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "D.C. Circuit upholds Pentagon Anthropic ban - Punchbowl News",
-      "detected_at": "2026-09-25T16:40:21+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-293cc6d88885",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "‘Our industry sees the risks and is concerned’: European tech leaders join calls for AI slowdown - Fortune",
-      "detected_at": "2026-09-25T16:35:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-167c2f16eed9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "AKAM’s $11.6B Anthropic Deal Has Wall Street Rethinking The Stock — What Analysts See - Yahoo Finance",
-      "detected_at": "2026-09-25T20:01:27+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-d64ae265226b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Federal appeals court upholds Pentagon's blacklisting of Anthropic in AI dispute - qz.com",
-      "detected_at": "2026-09-25T17:01:56+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-eb9a5ae15100",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Akamai (AKAM) Lands an $11.6 Billion Anthropic Deal - Yahoo Finance",
-      "detected_at": "2026-09-26T01:01:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-446a4574c9e3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The Anthropic S-1 That Was Expected After Labor Day Still Hasn’t Arrived - forkast.news",
-      "detected_at": "2026-09-26T02:14:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-baa55870f3ae",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Akamai Technologies' Anthropic Deal Improves Cloud Business Visibility, Oppenheimer Says - Yahoo Finance",
-      "detected_at": "2026-09-25T16:56:51+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-3776a6e724a8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "7-Year, $11.6B Anthropic Deal Drives Akamai Cloud Buildout - BankInfoSecurity",
-      "detected_at": "2026-09-25T22:21:33+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-0129ce1e05b0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Federal appeals court agrees with Pentagon: Anthropic is a 'national security risk' for America - The Times of India",
-      "detected_at": "2026-09-26T04:41:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-7c4072f6137f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Microsoft Bundles Copilot Features to Challenge Anthropic and OpenAI in the Workplace - PYMNTS.com",
-      "detected_at": "2026-09-25T16:52:07+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-af710d42561a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Could OpenAI and Anthropic going public backfire? - Yahoo Finance",
-      "detected_at": "2026-09-25T15:08:45+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-e02f91015156",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic Loses Pentagon Supply-Chain Case in Split Appeals Court Ruling - Kingy AI",
-      "detected_at": "2026-09-26T04:07:30+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-c479e85f5fd1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Akamai signs $11.6B deal, the 'largest contract in company's history,' with Anthropic - bizjournals.com",
-      "detected_at": "2026-09-25T18:25:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-e6dc6daeb5aa",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "US appeals court upholds Pentagon's designation of Anthropic as a 'supply-chain risk' - Yahoo Finance",
-      "detected_at": "2026-09-25T20:08:34+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-7533832efff4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "D.C. Circuit upholds Pentagon ban on Anthropic’s Claude over national security risk - Florida’s Voice",
-      "detected_at": "2026-09-25T20:55:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-7307b2f32a39",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "U.S. asks OpenAI and Anthropic to hold back new models from UK tester pending American review - Briefs Finance",
-      "detected_at": "2026-09-26T04:05:18+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-0fdb674b8ddb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Salesforce: Anthropic Stake Gives Optionality To Retire $25 Billion Share Repurchase Debt - Seeking Alpha",
-      "detected_at": "2026-09-25T17:58:36+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-08a294d9d1f3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic’s 950 AI Agents Uncover CRISPR-Like Enzyme System: A New Frontier in Biological Discovery - forkast.news",
-      "detected_at": "2026-09-26T05:20:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-f33e86a90138",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic supply-chain designation upheld in AI military dispute - investing.com",
-      "detected_at": "2026-09-25T17:16:36+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-26-c1470f23ca89",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic inks US$12bn deal with Akamai - Taipei Times",
-      "detected_at": "2026-09-25T16:00:00+00:00",
-      "importance_score": 4.0
-    },
     {
       "signal_id": "anthropic-leadership_change-2026-09-27-c0da0ad052b0",
       "signal_type": "leadership_change",
@@ -578,43 +98,11 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "anthropic-product_launch-2026-09-27-28a0a65b46e0",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Anthropic’s Blacklisting by the Pentagon Was Legal, Federal Judges Rule - The New York Times",
-      "detected_at": "2026-09-25T16:36:46+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-09-27-a01d9c252b21",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Anthropic's IPO Was Just Delayed to November. Here's the One Number That Has Me Even More Excited. - The Motley Fool",
-      "detected_at": "2026-09-26T12:00:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-09-27-e470484a5ae3",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Federal appeals court rules Pentagon’s blacklist of Anthropic was legal - CNN",
-      "detected_at": "2026-09-25T21:02:39+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "anthropic-funding_event-2026-09-27-874ef8961d07",
       "signal_type": "funding_event",
       "signal_subtype": "ipo",
       "title": "Anthropic's IPO is a $300 billion test for Amazon - Yahoo Finance",
       "detected_at": "2026-09-27T01:47:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-09-27-89cb54ed1797",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Anthropic’s founders seek voting control ahead of IPO - TechCrunch",
-      "detected_at": "2026-09-25T15:40:03+00:00",
       "importance_score": 5.0
     },
     {
@@ -674,22 +162,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "anthropic-news_mention-2026-09-27-a8414598f3af",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "U.S. appeals court upholds Pentagon designation of Anthropic as supply chain risk - CNBC",
-      "detected_at": "2026-09-25T15:25:01+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-27-f7d797ccf022",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Court rules Pentagon can blacklist Anthropic for refusing to enable Claude features - Ars Technica",
-      "detected_at": "2026-09-25T21:36:20+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "anthropic-news_mention-2026-09-27-6cf14532ae25",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -706,27 +178,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "anthropic-news_mention-2026-09-27-88713cbea7e7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic to pay Akamai $11.6 billion over seven years in cloud deal - TechCrunch",
-      "detected_at": "2026-09-25T19:13:38+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "anthropic-news_mention-2026-09-27-4da02c447d84",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Elon Musk admits Grok trails Anthropic by years, yet claims his agentic AI is exploding 100% monthly - Wccftech",
       "detected_at": "2026-09-26T19:02:16+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-27-f63f0e6c3dd6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Appeals court allows Pentagon to label Anthropic a national security risk - Politico",
-      "detected_at": "2026-09-25T17:18:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -738,75 +194,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "anthropic-news_mention-2026-09-27-cde48406dbd2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Federal court says Pentagon can label Anthropic a supply chain risk - apnews.com",
-      "detected_at": "2026-09-25T18:21:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-27-388736448cbf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "US appeals court upholds Pentagon's blacklisting of Anthropic - Reuters",
-      "detected_at": "2026-09-25T17:54:58+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-27-c260da85fa04",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "DC appeals court sides with Pentagon on blacklist of Anthropic - The Hill",
-      "detected_at": "2026-09-25T15:48:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-27-638b2deda8fe",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "US court upholds Pentagon’s blacklisting of Anthropic - Al Jazeera",
-      "detected_at": "2026-09-25T17:18:05+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-27-af8663794641",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic investor Lonsdale says AI firms stoking fear to sway policy - Reuters",
-      "detected_at": "2026-09-25T18:55:20+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-27-f56d59650574",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic rolls out up to $250 in free Claude Code credits, but only for cloud sessions - BleepingComputer",
-      "detected_at": "2026-09-25T16:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-27-150075da1e17",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "DC Circuit panel upholds Pentagon’s ban on Anthropic – so what comes next? - Breaking Defense",
-      "detected_at": "2026-09-25T19:56:22+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "anthropic-news_mention-2026-09-27-058d12b77ddb",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Anthropic commits $11.6 billion to Akamai for CPU capacity, not GPUs - mixed-news.com",
       "detected_at": "2026-09-27T09:22:30+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-27-dd2ac5dccb74",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Shares of Akamai surge after deal with Anthropic. What Wall Street is saying - CNBC",
-      "detected_at": "2026-09-25T15:32:12+00:00",
       "importance_score": 4.0
     },
     {
@@ -818,27 +210,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "anthropic-news_mention-2026-09-27-ce192c761bcd",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Federal appeals court upholds Pentagon designation of Anthropic as supply chain risk - abcnews.com",
-      "detected_at": "2026-09-25T22:29:01+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "anthropic-news_mention-2026-09-27-b2493e8921f7",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "OpenAI, Anthropic said to probe 'tens of thousands' of AI incidents - breakingthenews.net",
       "detected_at": "2026-09-26T22:59:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-27-2e7e4deace9a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Appeals Court Lets the Pentagon Designate Anthropic a Supply-Chain Risk - WIRED",
-      "detected_at": "2026-09-25T16:58:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -866,22 +242,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "anthropic-news_mention-2026-09-27-166069ffd9c3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic Loses Appeals Court Bid to Overturn Pentagon ‘Supply Chain Risk’ Label - lawcommentary.com",
-      "detected_at": "2026-09-25T22:49:47+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-27-1eed2b76bd47",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Federal appeals court rules Pentagon can blacklist Anthropic - The Washington Post",
-      "detected_at": "2026-09-26T00:58:51+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "anthropic-news_mention-2026-09-27-091f8a8ec039",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -898,27 +258,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "anthropic-news_mention-2026-09-27-90e11100b742",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "U.S. Appeals Court Upholds Pentagon Labeling Anthropic a Security Risk - wsj.com",
-      "detected_at": "2026-09-25T17:40:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "anthropic-news_mention-2026-09-27-a62da920283c",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Judges Uphold Anthropic's Pentagon Blacklist - PCMag",
       "detected_at": "2026-09-26T14:39:19+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-09-27-293cc6d88885",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "‘Our industry sees the risks and is concerned’: European tech leaders join calls for AI slowdown - Fortune",
-      "detected_at": "2026-09-25T16:35:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -52119,6 +51463,334 @@
       "signal_subtype": "generic",
       "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says - Yahoo Finance",
       "detected_at": "2026-12-22T20:39:37+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "anthropic-leadership_change-2026-12-25-8ccff55ca4be",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "Anthropic expects AI that can improve itself by next summer, and its CEO wants a speed limit - Yahoo Tech",
+      "detected_at": "2026-12-25T08:54:33+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "anthropic-hiring_spike-2026-12-25-13c1aad6f391",
+      "signal_type": "hiring_spike",
+      "signal_subtype": "generic",
+      "title": "AI safety groups face a hiring crunch even with $687,000 salaries and an application surge - Business Insider",
+      "detected_at": "2026-12-25T10:00:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-product_launch-2026-12-25-12d1b4c5ec9f",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Anthropic gave Claude a new rule: Don’t kill all humans. Feel better now? - The Boston Globe",
+      "detected_at": "2026-12-23T16:17:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-product_launch-2026-12-25-e4c8ad3d9564",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Anthropic Just Released 2 New Versions of Claude. Here's Which One You Should Actually Use - Inc.com",
+      "detected_at": "2026-12-24T14:01:05+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-product_launch-2026-12-25-1b715b6cd7a9",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release - Forbes",
+      "detected_at": "2026-12-24T17:50:58+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-product_launch-2026-12-25-523fb30ceb6f",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Why scientists are pushing back against Anthropic’s Claude AI restrictions - Scientific American",
+      "detected_at": "2026-12-23T16:30:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-product_launch-2026-12-25-88c13ee12fee",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Anthropic Stock Can Gain Another 30%, According to Citi - Barron's",
+      "detected_at": "2026-12-23T19:31:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-product_launch-2026-12-25-fa4cd5690224",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027 - MarketWatch",
+      "detected_at": "2026-12-23T21:44:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-0d34d6b2beee",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents - WSJ",
+      "detected_at": "2026-12-23T23:02:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-28f72d0ee6ff",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - Yahoo Finance",
+      "detected_at": "2026-12-25T09:50:45+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-4cc4e9433581",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic turns cryptography on its head with more than 200 new results - Scientific American",
+      "detected_at": "2026-12-23T17:45:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-af845a481c1b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\" - The Decoder",
+      "detected_at": "2026-12-24T09:45:30+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-957d97ce33b6",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked. - The Atlantic",
+      "detected_at": "2026-12-23T17:07:55+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-c0e76d3c6a46",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Tools for building a golden library for all of mathematics - Anthropic",
+      "detected_at": "2026-12-23T20:49:09+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-2d32e4820b2f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Why Anthropic Stock Surged Today - The Motley Fool",
+      "detected_at": "2026-12-23T22:12:01+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-be20196c84e7",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Why Anthropic Stock Surged Today - Yahoo Finance",
+      "detected_at": "2026-12-23T22:32:01+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-6b4560b68ae2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Jim Cramer Called Anthropic 'One of the Top Stocks You Consider for Your Kids.' Today It's Climbing 3% and Is Up 80% in a Month - 24/7 Wall St.",
+      "detected_at": "2026-12-24T14:52:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-c004f9149346",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Chinese podcast platform blocks Anthropic's 'aggressive' web crawlers, accusing it of double standards - SiliconANGLE",
+      "detected_at": "2026-12-25T01:47:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-a43d6166d48d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Better AI Stock: Nvidia vs. Anthropic - The Motley Fool",
+      "detected_at": "2026-12-23T19:25:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-738e875242ec",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic Researcher Reveals AI ‘Shadow Company’ Running Operations - Newsweek",
+      "detected_at": "2026-12-23T17:08:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-127ed730ec7b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic or Nvidia: Which AI Stock Wins in 2027? - The Motley Fool",
+      "detected_at": "2026-12-23T21:30:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-f31f67d36012",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get - The Decoder",
+      "detected_at": "2026-12-23T20:23:10+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-e7259a235671",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures - Nautilus | Science Connected",
+      "detected_at": "2026-12-24T20:01:36+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-dddf7bb7628d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus - The Motley Fool",
+      "detected_at": "2026-12-24T21:48:42+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-0a0d37150673",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic, Cybersecurity Stocks Are Must-Owns, Says This Money Manager - Barron's",
+      "detected_at": "2026-12-23T19:36:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-e151a0ecdbea",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "ANT: Anthropic Stock Hits All-Time High. Is That the Gift That Keeps on Giving? - TradingView",
+      "detected_at": "2026-12-25T09:19:26+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-cd1b7ea0c643",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy? - The Motley Fool",
+      "detected_at": "2026-12-25T10:43:01+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-4ac0b68c8c1e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic Stock Extends Rebound, Nears Record High - Investor's Business Daily",
+      "detected_at": "2026-12-24T18:07:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-9739ee29b921",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner - The Hacker News",
+      "detected_at": "2026-12-23T19:36:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-bf030298dc32",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake - Yahoo Finance",
+      "detected_at": "2026-12-24T22:10:06+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-7663f945a981",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Own Amazon For Anthropic? Its Stock Has Paid Little - Trefis",
+      "detected_at": "2026-12-24T17:34:28+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-649e4ed213b0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap) - The Motley Fool",
+      "detected_at": "2026-12-24T17:36:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-ce5fde0cac89",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows - CNBC",
+      "detected_at": "2026-12-23T15:35:38+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-2666e361815e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "What OpenAI’s New Cry for Help Means for Anthropic Stock - Barron's",
+      "detected_at": "2026-12-24T15:29:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-92c05bfbefad",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Researchers identify security vulnerabilities in Anthropic agent monitoring systems - SC Media",
+      "detected_at": "2026-12-24T22:34:47+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-25-97d42d90640b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn - The Verge",
+      "detected_at": "2026-12-23T16:07:21+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-github_signal-2026-12-25-d3ce15f09229",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Anthropic's internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude - Fortune",
+      "detected_at": "2026-12-23T13:55:00+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "anthropic-github_signal-2026-12-25-d8f678ce8d0e",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue - NPR",
+      "detected_at": "2026-12-24T09:47:59+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "anthropic-github_signal-2026-12-25-406574917e0e",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Anthropic Reportedly Doesn't Understand or Even Meaningfully Monitor Its Frontier AIs, and They're Running Wildly Amok - Futurism",
+      "detected_at": "2026-12-23T19:51:02+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "anthropic-github_signal-2026-12-25-8222576c6aee",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Anthropic is increasingly run by an army of AI agents – leaving human workers scrambling to keep up: report - New York Post",
+      "detected_at": "2026-12-23T23:15:00+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "anthropic-github_signal-2026-12-25-8e3fa4b06aa6",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "AI safety report reveals new details about Anthropic’s internal agent swarms - SiliconANGLE",
+      "detected_at": "2026-12-23T23:43:00+00:00",
       "importance_score": 3.5
     }
   ],

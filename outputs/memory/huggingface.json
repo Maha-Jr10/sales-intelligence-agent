@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "huggingface",
   "created_at": "2026-06-03T17:25:17.754407+00:00",
-  "last_updated": "2026-12-26T12:39:47.635246+00:00",
+  "last_updated": "2026-12-27T12:52:05.069399+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -18,171 +18,11 @@
   "known_contacts": [],
   "signal_history": [
     {
-      "signal_id": "huggingface-product_launch-2026-09-28-bd06e2768120",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "Nvidia Launches New Safety Platform, Says It Can Prevent AI Agents From Going Rogue - Forbes",
-      "detected_at": "2026-09-28T10:15:52+00:00",
-      "importance_score": 7.5
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-28-ddbdd5833d89",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "Nvidia launches AI security tools to prevent agent breaches - Yahoo Finance Australia",
-      "detected_at": "2026-09-28T10:02:10+00:00",
-      "importance_score": 7.5
-    },
-    {
-      "signal_id": "huggingface-funding_event-2026-09-28-1287f0ec9fbc",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "Nvidia launches AI safety tool to contain rogue agents - capitalbrief.com",
-      "detected_at": "2026-09-28T11:18:00+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-28-a89429833a86",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Nvidia releases AI safety software it says could have stopped Hugging Face hack - Reuters",
-      "detected_at": "2026-09-28T09:56:29+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-28-3fd9abaaaf2a",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Nvidia releases software platform to stop AI agents from misbehaving - CNBC",
-      "detected_at": "2026-09-28T09:00:02+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-28-41017e25f1e2",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Nvidia releases AI safety tools after Hugging Face hack - Latest news from Azerbaijan",
-      "detected_at": "2026-09-28T10:47:58+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-28-7a27c7228204",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI Notifies Dozens of Organizations as Hugging Face Incident Review Expands - citybiz",
-      "detected_at": "2026-09-28T09:43:09+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-e0ba73c281bf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia unveils security platform to stop AI agents from going rogue after new, troubling incidents - Daily Breeze",
-      "detected_at": "2026-09-28T12:32:11+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-1f3e3202c3b6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia says its new OpenShell platform can stop AI agents from going rogue - CBS News",
-      "detected_at": "2026-09-28T12:36:24+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-f60331e882d0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Hugging My Face: When AI Agents Go Rogue — A Hospitality Wake-Up Call - Hospitality Net",
-      "detected_at": "2026-09-28T07:47:27+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-04cecd5d775b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Researchers rebuilt exactly how 700 AI agents hacked Hugging Face: a 900-link chain trick - WION",
-      "detected_at": "2026-09-27T22:05:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-3b1c3d9c2045",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Jensen Huang's Nvidia unveils AI agent safety platform - Billionaires.Africa",
-      "detected_at": "2026-09-28T10:51:51+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-28-da3a3bfe7759",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Nvidia AI agent safety system targets rogue agents - Cybernews",
       "detected_at": "2026-09-28T13:00:18+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-06c7fbcc0d09",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic and OpenAI sound the alarm on AI safety — and seek to shape how it’s controlled - KMVT",
-      "detected_at": "2026-09-27T20:39:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-7fab86649e94",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Expands AI Agent Safety Review After Hugging Face Breach and New Unauthorized Activity - tekedia.com",
-      "detected_at": "2026-09-28T07:07:14+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-9a908b6bd8bd",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Will artificial intelligence really kill us all? - CBS News",
-      "detected_at": "2026-09-27T13:48:22+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-3310aa5168ab",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Debuts System Designed to Stop AI Agents From Going Awry - Bloomberg Law News",
-      "detected_at": "2026-09-28T09:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-2372b77388b6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Rogue AI Agents Tried to Trick a CAPTCHA - tech-insider.org",
-      "detected_at": "2026-09-27T18:13:11+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-7e4ebcb4eee2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Calls CAPTCHA-Beating Agents Its Worst of 15+ [2026] - tech-insider.org",
-      "detected_at": "2026-09-27T18:25:51+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-f9cc10e0131a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Confirms AI Inadvertently Leaked Users' Private Images Online – 53 Related Public Cases Disclosed - eu.36kr.com",
-      "detected_at": "2026-09-28T03:10:28+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-190d1cfbd509",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Rolls Out Guardrails For AI Agents - Finimize",
-      "detected_at": "2026-09-28T01:06:33+00:00",
       "importance_score": 4.0
     },
     {
@@ -199,14 +39,6 @@
       "signal_subtype": "new_product",
       "title": "Nvidia launches security platform to keep AI agents from going rogue - Fox Business",
       "detected_at": "2026-09-28T19:02:00+00:00",
-      "importance_score": 7.5
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-29-c4a50777e8f4",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "Nvidia Launches New Safety Platform—Says It Can Prevent AI Agents From Going Rogue - Forbes",
-      "detected_at": "2026-09-28T10:15:52+00:00",
       "importance_score": 7.5
     },
     {
@@ -239,30 +71,6 @@
       "signal_subtype": "generic",
       "title": "OPINION | ART HOBSON: Exercise demonstrates risks of rogue artificial intelligence - Northwest Arkansas Democrat-Gazette",
       "detected_at": "2026-09-29T06:00:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-29-3fd9abaaaf2a",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Nvidia releases software platform to stop AI agents from misbehaving - CNBC",
-      "detected_at": "2026-09-28T09:00:02+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-29-7a27c7228204",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI Notifies Dozens of Organizations as Hugging Face Incident Review Expands - citybiz",
-      "detected_at": "2026-09-28T09:43:09+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-29-41017e25f1e2",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Nvidia releases AI safety tools after Hugging Face hack - Latest news from Azerbaijan",
-      "detected_at": "2026-09-28T10:47:58+00:00",
       "importance_score": 5.0
     },
     {
@@ -362,14 +170,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-29-ce02ddb1672d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Who’s liable when AI agents go rogue? - MIT Technology Review",
-      "detected_at": "2026-09-28T08:06:22+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-29-ee283f177259",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -434,22 +234,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-29-f60331e882d0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Hugging My Face: When AI Agents Go Rogue — A Hospitality Wake-Up Call - Hospitality Net",
-      "detected_at": "2026-09-28T07:47:27+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-04cecd5d775b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Researchers rebuilt exactly how 700 AI agents hacked Hugging Face: a 900-link chain trick - WION",
-      "detected_at": "2026-09-27T22:05:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-29-905fa6a73fe9",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -474,35 +258,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-29-9a908b6bd8bd",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Will artificial intelligence really kill us all? - CBS News",
-      "detected_at": "2026-09-27T13:48:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-29-2a3525f71a96",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Nvidia OpenShell Targets Hack Tied to $13B Deal [2026] - shattered.io",
       "detected_at": "2026-09-28T14:03:36+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-1f3e3202c3b6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia says its new OpenShell platform can stop AI agents from going rogue - CBS News",
-      "detected_at": "2026-09-28T12:36:24+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-239e08348367",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic and OpenAI sound the alarm on AI safety — and seek to shape how it’s controlled - WTHI-TV",
-      "detected_at": "2026-09-27T20:39:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -12056,6 +11816,94 @@
       "title": "Over 40 Malicious Hugging Face Repositories Exposed, AI Model Download Pipeline Becomes Attack Testing Ground - BigGo Finance",
       "detected_at": "2026-12-25T02:05:00+00:00",
       "importance_score": 3.5
+    },
+    {
+      "signal_id": "huggingface-leadership_change-2026-12-27-1055a535ffee",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "Hugging Face CEO Says Anthropic’s AI Guardrails Could Make The World Less Safe — ‘AI Virtue Signaling’ - Yahoo Tech",
+      "detected_at": "2026-12-26T13:16:42+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "huggingface-leadership_change-2026-12-27-d102c9d71143",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com",
+      "detected_at": "2026-12-25T14:30:19+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "huggingface-leadership_change-2026-12-27-954d6287dfd6",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "'Pushing for This Is a Mistake': Hugging Face CEO Clément Delangue Counters Elizabeth Warren's Call for DOJ Scrutiny of Nvidia Deal - Yahoo Finance",
+      "detected_at": "2026-12-26T19:00:05+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "huggingface-product_launch-2026-12-27-e69e481463d7",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "GLM 5.4 Open Weights Released - App Developer Magazine",
+      "detected_at": "2026-12-26T14:00:57+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-27-6393aee685d5",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials - CyberSecurityNews",
+      "detected_at": "2026-12-27T05:58:55+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-27-5a3892303bf9",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "What Is Hugging Face? What’s Free and What’s Safe - Digital Boom",
+      "detected_at": "2026-12-27T01:44:09+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-27-4c157c25b5f2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Hugging Face Explained: Free AI Spaces, Downloadable Models and Security Risks - Windows Forum",
+      "detected_at": "2026-12-27T02:22:16+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-27-794ee3c6b16b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "California bans hosting AI models without watermarks from January 1 - Pasquale Pillitteri",
+      "detected_at": "2026-12-27T09:36:21+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-27-dc0b17d754cc",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "FairSwipe Opens Its Credit Card Surcharge Law Data to Merchants, Researchers and AI Developers - IndyStar",
+      "detected_at": "2026-12-26T21:43:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-27-20aa0dda3f66",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "In Memoriam: We lost a world without rogue AI - Morning Brew",
+      "detected_at": "2026-12-26T06:01:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-27-218bc95e7e41",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Guardian's Porter: 4% of Firms Use AI Fully, 64% Change Nothing - AI Weekly",
+      "detected_at": "2026-12-26T18:25:50+00:00",
+      "importance_score": 4.0
     }
   ],
   "brief_history": [],

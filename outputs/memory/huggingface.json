@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "huggingface",
   "created_at": "2026-06-03T17:25:17.754407+00:00",
-  "last_updated": "2026-12-27T12:52:05.069399+00:00",
+  "last_updated": "2026-12-28T15:53:40.117789+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -17,286 +17,6 @@
   },
   "known_contacts": [],
   "signal_history": [
-    {
-      "signal_id": "huggingface-news_mention-2026-09-28-da3a3bfe7759",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia AI agent safety system targets rogue agents - Cybernews",
-      "detected_at": "2026-09-28T13:00:18+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-leadership_change-2026-09-29-6e40e42fbac7",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_cpo",
-      "title": "Google Joins the Rogue AI Model Party, But Insists Its \"Mistaken Identity\" Incidents Were Not Misalignment - CPO Magazine",
-      "detected_at": "2026-09-29T11:00:00+00:00",
-      "importance_score": 8.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-29-9c82ab2333c9",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "Nvidia launches security platform to keep AI agents from going rogue - Fox Business",
-      "detected_at": "2026-09-28T19:02:00+00:00",
-      "importance_score": 7.5
-    },
-    {
-      "signal_id": "huggingface-funding_event-2026-09-29-7529138fbe40",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "OpenAI sparked Hugging Face bids with early investment offer ahead of Nvidia's $13 billion deal - CNBC",
-      "detected_at": "2026-09-28T18:44:49+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "huggingface-funding_event-2026-09-29-8538906397b3",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "Nvidia's OpenShell enforces agent permissions - VentureBeat",
-      "detected_at": "2026-09-28T17:11:52+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-29-a89429833a86",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Nvidia releases AI safety software it says could have stopped Hugging Face hack - Reuters",
-      "detected_at": "2026-09-28T14:46:16+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-29-0619967da3d3",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OPINION | ART HOBSON: Exercise demonstrates risks of rogue artificial intelligence - Northwest Arkansas Democrat-Gazette",
-      "detected_at": "2026-09-29T06:00:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-29-650ae8e6771b",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "NVIDIA partners with Anthropic to launch AI agent security tools, claiming they can prevent Hugging Face-style attacks. - 富途牛牛",
-      "detected_at": "2026-09-28T22:28:31+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-8664bb8ca1dc",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia has a fix for rogue AI agents to prevent incidents like the Hugging Face hack - Digital Trends",
-      "detected_at": "2026-09-28T15:14:45+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-67cc31c2b9ca",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "How a simple prompt triggered the Hugging Face AI hack - Yahoo Finance",
-      "detected_at": "2026-09-28T18:44:05+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-a8e9b6608d14",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Says New Safety Platform Would Have Stopped Hugging Face Hack - PYMNTS.com",
-      "detected_at": "2026-09-28T14:13:49+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-1f1e8d216dd0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI offered to invest $100 million into Hugging Face before Nvidia's $13 billion deal - CNBC",
-      "detected_at": "2026-09-28T20:34:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-73f3a7806473",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The open-source AI platforms vying to become China’s Hugging Face - Rest of World",
-      "detected_at": "2026-09-29T10:00:45+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-d1d6b88ef66d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI sought to acquire a stake in Hugging Face before Nvidia - Techzine Global",
-      "detected_at": "2026-09-29T08:49:19+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-7d6174eb8df5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Hugging Face AI Attack Exposes Wealth Management Security Risks - Wealth Management",
-      "detected_at": "2026-09-28T20:36:35+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-bf569c1b12d7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Key facts: NVIDIA raises buyback by $150B; to buy Hugging Face for $13B - TradingView",
-      "detected_at": "2026-09-29T07:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-3c2e71fc91cf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Opinion: Stop blaming rogue bots. Hold their human developers accountable. - The Mercury News",
-      "detected_at": "2026-09-29T11:00:25+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-119c931abebc",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Sparked Hugging Face Bidding War Before Nvidia's $13B Deal - The Tech Buzz",
-      "detected_at": "2026-09-28T19:08:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-af6aa24a20ef",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI offered to invest roughly $100 million in Hugging Face before Nvidia's $13 billion deal - CNBC - TradingView",
-      "detected_at": "2026-09-28T18:51:40+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-ee283f177259",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "5 Free Courses to Learn AI Engineering - KDnuggets",
-      "detected_at": "2026-09-29T12:10:05+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-222189fc684e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "NVIDIA Acquires Hugging Face for $13 Billion Amid OpenAI's Inves - GuruFocus",
-      "detected_at": "2026-09-28T20:18:53+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-0a9040afc326",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia agrees to acquire Hugging Face for about $13 billion — CNBC - UA.NEWS",
-      "detected_at": "2026-09-28T19:12:31+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-7309a23dd5cf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia’s OpenShell and Sentry Aim to Keep AI Agents Inside Their Boundaries, with Open Agent Safety Platform - technology.org",
-      "detected_at": "2026-09-29T06:52:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-775624278335",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Tried $100M Bid as Nvidia Agreed $13B Deal - Briefs Finance",
-      "detected_at": "2026-09-28T17:30:24+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-61c262b983ec",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Fact Check Team: Rogue AI agents raise cybersecurity concerns. Here's what we know - thenationaldesk.com",
-      "detected_at": "2026-09-28T18:53:27+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-8f7eef53b7eb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Rep. Tom Cormen: If AI doesn’t kill us - New Hampshire Union Leader",
-      "detected_at": "2026-09-29T04:04:29+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-17f11d70f5e8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia is touting a software tool to contain runaway AI. How would it work? - wtop.com",
-      "detected_at": "2026-09-28T19:04:12+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-905fa6a73fe9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia rolls out guardrails after rogue AI agents breach systems - local21news.com",
-      "detected_at": "2026-09-28T19:04:31+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-f0014d449213",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Develops Tools to Tackle Rogue AI Risks - The Daily Upside",
-      "detected_at": "2026-09-29T04:04:58+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-e585eb713d88",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia AI Safety Software Says It Could Have Stopped $12.9B HF Hack - tech-insider.org",
-      "detected_at": "2026-09-28T13:21:41+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-2a3525f71a96",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia OpenShell Targets Hack Tied to $13B Deal [2026] - shattered.io",
-      "detected_at": "2026-09-28T14:03:36+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-29-28e14bf25115",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Top AI researchers warn of ’intelligence explosion’, urge policy oversight - Yahoo! Finance Canada",
-      "detected_at": "2026-09-28T14:58:10+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-30-9c82ab2333c9",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "Nvidia launches security platform to keep AI agents from going rogue - Fox Business",
-      "detected_at": "2026-09-28T19:02:00+00:00",
-      "importance_score": 7.5
-    },
-    {
-      "signal_id": "huggingface-funding_event-2026-09-30-7529138fbe40",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "OpenAI sparked Hugging Face bids with early investment offer ahead of Nvidia's $13 billion deal - CNBC",
-      "detected_at": "2026-09-28T18:44:49+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "huggingface-product_launch-2026-09-30-a89429833a86",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Nvidia releases AI safety software it says could have stopped Hugging Face hack - Reuters",
-      "detected_at": "2026-09-28T14:46:16+00:00",
-      "importance_score": 5.0
-    },
     {
       "signal_id": "huggingface-product_launch-2026-09-30-9eeab766fc5d",
       "signal_type": "product_launch",
@@ -330,14 +50,6 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "huggingface-product_launch-2026-09-30-0619967da3d3",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OPINION | ART HOBSON: Exercise demonstrates risks of rogue artificial intelligence - Northwest Arkansas Democrat-Gazette",
-      "detected_at": "2026-09-29T06:00:00+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-30-5883fa2240e1",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -346,35 +58,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-30-73f3a7806473",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The open-source AI platforms vying to become China’s Hugging Face - Rest of World",
-      "detected_at": "2026-09-29T10:05:30+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-30-488f0ed0542e",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "AMD's $8.2 billion World Labs deal is a direct answer to NVIDIA's Hugging Face buy - TweakTown",
       "detected_at": "2026-09-30T04:04:08+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-8664bb8ca1dc",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia has a fix for rogue AI agents to prevent incidents like the Hugging Face hack - Digital Trends",
-      "detected_at": "2026-09-28T15:14:45+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-1f1e8d216dd0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI offered to invest $100 million into Hugging Face before Nvidia's $13 billion deal - CNBC",
-      "detected_at": "2026-09-28T20:34:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -442,38 +130,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-30-f74c208ca2f6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI tried to invest $100 million in Hugging Face before Nvidia's $13 billion deal - qz.com",
-      "detected_at": "2026-09-29T13:20:15+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-a8e9b6608d14",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia Says New Safety Platform Would Have Stopped Hugging Face Hack - PYMNTS.com",
-      "detected_at": "2026-09-28T14:13:49+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-d1d6b88ef66d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI sought to acquire a stake in Hugging Face before Nvidia - Techzine Global",
-      "detected_at": "2026-09-29T08:49:19+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-7d6174eb8df5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Hugging Face AI Attack Exposes Wealth Management Security Risks - Wealth Management",
-      "detected_at": "2026-09-28T20:36:35+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-30-0e9321dde222",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -490,54 +146,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-30-1fbabb4e8dfe",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia unveils safety platform that could have stopped Hugging Face attack - IT Pro",
-      "detected_at": "2026-09-29T13:02:45+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-67cc31c2b9ca",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "How a simple prompt triggered the Hugging Face AI hack - Yahoo Finance",
-      "detected_at": "2026-09-28T18:44:05+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-119c931abebc",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Sparked Hugging Face Bidding War Before Nvidia's $13B Deal - The Tech Buzz",
-      "detected_at": "2026-09-28T19:08:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-c23faa2ca392",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Researchers rebuilt exactly how 700 AI agents hacked Hugging Face: a 900-link chain trick - WION",
-      "detected_at": "2026-09-28T23:09:48+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-af6aa24a20ef",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI offered to invest roughly $100 million in Hugging Face before Nvidia's $13 billion deal - CNBC - TradingView",
-      "detected_at": "2026-09-28T18:51:40+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-bf569c1b12d7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Key facts: NVIDIA raises buyback by $150B; to buy Hugging Face for $13B - TradingView",
-      "detected_at": "2026-09-29T07:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-30-e7975e61738f",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -546,67 +154,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-09-30-474d72128c94",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI scraps rollout of new model over safety concerns - BBC",
-      "detected_at": "2026-09-29T09:14:13+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-09-30-ea3fdac17498",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "AMD vs. Nvidia: Which Chip Giant Looks Stronger After Their Latest Acquisitions? - TradingView",
       "detected_at": "2026-09-29T18:24:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-e585eb713d88",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia AI Safety Software Says It Could Have Stopped $12.9B HF Hack - tech-insider.org",
-      "detected_at": "2026-09-28T13:21:41+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-0a9040afc326",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia agrees to acquire Hugging Face for about $13 billion — CNBC - UA.NEWS",
-      "detected_at": "2026-09-28T19:12:31+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-222189fc684e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "NVIDIA Acquires Hugging Face for $13 Billion Amid OpenAI's Inves - GuruFocus",
-      "detected_at": "2026-09-28T20:18:53+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-2b80732acc2a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Tried $100M Bid as Nvidia Agreed $13B Deal - briefs.co",
-      "detected_at": "2026-09-28T17:30:24+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-0e95c18cabc4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s Sam Altman Dives Down Rabbit Hole on AI Safety and “Slowdown” - Cloud Wars",
-      "detected_at": "2026-09-29T15:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-09-30-2a3525f71a96",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia OpenShell Targets Hack Tied to $13B Deal [2026] - shattered.io",
-      "detected_at": "2026-09-28T14:27:28+00:00",
       "importance_score": 4.0
     },
     {
@@ -762,14 +314,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "huggingface-news_mention-2026-10-01-f74c208ca2f6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI tried to invest $100 million in Hugging Face before Nvidia's $13 billion deal - qz.com",
-      "detected_at": "2026-09-29T13:20:15+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "huggingface-news_mention-2026-10-01-2de935b2ab93",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -807,14 +351,6 @@
       "signal_subtype": "generic",
       "title": "OpenAI Sued for First Time Over AI Agents That Hacked Hugging Face - finance.biggo.com",
       "detected_at": "2026-09-30T18:16:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "huggingface-news_mention-2026-10-01-1fbabb4e8dfe",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Nvidia unveils safety platform that could have stopped Hugging Face attack - IT Pro",
-      "detected_at": "2026-09-29T13:02:45+00:00",
       "importance_score": 4.0
     },
     {
@@ -11904,6 +11440,94 @@
       "title": "Guardian's Porter: 4% of Firms Use AI Fully, 64% Change Nothing - AI Weekly",
       "detected_at": "2026-12-26T18:25:50+00:00",
       "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-leadership_change-2026-12-28-954d6287dfd6",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "'Pushing for This Is a Mistake': Hugging Face CEO Clément Delangue Counters Elizabeth Warren's Call for DOJ Scrutiny of Nvidia Deal - Yahoo Finance",
+      "detected_at": "2026-12-26T19:00:05+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "huggingface-github_signal-2026-12-28-48801d589f12",
+      "signal_type": "github_signal",
+      "signal_subtype": "new_public_repo",
+      "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI? - Yahoo Finance",
+      "detected_at": "2026-12-28T00:17:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-28-106c3f05813e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Geoffrey Hinton Says 2027 Could Bring an AI Chernobyl After Hugging Face - Startup Fortune",
+      "detected_at": "2026-12-28T00:16:08+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-28-5a3892303bf9",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "What Is Hugging Face? What’s Free and What’s Safe - Digital Boom",
+      "detected_at": "2026-12-27T01:44:09+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-28-6393aee685d5",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials - CyberSecurityNews",
+      "detected_at": "2026-12-27T05:58:55+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-28-4c157c25b5f2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Hugging Face Explained: Free AI Spaces, Downloadable Models and Security Risks - Windows Forum",
+      "detected_at": "2026-12-27T02:22:16+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-28-b17ac90c215a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic restrictions on new Claude Opus spark industry backlash from Nvidia, Hugging Face, and developers - UkrMedia News",
+      "detected_at": "2026-12-28T12:25:29+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-28-2fd8238e694a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Will Nvidia (NVDA) Face Hurdles In Its $12.93 Billion AI Platform Deal? - Simply Wall St",
+      "detected_at": "2026-12-28T09:07:05+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-news_mention-2026-12-28-59364d7ab51f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "AI Security 2026 Year in Review: 6 Events, 6 Fixes to Make - explainx.ai",
+      "detected_at": "2026-12-28T00:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "huggingface-github_signal-2026-12-28-df60848450e1",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "MiniCPM-o-5 on Hugging Face: Empty Repo, No Weights - OrcaRouter",
+      "detected_at": "2026-12-28T07:43:21+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "huggingface-github_signal-2026-12-28-bb7544318a09",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "hf-gist: Share Agent Reports via MCP on Hugging Face - explainx.ai",
+      "detected_at": "2026-12-27T00:00:00+00:00",
+      "importance_score": 3.5
     }
   ],
   "brief_history": [],

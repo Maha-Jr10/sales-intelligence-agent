@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "databricks",
   "created_at": "2026-06-03T17:25:17.618603+00:00",
-  "last_updated": "2026-12-29T14:44:26.010394+00:00",
+  "last_updated": "2026-12-30T13:52:20.833338+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -17,38 +17,6 @@
   },
   "known_contacts": [],
   "signal_history": [
-    {
-      "signal_id": "databricks-product_launch-2026-10-01-e62a96b5b9f9",
-      "signal_type": "product_launch",
-      "signal_subtype": "beta_announcement",
-      "title": "Databricks Opens Genie One MCP as Beta Endpoint Nears Sunset - quasa.io",
-      "detected_at": "2026-09-30T19:00:00+00:00",
-      "importance_score": 5.5
-    },
-    {
-      "signal_id": "databricks-news_mention-2026-10-01-f915c7c85019",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Decagon Partners With Databricks on Data, Models and Marketplace - Unite.AI",
-      "detected_at": "2026-09-30T16:05:02+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "databricks-news_mention-2026-10-01-7187150cb3a4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Introducing ai_decide: make fast decisions on your governed data - Databricks",
-      "detected_at": "2026-09-30T21:02:32+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "databricks-content_signal-2026-10-01-74743ae347eb",
-      "signal_type": "content_signal",
-      "signal_subtype": "blog_post_published",
-      "title": "A practical guide to cost optimization with Lakebase Postgres - Databricks",
-      "detected_at": "2026-09-30T17:58:21+00:00",
-      "importance_score": 3.0
-    },
     {
       "signal_id": "databricks-leadership_change-2026-10-02-1cfef5b6c2c6",
       "signal_type": "leadership_change",
@@ -79,14 +47,6 @@
       "signal_subtype": "generic",
       "title": "Databricks Highlights Postgres-Based Architecture for Agentic AI Data Workloads - TipRanks",
       "detected_at": "2026-10-02T00:09:28+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "databricks-news_mention-2026-10-02-7187150cb3a4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Introducing ai_decide: make fast decisions on your governed data - databricks.com",
-      "detected_at": "2026-09-30T21:02:32+00:00",
       "importance_score": 4.0
     },
     {
@@ -7735,6 +7695,30 @@
       "signal_subtype": "generic",
       "title": "Snowflake vs Databricks: $2 AI Credit vs 28-Day Trial - shattered.io",
       "detected_at": "2026-12-27T22:53:52+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-tech_change-2026-12-30-a745cb3386cd",
+      "signal_type": "tech_change",
+      "signal_subtype": "generic",
+      "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available - Databricks",
+      "detected_at": "2026-12-29T21:05:14+00:00",
+      "importance_score": 6.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-30-8de9fa9d39a9",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "How a global trading firm runs real-time dashboards on 100x more data - Databricks",
+      "detected_at": "2026-12-29T15:00:30+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "databricks-news_mention-2026-12-30-6bed5f887e3d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Surventis Accelerates AI Adoption - Databricks",
+      "detected_at": "2026-12-29T05:57:05+00:00",
       "importance_score": 4.0
     }
   ],

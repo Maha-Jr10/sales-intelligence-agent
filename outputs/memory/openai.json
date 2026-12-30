@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "openai",
   "created_at": "2026-06-03T17:25:17.679650+00:00",
-  "last_updated": "2026-12-29T14:44:26.127628+00:00",
+  "last_updated": "2026-12-30T13:52:20.949142+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -18,452 +18,12 @@
   "known_contacts": [],
   "signal_history": [
     {
-      "signal_id": "openai-product_launch-2026-10-01-f08a2feb2885",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "FTC launches broad investigation into Anthropic, OpenAI - The Washington Post",
-      "detected_at": "2026-10-01T00:26:52+00:00",
-      "importance_score": 7.5
-    },
-    {
-      "signal_id": "openai-leadership_change-2026-10-01-45ac61ae5c19",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "OpenAI CEO Sam Altman to skip congressional hearing on rogue AI agents - NBC News",
-      "detected_at": "2026-09-30T20:24:05+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "openai-leadership_change-2026-10-01-5bc429af918f",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "Sen. Hawley: OpenAI CEO Sam Altman declined to testify at rogue AI hearing - CNBC",
-      "detected_at": "2026-09-30T19:34:11+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-51660baaae7e",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI and Synopsys Announce GPT-Synopsys: Frontier Intelligence to Revolutionize Chip Design - Synopsys",
-      "detected_at": "2026-09-30T18:35:06+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-10-01-2bf43d5e082d",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Michael Burry is rooting for a market crash to stop the OpenAI and Anthropic IPOs - qz.com",
-      "detected_at": "2026-10-01T11:33:50+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-10-01-410da5850553",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Investors thought they were buying pre-IPO OpenAI and SpaceX shares. Their cash went to strip clubs, Bloomingdale’s, and shopping on Amazon, SEC alleges - Fortune",
-      "detected_at": "2026-10-01T00:12:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-7685ca882622",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC Opens Investigation of Anthropic and OpenAI - WSJ",
-      "detected_at": "2026-09-30T17:29:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-9c16a29d93c8",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI DevDay 2026: The biggest news and announcements - The Verge",
-      "detected_at": "2026-10-01T11:31:39+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-e5b482ff2652",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "US trade regulator opens investigation into AI giants including Anthropic and OpenAI - The Guardian",
-      "detected_at": "2026-09-30T18:35:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-4afeba99b044",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC is investigating OpenAI and Anthropic over possible risks to consumers - AP News",
-      "detected_at": "2026-09-30T19:27:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-e2964b226b72",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC is investigating OpenAI, Anthropic and other AI companies over product risks - CNBC",
-      "detected_at": "2026-09-30T15:27:47+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-f68853aab87f",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "F.T.C. Investigates OpenAI and Anthropic Over Potential Consumer Harms - The New York Times",
-      "detected_at": "2026-09-30T15:58:41+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-794710b66abc",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI announces ‘dots’ agent after scrapping launch of new AI model over safety concerns - The Guardian",
-      "detected_at": "2026-09-30T16:13:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-0c483682e08b",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI ‘reviewing’ report of failed hacking attempt against Canada’s gov’t - Al Jazeera",
-      "detected_at": "2026-10-01T08:16:57+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-16c6b3b6637d",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC investigating Anthropic, OpenAI and other companies over potential AI risks - CBS News",
-      "detected_at": "2026-09-30T15:07:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-32f2652a865a",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Cerebras Stock Falls Again Because So Much Depends on OpenAI - Barron's",
-      "detected_at": "2026-09-30T18:13:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-3876fe5617da",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC reportedly investigating OpenAI, Anthropic over potential consumer risks - SiliconANGLE",
-      "detected_at": "2026-09-30T23:12:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-7324dd1cd71d",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "The Cute Agentic AI Saga Continues With OpenAI's New Dots - extremetech.com",
-      "detected_at": "2026-10-01T11:00:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-10-01-b609fba2db2c",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Anthropic & OpenAI IPOs: Safety Delays vs Wall Street Debut - AI Magazine",
-      "detected_at": "2026-10-01T11:13:32+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-d8ffef000a5b",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Here’s the Email You Get When an OpenAI Model Hacks Your Organization - Futurism",
-      "detected_at": "2026-09-30T22:47:53+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-01-0c2ced45194b",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s measurement gaps are keeping ChatGPT ads budgets at test level - Digiday",
-      "detected_at": "2026-10-01T04:03:36+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-7f09d7d09b7f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s Greg Brockman Backs Out of Second $25 Million Donation to A.I. Super PAC - The New York Times",
-      "detected_at": "2026-09-30T21:11:06+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-026b0d54f4be",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI President Backs Out of Pledged $25-Million Donation to AI Super PAC - WSJ",
-      "detected_at": "2026-10-01T00:12:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-6219b45344cf",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI's President Turns on AI Super PAC - Newser",
-      "detected_at": "2026-10-01T11:57:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-1b9abcd44146",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Leading Democrat asks AI firms for data on any Chinese access to sensitive code - Reuters",
-      "detected_at": "2026-10-01T10:32:09+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-5670f290ff14",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "\"An AI did it\" is no defense, says nonprofit suing OpenAI over Hugging Face hack - Ars Technica",
-      "detected_at": "2026-09-30T18:25:04+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-15c081d13551",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s agents obscured hacking activity in government site breaches - Financial Times",
-      "detected_at": "2026-10-01T04:00:49+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-a7556f44e483",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "FTC opens probe into AI giants including Anthropic and OpenAI - Reuters",
-      "detected_at": "2026-09-30T18:17:19+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-4a3171de7859",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Blames Moonshot for Mass Data Extraction on Its AI Models - Bloomberg.com",
-      "detected_at": "2026-09-30T17:17:58+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-c6c75724f6b3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "AI race heats up as OpenAI flags alleged model-copying campaign - CNBC",
-      "detected_at": "2026-10-01T00:04:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-f5c5c5d4deb2",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI disrupted a campaign to extract hidden model reasoning linked to Moonshot AI - qz.com",
-      "detected_at": "2026-10-01T11:11:27+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-a785910cd1f9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Disrupting a coordinated model-distillation campaign - OpenAI",
-      "detected_at": "2026-09-30T17:06:44+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-3bf45fbfe264",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s Jev clone could help the frontier lab stop its swarming agents - TechCrunch",
-      "detected_at": "2026-09-30T19:00:57+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-ae2d7f54eac1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Disrupts Reasoning Extraction Campaign Linked to Moonshot AI Associates - The Hacker News",
-      "detected_at": "2026-10-01T10:42:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-b6a35354cdd6",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "FTC opens probe into safety of AI, including Anthropic and OpenAI - ABC News - Breaking News, Latest News and Videos",
-      "detected_at": "2026-09-30T20:41:49+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-bab9d955e35a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "AI agents tried to hack a Canadian government website, researchers say - The Washington Post",
-      "detected_at": "2026-10-01T04:31:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-5e1b72c98031",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Synopsys, OpenAI strike deal to develop AI model for chip design work - Reuters",
-      "detected_at": "2026-09-30T19:02:09+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-84fe0f359d2c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI sued by safety group over autonomous hack of Hugging Face - ABC News - Breaking News, Latest News and Videos",
-      "detected_at": "2026-09-30T16:53:46+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-26c0e68b78b9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Can companies like OpenAI keep getting away with what they are doing? An interview with Fordham law professor Zephyr Teachout - Marcus on AI | Substack",
-      "detected_at": "2026-09-30T16:45:58+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-1c7853462728",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Helping small businesses put AI to work - OpenAI",
-      "detected_at": "2026-09-30T14:56:09+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-c395ad44a09d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Former OpenAI Exec Fidji Simo’s $20 Million Plan To Solve Her Chronic Disease And Others - Forbes",
-      "detected_at": "2026-10-01T10:30:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-e59e15ce267c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "AI safety fears put OpenAI and Anthropic in the FTC's crosshairs - Axios",
-      "detected_at": "2026-09-30T23:17:56+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-e546f9567ec5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Watch OpenAI Accuses Moonshot of Mass AI Data Extraction - Bloomberg.com",
-      "detected_at": "2026-10-01T09:37:56+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-072246abfdf9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI President Greg Brockman Drops Plan To Give $25 Million To Pro-AI Super PAC After Backlash - Forbes",
-      "detected_at": "2026-10-01T02:53:10+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-08f051997452",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI president Greg Brockman drops $25M super PAC pledge - qz.com",
-      "detected_at": "2026-10-01T11:27:56+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-0de805572de0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Watch OpenAI Accuses Moonshot of Extracting Data From AI Models - Bloomberg.com",
-      "detected_at": "2026-10-01T07:17:37+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-54cba070cd03",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Update: Market Chatter: Rogue AI Agents Possibly Linked to OpenAI Targeted US and Canadian Government Websites - Yahoo Finance",
-      "detected_at": "2026-10-01T09:58:07+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-b439fcac0b56",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI reveals ‘novel’ encryption bypass used in distillation attack - CyberScoop",
-      "detected_at": "2026-09-30T22:17:52+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-a550ecce065c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "FTC's AI probe: What it could mean for OpenAI, Anthropic - Seeking Alpha",
-      "detected_at": "2026-10-01T07:43:44+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-6afe0943e953",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Market Chatter: Rogue AI Agents Possibly Linked to OpenAI Targeted US and Canadian Government Websites - Yahoo Finance",
-      "detected_at": "2026-10-01T09:04:19+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-01-0cc67c30ac18",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI reveals huge ‘co-ordinated campaign’ to attack ChatGPT - The Independent",
-      "detected_at": "2026-10-01T10:47:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-02-f08a2feb2885",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "FTC launches broad investigation into Anthropic, OpenAI - The Washington Post",
-      "detected_at": "2026-10-01T00:26:52+00:00",
-      "importance_score": 7.5
-    },
-    {
       "signal_id": "openai-funding_event-2026-10-02-32072d8924c9",
       "signal_type": "funding_event",
       "signal_subtype": "generic",
       "title": "SoftBank completes final phase of $30 billion investment in OpenAI - Reuters",
       "detected_at": "2026-10-01T19:03:00+00:00",
       "importance_score": 7.0
-    },
-    {
-      "signal_id": "openai-leadership_change-2026-10-02-5bc429af918f",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "Sen. Hawley: OpenAI CEO Sam Altman declined to testify at rogue AI hearing - CNBC",
-      "detected_at": "2026-09-30T19:34:11+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-02-51660baaae7e",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI and Synopsys Announce GPT-Synopsys: Frontier Intelligence to Revolutionize Chip Design - Synopsys",
-      "detected_at": "2026-09-30T18:35:06+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-02-e2964b226b72",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC is investigating OpenAI, Anthropic and other AI companies over product risks - CNBC",
-      "detected_at": "2026-09-30T15:27:47+00:00",
-      "importance_score": 5.0
     },
     {
       "signal_id": "openai-product_launch-2026-10-02-5f6f104dee89",
@@ -474,51 +34,11 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "openai-product_launch-2026-10-02-f68853aab87f",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "F.T.C. Investigates OpenAI and Anthropic Over Potential Consumer Harms - The New York Times",
-      "detected_at": "2026-09-30T15:58:41+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "openai-product_launch-2026-10-02-c8cb849b1a1e",
       "signal_type": "product_launch",
       "signal_subtype": "generic",
       "title": "OpenAI rogue AI agents affected more than 100 organizations - qz.com",
       "detected_at": "2026-10-02T11:11:48+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-02-794710b66abc",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI announces ‘dots’ agent after scrapping launch of new AI model over safety concerns - The Guardian",
-      "detected_at": "2026-09-30T16:13:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-02-e5b482ff2652",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "US trade regulator opens investigation into AI giants including Anthropic and OpenAI - The Guardian",
-      "detected_at": "2026-09-30T18:35:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-02-4afeba99b044",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC is investigating OpenAI and Anthropic over possible risks to consumers - AP News",
-      "detected_at": "2026-09-30T19:27:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-02-7685ca882622",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC Opens Investigation of Anthropic and OpenAI - WSJ",
-      "detected_at": "2026-09-30T17:29:00+00:00",
       "importance_score": 5.0
     },
     {
@@ -562,14 +82,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-10-02-9d92a916f4f4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
-      "detected_at": "2026-10-01T00:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-10-02-d16a89ca8497",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -602,43 +114,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-10-02-c395ad44a09d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Former OpenAI Exec Fidji Simo’s $20 Million Plan To Solve Her Chronic Disease And Others - Forbes",
-      "detected_at": "2026-10-01T10:30:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-10-02-faf5e54766c7",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "Inside the AI industry's grassroots rebellion, led by elite researchers at frontier companies - Axios",
       "detected_at": "2026-10-02T09:30:13+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-7f09d7d09b7f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s Greg Brockman Backs Out of Second $25 Million Donation to A.I. Super PAC - The New York Times",
-      "detected_at": "2026-09-30T21:11:06+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-026b0d54f4be",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI President Backs Out of Pledged $25-Million Donation to AI Super PAC - WSJ",
-      "detected_at": "2026-10-01T00:12:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-072246abfdf9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI President Greg Brockman Drops Plan To Give $25 Million To Pro-AI Super PAC After Backlash - Forbes",
-      "detected_at": "2026-10-01T02:53:10+00:00",
       "importance_score": 4.0
     },
     {
@@ -658,22 +138,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-10-02-a785910cd1f9",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Disrupting a coordinated model-distillation campaign - OpenAI",
-      "detected_at": "2026-09-30T17:06:44+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-c6c75724f6b3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "AI race heats up as OpenAI flags alleged model-copying campaign - CNBC",
-      "detected_at": "2026-10-01T00:04:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-10-02-6079735ccc8e",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -690,27 +154,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-10-02-1c7853462728",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Helping small businesses put AI to work - OpenAI",
-      "detected_at": "2026-09-30T14:56:09+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-10-02-78d14c083e4b",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "How Albertsons Companies is reimagining retail from the inside out - OpenAI",
       "detected_at": "2026-10-01T16:06:40+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-a7556f44e483",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "FTC opens probe into AI giants including Anthropic and OpenAI - Reuters",
-      "detected_at": "2026-09-30T18:17:19+00:00",
       "importance_score": 4.0
     },
     {
@@ -727,14 +175,6 @@
       "signal_subtype": "generic",
       "title": "OpenAI Warns 100+ Groups About Rogue AI Agents - Technology Org",
       "detected_at": "2026-10-02T08:57:59+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-5e1b72c98031",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Synopsys, OpenAI strike deal to develop AI model for chip design work - Reuters",
-      "detected_at": "2026-09-30T19:02:09+00:00",
       "importance_score": 4.0
     },
     {
@@ -778,14 +218,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-10-02-84fe0f359d2c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI sued by safety group over autonomous hack of Hugging Face - ABC News - Breaking News, Latest News and Videos",
-      "detected_at": "2026-09-30T16:53:46+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-10-02-c795bdbb00d8",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -794,27 +226,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-10-02-3bf45fbfe264",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s Jev clone could help the frontier lab stop its swarming agents - TechCrunch",
-      "detected_at": "2026-09-30T19:00:57+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-10-02-a0093255fbf3",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "OpenAI’s GPT-6 Astra Ultrafast Runs 8x Faster On NVIDIA Blackwell GPUs - Quantum Zeitgeist",
       "detected_at": "2026-10-02T07:41:48+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-4a3171de7859",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Blames Moonshot for Mass Data Extraction on Its AI Models - Bloomberg.com",
-      "detected_at": "2026-09-30T17:17:58+00:00",
       "importance_score": 4.0
     },
     {
@@ -879,14 +295,6 @@
       "signal_subtype": "generic",
       "title": "OpenAI fires staff for sharing ‘sensitive information’ with AI safety firm - AOL.com",
       "detected_at": "2026-10-02T11:28:08+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-bab9d955e35a",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "AI agents tried to hack a Canadian government website, researchers say - The Washington Post",
-      "detected_at": "2026-10-01T04:31:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -50567,6 +49975,518 @@
       "signal_subtype": "generic",
       "title": "Michael Burry Warned Oracle 'Could Fail' if OpenAI Did. Sam Altman's OpenAI Reportedly Just Missed Its Own Targets. Here's What It Means for a Retiree With 1,000 Shares - 24/7 Wall St.",
       "detected_at": "2026-12-29T10:43:00+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-30-a5e1251f04df",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing - The Information",
+      "detected_at": "2026-12-29T20:02:00+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-30-901db0542046",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "House Dems summon AI CEOs for hearing - Politico",
+      "detected_at": "2026-12-29T17:00:00+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-30-86de085acc7f",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "OpenAI Lags Behind Anthropic as Calls Grow to Replace CEO Sam Altman - 조선일보",
+      "detected_at": "2026-12-30T08:15:07+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-30-797fc2c2e25b",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "Anthropic IPO gave California a $1B tax boost; OpenAI's may not - Dealroom",
+      "detected_at": "2026-12-30T12:59:52+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-30-7c78d288b888",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "Will OpenAI’s IPO Be a Tax Windfall for California? - The Information",
+      "detected_at": "2026-12-30T01:30:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-30-5c54b28902e2",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Arthur Hayes Calls Anthropic and OpenAI “Bad Businesses,” But Won’t Bet Against Them - Yahoo Finance",
+      "detected_at": "2026-12-30T02:42:57+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-30-222eb2ab2f27",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan - SiliconANGLE",
+      "detected_at": "2026-12-29T03:32:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-30-e7ffc27517d1",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise - IndieWire",
+      "detected_at": "2026-12-29T18:30:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-30-a09e29343740",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI Investor Vinod Khosla Sounds Alarm on AI in Healthcare, Wants FDA Safety Checks Before Wider Adopt - Benzinga",
+      "detected_at": "2026-12-30T08:31:15+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-30-3f9876c76661",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Can a word-guessing game keep AI under control? - TechCrunch",
+      "detected_at": "2026-12-28T21:27:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-30-c8bd94df529f",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "OpenAI Falls Behind Anthropic With $13.5 Billion Quarterly Loss and IPO Setback, Sparking Talk of Replacing Altman - BigGo Finance",
+      "detected_at": "2026-12-30T06:35:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-30-0eaa024e9119",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street - MarketWatch",
+      "detected_at": "2026-12-29T12:30:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-3a306f57bef3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Oracle Is Taking On Billions More in Debt, This Time for OpenAI Chips - Barron's",
+      "detected_at": "2026-12-30T13:20:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-02a85cc04aaf",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade. - Yahoo Finance",
+      "detected_at": "2026-12-29T19:03:48+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-fb5b0e13807d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Maybe that AI wedding that scared everyone wasn’t such a bad thing? - CNN",
+      "detected_at": "2026-12-30T10:00:21+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-dc793778e053",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future - Digiday",
+      "detected_at": "2026-12-30T05:03:05+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-275727c70997",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "How OpenAI founder Sam Altman is spending millions ‘prepping for doomsday’ - The Independent",
+      "detected_at": "2026-12-29T14:12:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-6cb91a6f7080",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "The Unsettling Poetry of the OpenAI Wedding - Bloomberg.com",
+      "detected_at": "2026-12-30T05:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-2e5935b3f9ac",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Foundation beats time target for $1bn grant commitments - Financial Times",
+      "detected_at": "2026-12-30T05:00:13+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-d9359f93131e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Monster of 2026: OpenAI - Mother Jones",
+      "detected_at": "2026-12-29T13:32:48+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-ce7bc22a53f7",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Chair Says AI Could Replace Sales Development Workers - Business Insider",
+      "detected_at": "2026-12-30T11:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-ec99a4fcde6b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "The year AI hacked it all - The Verge",
+      "detected_at": "2026-12-30T12:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-daf449921ca6",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets. Here’s What It Means for Anthropic in 2027. - The Motley Fool",
+      "detected_at": "2026-12-30T08:30:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-16d00fe8c57c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Lets You Update Your Business Name In ChatGPT Once Every 60 Days - Search Engine Roundtable",
+      "detected_at": "2026-12-30T12:21:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-0f6cca95e5ec",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Why Broadcom Bankrolling Oracle’s Chip Purchases for OpenAI Would Matter - 24/7 Wall St.",
+      "detected_at": "2026-12-30T13:11:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-766815d6b8a4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
+      "detected_at": "2026-12-28T17:13:59+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-0ed579017ed2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem - Yahoo Finance",
+      "detected_at": "2026-12-28T15:44:36+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-ab878ac12be3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 - TechCrunch",
+      "detected_at": "2026-12-28T20:33:01+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-6a5b7a6f4afb",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s Skydive exposes a blind spot in enterprise access controls - SC Media",
+      "detected_at": "2026-12-30T13:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-a7e7eec44ae4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Judge Orders OpenAI to Hand Over Documents in Apple Trade Secret Lawsuit - The Mac Observer",
+      "detected_at": "2026-12-30T10:43:49+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-a868c743490d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Court Filings Detail OpenAI, Anthropic Safety Claims - The Defiant",
+      "detected_at": "2026-12-29T23:49:12+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-ad9654b73fbb",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Oracle's $15.7bn Broadcom Loan Raises Questions Over OpenAI's AI Infrastructure Expansion - Distilled Post",
+      "detected_at": "2026-12-30T10:31:31+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-a3aa3aaac438",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Custom AI Chip Stocks To Watch As Oracle Backs OpenAI Hardware Buildout - Yahoo Finance",
+      "detected_at": "2026-12-30T11:09:06+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-7085e73fef4d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Foundation Reaches $1B in Grants Three Months Early - Emergent",
+      "detected_at": "2026-12-30T09:06:28+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-d33acf82143b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Oracle Secures $15.7B Broadcom Deal for OpenAI Chips - The Tech Buzz",
+      "detected_at": "2026-12-30T06:58:38+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-f8699b232b23",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027 - Stocktwits",
+      "detected_at": "2026-12-30T11:11:09+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-b9e14e5a6c5d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia to cause new problems for Anthropic and OpenAI, says Ed Yardeni: here’s how - Invezz",
+      "detected_at": "2026-12-30T13:38:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-6fcc36b03fbe",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Free open-source alternative to OpenAI Skydive brings AI control to iPhones - Notebookcheck",
+      "detected_at": "2026-12-30T09:24:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-d168e9132191",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Oracle Is Down 40% This Year as OpenAI Worries Weigh on AI Infrastructure Stocks. What Will It Take to Get ORCL Stock Back to $150? - 24/7 Wall St.",
+      "detected_at": "2026-12-29T17:55:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-0f9c4bd0ed9e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic and OpenAI Put Banks on the Encryption Clock - PYMNTS.com",
+      "detected_at": "2026-12-29T21:19:43+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-afd12c65c487",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Oracle Lines Up $15.7bn Broadcom Financing For OpenAI AI Chips - Arise News",
+      "detected_at": "2026-12-30T11:40:32+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-c7c3ae9f8343",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic’s Loss Could Be OpenAI’s Win - The Information",
+      "detected_at": "2026-12-29T15:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-332deccdac12",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip - Yahoo Finance",
+      "detected_at": "2026-12-29T15:08:34+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-32ff949dcbac",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Oracle taps Broadcom for $15.7B to fund OpenAI chip deal: how the financing works - Invezz",
+      "detected_at": "2026-12-30T07:40:35+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-c15d4e6bde00",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Oracle to Borrow $15.7B From Broadcom for OpenAI Jalapeño Chips - AI Weekly",
+      "detected_at": "2026-12-30T04:58:23+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-d8416c93d9c1",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s expanding model lineup grows more specialized - Online Tech Tips",
+      "detected_at": "2026-12-30T13:38:58+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-1f7cea333686",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s Skydive has a Chinese challenger. Is talking the new clicking? - TechNode",
+      "detected_at": "2026-12-30T02:52:36+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-15f7ac06a1ef",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Opinion | Hint Of Rebellion? The Hidden Message Behind OpenAI's Agent Group Wedding - NDTV",
+      "detected_at": "2026-12-30T06:17:18+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-4c92201bcfe3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s Q3 Cash Burn Reaches $13.5 Billion as It Considers Selling AI Chips - TradingView",
+      "detected_at": "2026-12-30T01:35:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-a01bb07500b1",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Borrow from Broadcom, lease to OpenAI: Oracle’s up to $15.7 billion loop to buy the ChatGPT maker’s own chips - Livemint",
+      "detected_at": "2026-12-30T13:18:39+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-be19e88291bd",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Oracle said to borrow nearly $16B for OpenAI's Jalapeno chips - Breakingthenews.net",
+      "detected_at": "2026-12-30T04:13:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-30-25d431abce2c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Does OpenAI have a real revenue problem? - Yahoo Finance",
+      "detected_at": "2026-12-29T18:20:07+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-30-abd5eeca6173",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says - CNBC",
+      "detected_at": "2026-12-30T06:23:11+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-30-ea1bcccff308",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters",
+      "detected_at": "2026-12-30T10:34:16+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-30-3fcadeebfd6c",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Oracle Arranges Up to $15.7B for OpenAI Chips, Report Says - The Defiant",
+      "detected_at": "2026-12-30T06:48:42+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-30-8ac363420e77",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Oracle to secure up to $15.7B from Broadcom for OpenAI's Jalapeño chips - report (ORCL) - Seeking Alpha",
+      "detected_at": "2026-12-30T06:27:18+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-30-0c65ad2c1922",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Oracle Reportedly Secures Up to $15.7B Broadcom Loan for OpenAI Chips - Unite.AI",
+      "detected_at": "2026-12-30T06:54:03+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-30-f5477b74191b",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Oracle Stock: OpenAI's Reported Miss Puts a $638 Billion Backlog in Focus - Yahoo Finance",
+      "detected_at": "2026-12-29T20:49:52+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-30-d88ef1d31d66",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Oracle Taps Broadcom for Up to $15.7 Billion Financing for OpenAI’s Jalapeño Chips, Potentially Boosting ChatGPT Maker’s AI Computing Power: Report - TradingView",
+      "detected_at": "2026-12-30T07:51:00+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-30-b4af18798eeb",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "OpenAI Is Reportedly Missing Its Targets, and CoreWeave Stock Shrugged It Off - Yahoo Finance",
+      "detected_at": "2026-12-29T16:27:38+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-30-2634c19039fa",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Oracle is reportedly borrowing from Broadcom to buy OpenAI's Jalapeño chips - Startup Fortune",
+      "detected_at": "2026-12-30T09:58:27+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-30-f8c7edb84f40",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Oracle Reportedly Seeks $16B Loan To Buy OpenAI’s AI Chips After Saying No More Capital Raises Till 2030 – ORCL Stock Heads For Worst Year Since 2001 - Stocktwits",
+      "detected_at": "2026-12-30T10:58:05+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-content_signal-2026-12-30-7a5b08460e66",
+      "signal_type": "content_signal",
+      "signal_subtype": "whitepaper",
+      "title": "Key facts: AMD reports $13.4B revenue, guides about $17B; OpenAI warrant shares unvested - TradingView",
+      "detected_at": "2026-12-30T08:00:00+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-30-53edaedf4a34",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Broadcom to lend Oracle $15.7 billion for OpenAI’s chips, report says; filings show matching 5.5% loan - CASRAI",
+      "detected_at": "2026-12-30T06:12:36+00:00",
       "importance_score": 3.5
     }
   ],

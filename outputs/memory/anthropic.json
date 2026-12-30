@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "anthropic",
   "created_at": "2026-06-03T17:25:17.685609+00:00",
-  "last_updated": "2026-12-29T14:44:26.247468+00:00",
+  "last_updated": "2026-12-30T13:52:21.068552+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -18,438 +18,6 @@
   "known_contacts": [],
   "signal_history": [
     {
-      "signal_id": "anthropic-product_launch-2026-10-01-437b8ac8bdf4",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "FTC launches broad investigation into Anthropic, OpenAI - The Washington Post",
-      "detected_at": "2026-10-01T00:26:52+00:00",
-      "importance_score": 7.5
-    },
-    {
-      "signal_id": "anthropic-leadership_change-2026-10-01-8b4c2838d810",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "AI 'godfather' Yann LeCun has 'zero concerns' about human extinction, says Anthropic CEO Dario Amodei is 'deluded' - Fortune",
-      "detected_at": "2026-10-01T07:00:00+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "anthropic-leadership_change-2026-10-01-50372ce5f857",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "AI ‘godfather’ Yann LeCun: Anthropic CEO Dario Amodei is ‘deluded,’ ‘crazy,’ and doesn’t understand cybersecurity - Fortune",
-      "detected_at": "2026-10-01T10:06:00+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-10-01-fa2f6496affd",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC Opens Investigation of Anthropic and OpenAI - WSJ",
-      "detected_at": "2026-09-30T17:29:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-hiring_spike-2026-10-01-4e0690024ad3",
-      "signal_type": "hiring_spike",
-      "signal_subtype": "generic",
-      "title": "Can we predict the jobs robots will do? - Anthropic",
-      "detected_at": "2026-09-30T16:01:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-10-01-5e586419e883",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Kalshi traders see high odds Anthropic's IPO is announced this year - CNBC",
-      "detected_at": "2026-09-30T17:19:57+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-10-01-066b3df2cc6c",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "F.T.C. Investigates OpenAI and Anthropic Over Potential Consumer Harms - The New York Times",
-      "detected_at": "2026-09-30T15:58:41+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-10-01-0f9f65585570",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "US trade regulator opens investigation into AI giants including Anthropic and OpenAI - The Guardian",
-      "detected_at": "2026-09-30T18:35:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-10-01-93599b6f185b",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC is investigating OpenAI and Anthropic over possible risks to consumers - AP News",
-      "detected_at": "2026-09-30T19:27:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-10-01-ba269c9bc6d5",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "EXCLUSIVE: Anthropic's IPO pitch embraces AI's promise and peril - Reuters",
-      "detected_at": "2026-09-30T19:52:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-10-01-2ca3594a2166",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC investigating Anthropic, OpenAI and other companies over potential AI risks - CBS News",
-      "detected_at": "2026-09-30T15:07:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-hiring_spike-2026-10-01-0e754a4b97c9",
-      "signal_type": "hiring_spike",
-      "signal_subtype": "generic",
-      "title": "Anthropic study suggests blue-collar workers have decades before robots take their jobs - Yahoo Finance",
-      "detected_at": "2026-10-01T11:59:57+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-10-01-0f42900be971",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "The Anthropic IPO Is Coming: 3 Nefarious Stats You Need to Know Ahead of What May Be the Largest IPO in Wall Street's History - Yahoo Finance",
-      "detected_at": "2026-10-01T11:26:01+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-10-01-d4bf4f7689f4",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Anthropic & OpenAI IPOs: Safety Delays vs Wall Street Debut - AI Magazine",
-      "detected_at": "2026-10-01T11:13:32+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-10-01-63c245bd72dd",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC reportedly investigating OpenAI, Anthropic over potential consumer risks - SiliconANGLE",
-      "detected_at": "2026-09-30T23:12:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-10-01-675904544236",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Michael Burry is rooting for a market crash to stop the OpenAI and Anthropic IPOs - qz.com",
-      "detected_at": "2026-10-01T11:33:50+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-10-01-0a9893542660",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Anthropic Bets Big On AI, Bleeds Billions: Key Details From The Reported IPO Prospectus - Yahoo Finance",
-      "detected_at": "2026-10-01T03:30:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-10-01-1a1167d9d706",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Bull and bear case for Anthropic's IPO - Axios",
-      "detected_at": "2026-09-30T15:38:38+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-10-01-bcd72abbd63a",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Chatbot user files class action against Anthropic over biometric data policy - Courthouse News",
-      "detected_at": "2026-09-30T20:15:08+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-10-01-6eddaa681cf6",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "SpaceX and Anthropic IPO Filings Diverge Sharply on AI's Future - SpaceX (NASDAQ:SPCX) - Benzinga",
-      "detected_at": "2026-10-01T09:59:14+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-10-01-94fded068bb8",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "US competition watchdog expands investigation of Anthropic and OpenAI - Financial Times",
-      "detected_at": "2026-09-30T17:07:39+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-10-01-91a176a0ba48",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC investigates OpenAI, Anthropic over possible risks to consumers - The Wenatchee World",
-      "detected_at": "2026-10-01T06:58:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-10-01-bf7ae92b50f3",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Anthropic’s IPO filing reveals a staggering AI bet - thestreet.com",
-      "detected_at": "2026-09-30T18:17:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-c2c44935d6e5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "EXCLUSIVE: Broadcom to lend Anthropic up to $42 billion to lease its chips, filing says - Reuters",
-      "detected_at": "2026-10-01T10:53:44+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-eca45e5cd3d0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Broadcom to lend Anthropic up to $42 billion in deal to lease chips - Yahoo Finance",
-      "detected_at": "2026-10-01T12:16:52+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-a55ee0d7c0c8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Trump Says He Liked Anthropic’s Amodei in Sign of Detente - Bloomberg.com",
-      "detected_at": "2026-10-01T12:18:57+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-7129a862ace0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Google unveils long-awaited Gemini 4 - Axios",
-      "detected_at": "2026-10-01T07:18:57+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-9c42a630425b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic | History, Controversies, & Claude AI - britannica.com",
-      "detected_at": "2026-10-01T07:05:41+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-9483fb840597",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic's $11.6 Billion Quarter Just Changed How the Market Should Read the S-1 - Yahoo Finance",
-      "detected_at": "2026-09-30T19:44:12+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-31e130d7d674",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "China-linked hackers posed as former US officials, Anthropic employee to target AI experts - Nextgov/FCW",
-      "detected_at": "2026-10-01T09:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-b61cc2ac3a60",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "FTC opens probe into safety of AI, including Anthropic and OpenAI - ABC News - Breaking News, Latest News and Videos",
-      "detected_at": "2026-09-30T20:41:49+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-139eaea19eca",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Broadcom Stock Rises. Anthropic and Broadcom Are Becoming More Intertwined. - Barron's",
-      "detected_at": "2026-10-01T11:22:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-d3e26142c407",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "FTC opens probe into AI giants including Anthropic and OpenAI - Reuters",
-      "detected_at": "2026-09-30T18:17:19+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-30ac6f8b6281",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Billionaire Bill Ackman calls Anthropic “perhaps the greatest business story I've ever seen” - Yahoo Finance",
-      "detected_at": "2026-09-30T18:37:46+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-a700ef9b8cda",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "NEWSLETTER: Inside Anthropic’s confidential S-1: a Q&A - Reuters",
-      "detected_at": "2026-09-30T21:53:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-931d49ed4d24",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "AI safety fears put OpenAI and Anthropic in the FTC's crosshairs - Axios",
-      "detected_at": "2026-09-30T23:17:56+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-958aa66ab4bb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Barclays Expands Use of Anthropic’s Claude in Efficiency Push - Bloomberg.com",
-      "detected_at": "2026-10-01T08:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-1a998621c55b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Leading Democrat asks AI firms for data on any Chinese access to sensitive code - Reuters",
-      "detected_at": "2026-10-01T10:32:09+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-b04e292dd5a3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Michael Burry says it would be for the 'good of humanity' if a market crash stops OpenAI and Anthropic from going public - Business Insider",
-      "detected_at": "2026-09-30T16:47:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-685eda2fa173",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic Plans to Spend $518 Billion on Cloud and Data Centers. More Than $100 Billion Is Already Promised to Amazon. - The Motley Fool",
-      "detected_at": "2026-10-01T01:37:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-da6a1a7e510c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Broadcom To Lend Anthropic Up To $42 Billion To Finance AI Infrastructure - Pulse 2.0",
-      "detected_at": "2026-10-01T11:26:45+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-e7e0b74d112d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "FTC's AI probe: What it could mean for OpenAI, Anthropic - Seeking Alpha",
-      "detected_at": "2026-10-01T07:43:44+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-c6243adaed7b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "FTC intensifies OpenAI, Anthropic probe following 'rogue AI' attacks - USA Today",
-      "detected_at": "2026-09-30T19:43:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-10979a4ad2d7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Broadcom to lend Anthropic up to $42B in convertible deal, filing shows - Dealroom",
-      "detected_at": "2026-10-01T11:03:42+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-5dca73d4733b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Barclays expands Anthropic AI use despite cyber risk warnings - thebanker.com",
-      "detected_at": "2026-10-01T09:37:28+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-5bffdd3da8b7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic deprecates Claude Sonnet 4.5 with 61 days' notice, one day above its floor - MIXED Reality News",
-      "detected_at": "2026-10-01T08:23:56+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-98e0e5d956b1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Broadcom bets $42 billion on Anthropic’s AI infrastructure expansion - Latest news from Azerbaijan",
-      "detected_at": "2026-10-01T11:22:36+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-6276b0e61b5b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "​Anthropic's AI paradox: More powerful systems could mean bigger risks to humanity - The Times of India",
-      "detected_at": "2026-10-01T10:27:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-01-ee6eb5dac4b1",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "SafeBreach Approved for Both Anthropic's Cyber Verification Program and OpenAI's Daybreak Blue - Yahoo Finance",
-      "detected_at": "2026-10-01T12:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-github_signal-2026-10-01-265b953a29d9",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "Broadcom to lend Anthropic up to $42B to lease chips: report (AVGO:NASDAQ) - Seeking Alpha",
-      "detected_at": "2026-10-01T10:47:18+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "anthropic-github_signal-2026-10-01-5857ae24cb73",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "Anthropic co-founder Daniela Amodei and husband used stuffed-animal 'advisory council' for workplace conflicts: report - New York Post",
-      "detected_at": "2026-09-30T15:05:00+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "anthropic-github_signal-2026-10-01-6ecf5c1cd921",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "FTC Reportedly Probes OpenAI and Anthropic as Trump Backs AI Self-Regulation - Barron's",
-      "detected_at": "2026-09-30T19:47:00+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "anthropic-github_signal-2026-10-01-9647a73ef806",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "FTC reportedly looking into whether OpenAI, Anthropic violated consumer protection laws. - Yahoo Finance",
-      "detected_at": "2026-09-30T18:58:20+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "anthropic-github_signal-2026-10-01-865e8dfa851e",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "Anthropic may borrow up to $42bn from Broadcom to lease its chips - report - Investing.com",
-      "detected_at": "2026-10-01T10:26:34+00:00",
-      "importance_score": 3.5
-    },
-    {
       "signal_id": "anthropic-leadership_change-2026-10-02-2fab97957f7f",
       "signal_type": "leadership_change",
       "signal_subtype": "new_cto",
@@ -458,36 +26,12 @@
       "importance_score": 9.5
     },
     {
-      "signal_id": "anthropic-product_launch-2026-10-02-437b8ac8bdf4",
-      "signal_type": "product_launch",
-      "signal_subtype": "new_product",
-      "title": "FTC launches broad investigation into Anthropic, OpenAI - The Washington Post",
-      "detected_at": "2026-10-01T00:26:52+00:00",
-      "importance_score": 7.5
-    },
-    {
       "signal_id": "anthropic-product_launch-2026-10-02-23b10ec771d0",
       "signal_type": "product_launch",
       "signal_subtype": "new_product",
       "title": "FTC launches probe into OpenAI, Anthropic over model consumer risks - The Hill",
       "detected_at": "2026-10-01T19:32:00+00:00",
       "importance_score": 7.5
-    },
-    {
-      "signal_id": "anthropic-leadership_change-2026-10-02-50372ce5f857",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "AI ‘godfather’ Yann LeCun: Anthropic CEO Dario Amodei is ‘deluded,’ ‘crazy,’ and doesn’t understand cybersecurity - Fortune",
-      "detected_at": "2026-10-01T10:06:00+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "anthropic-leadership_change-2026-10-02-b7ab972264aa",
-      "signal_type": "leadership_change",
-      "signal_subtype": "new_ceo",
-      "title": "AI ‘godfather’ Yann LeCun has ‘zero concerns’ about human extinction, says Anthropic CEO Dario Amodei is ‘deluded’ - Fortune",
-      "detected_at": "2026-10-01T07:00:00+00:00",
-      "importance_score": 7.0
     },
     {
       "signal_id": "anthropic-funding_event-2026-10-02-7f7c0d12b213",
@@ -514,22 +58,6 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "anthropic-product_launch-2026-10-02-ca03464f614f",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC is investigating OpenAI, Anthropic and other AI companies over product risks - CNBC",
-      "detected_at": "2026-09-30T15:27:47+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-10-02-066b3df2cc6c",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "F.T.C. Investigates OpenAI and Anthropic Over Potential Consumer Harms - The New York Times",
-      "detected_at": "2026-09-30T15:58:41+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "anthropic-funding_event-2026-10-02-edeb15640dda",
       "signal_type": "funding_event",
       "signal_subtype": "ipo",
@@ -538,35 +66,11 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "anthropic-hiring_spike-2026-10-02-4e0690024ad3",
-      "signal_type": "hiring_spike",
-      "signal_subtype": "generic",
-      "title": "Can we predict the jobs robots will do? - Anthropic",
-      "detected_at": "2026-09-30T16:01:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-10-02-ba269c9bc6d5",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "EXCLUSIVE: Anthropic's IPO pitch embraces AI's promise and peril - Reuters",
-      "detected_at": "2026-09-30T19:52:00+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "anthropic-funding_event-2026-10-02-f1c24e7bf0b7",
       "signal_type": "funding_event",
       "signal_subtype": "ipo",
       "title": "Anthropic Is Said to Plan Pre-IPO Investor Day as Listing Nears - Bloomberg.com",
       "detected_at": "2026-10-01T20:20:15+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-funding_event-2026-10-02-5e586419e883",
-      "signal_type": "funding_event",
-      "signal_subtype": "ipo",
-      "title": "Kalshi traders see high odds Anthropic's IPO is announced this year - CNBC",
-      "detected_at": "2026-09-30T17:19:57+00:00",
       "importance_score": 5.0
     },
     {
@@ -594,14 +98,6 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "anthropic-product_launch-2026-10-02-0f9f65585570",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "US trade regulator opens investigation into AI giants including Anthropic and OpenAI - The Guardian",
-      "detected_at": "2026-09-30T18:35:00+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "anthropic-funding_event-2026-10-02-b34c8649c162",
       "signal_type": "funding_event",
       "signal_subtype": "ipo",
@@ -610,27 +106,11 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "anthropic-product_launch-2026-10-02-fa2f6496affd",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC Opens Investigation of Anthropic and OpenAI - WSJ",
-      "detected_at": "2026-09-30T17:29:00+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "anthropic-product_launch-2026-10-02-43a5669c25eb",
       "signal_type": "product_launch",
       "signal_subtype": "generic",
       "title": "Anthropic's Warning Goes Beyond Pentagon Fallout as AI Giant Fears Trump Government Pressure Could Damage - Benzinga",
       "detected_at": "2026-10-02T10:47:18+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-hiring_spike-2026-10-02-0e754a4b97c9",
-      "signal_type": "hiring_spike",
-      "signal_subtype": "generic",
-      "title": "Anthropic study suggests blue-collar workers have decades before robots take their jobs - Yahoo Finance",
-      "detected_at": "2026-10-01T11:59:57+00:00",
       "importance_score": 5.0
     },
     {
@@ -647,14 +127,6 @@
       "signal_subtype": "ipo",
       "title": "Anthropic IPO to Come Before Thanksgiving, Report Says. Why the Timing Matters. - Barron's",
       "detected_at": "2026-10-01T19:01:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "anthropic-product_launch-2026-10-02-93599b6f185b",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "FTC is investigating OpenAI and Anthropic over possible risks to consumers - AP News",
-      "detected_at": "2026-09-30T19:27:00+00:00",
       "importance_score": 5.0
     },
     {
@@ -730,14 +202,6 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "anthropic-news_mention-2026-10-02-a55ee0d7c0c8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Trump Says He Liked Anthropic’s Amodei in Sign of Detente - Bloomberg.com",
-      "detected_at": "2026-10-01T12:18:57+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "anthropic-news_mention-2026-10-02-326faf4bfd80",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -751,14 +215,6 @@
       "signal_subtype": "generic",
       "title": "Hong Kong users caught off guard as Anthropic tightens VPN access to Claude - South China Morning Post",
       "detected_at": "2026-10-02T05:44:12+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-02-4ed71e1c0215",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Chinese hackers impersonated an Anthropic exec to get information about AI - cnn.com",
-      "detected_at": "2026-10-01T09:00:31+00:00",
       "importance_score": 4.0
     },
     {
@@ -826,22 +282,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "anthropic-news_mention-2026-10-02-a700ef9b8cda",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "NEWSLETTER: Inside Anthropic’s confidential S-1: a Q&A - Reuters",
-      "detected_at": "2026-09-30T21:53:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-02-d3e26142c407",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "FTC opens probe into AI giants including Anthropic and OpenAI - Reuters",
-      "detected_at": "2026-09-30T18:17:19+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "anthropic-news_mention-2026-10-02-9e51dff94497",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -850,51 +290,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "anthropic-news_mention-2026-10-02-0d215225f77b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic’s $11.6 Billion Quarter Just Changed How the Market Should Read the S-1 - Yahoo Finance",
-      "detected_at": "2026-09-30T19:44:12+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-02-30ac6f8b6281",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Billionaire Bill Ackman calls Anthropic “perhaps the greatest business story I've ever seen” - Yahoo Finance",
-      "detected_at": "2026-09-30T18:37:46+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-02-5401e1ee5d07",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Anthropic says its AI models could manipulate, blackmail and harm humans - latimes.com",
-      "detected_at": "2026-09-30T18:15:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-02-eca45e5cd3d0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Broadcom to lend Anthropic up to $42 billion in deal to lease chips - Yahoo Finance",
-      "detected_at": "2026-10-01T12:16:52+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "anthropic-news_mention-2026-10-02-804c4bd07f71",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "PitchBook: Anthropic’s Leaked Financials Reflect Fast Growth, but Not a $2 Trillion Valuation - Morningstar",
       "detected_at": "2026-10-02T10:10:14+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-02-b61cc2ac3a60",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "FTC opens probe into safety of AI, including Anthropic and OpenAI - ABC News - Breaking News, Latest News and Videos",
-      "detected_at": "2026-09-30T20:41:49+00:00",
       "importance_score": 4.0
     },
     {
@@ -970,14 +370,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "anthropic-news_mention-2026-10-02-931d49ed4d24",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "AI safety fears put OpenAI and Anthropic in the FTC's crosshairs - Axios",
-      "detected_at": "2026-09-30T21:34:33+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "anthropic-news_mention-2026-10-02-ac0b11ce6a7b",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -999,14 +391,6 @@
       "signal_subtype": "generic",
       "title": "Broadcom Financing Syndicate Reportedly Seeks $60 Billion for Anthropic and Other AI Companies - Yahoo Finance",
       "detected_at": "2026-10-02T10:26:17+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "anthropic-github_signal-2026-10-02-5857ae24cb73",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "Anthropic co-founder Daniela Amodei and husband used stuffed-animal 'advisory council' for workplace conflicts: report - New York Post",
-      "detected_at": "2026-09-30T15:05:00+00:00",
       "importance_score": 3.5
     },
     {
@@ -1106,14 +490,6 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "anthropic-hiring_spike-2026-10-03-0e754a4b97c9",
-      "signal_type": "hiring_spike",
-      "signal_subtype": "generic",
-      "title": "Anthropic study suggests blue-collar workers have decades before robots take their jobs - Yahoo Finance",
-      "detected_at": "2026-10-01T11:59:57+00:00",
-      "importance_score": 5.0
-    },
-    {
       "signal_id": "anthropic-product_launch-2026-10-03-66d57ae1d13c",
       "signal_type": "product_launch",
       "signal_subtype": "generic",
@@ -1199,14 +575,6 @@
       "signal_subtype": "generic",
       "title": "Can Google's new model really catch up to OpenAI and Anthropic at the frontier? - cnbc.com",
       "detected_at": "2026-10-02T11:00:01+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-03-a55ee0d7c0c8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Trump Says He Liked Anthropic’s Amodei in Sign of Detente - Bloomberg.com",
-      "detected_at": "2026-10-01T12:18:57+00:00",
       "importance_score": 4.0
     },
     {
@@ -1303,14 +671,6 @@
       "signal_subtype": "generic",
       "title": "Anthropic Delivers Massive News for AI Stock Investors - The Motley Fool",
       "detected_at": "2026-10-03T05:32:58+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "anthropic-news_mention-2026-10-03-baa9d8d866eb",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Broadcom to lend Anthropic up to $42 billion to lease its chips, filing says - cnbc.com",
-      "detected_at": "2026-10-01T12:20:57+00:00",
       "importance_score": 4.0
     },
     {
@@ -50887,6 +50247,582 @@
       "signal_subtype": "generic",
       "title": "Key facts: Anthropic reported over $33.24 billion revenue; states sue; joins Nasdaq 100 - TradingView",
       "detected_at": "2026-12-29T08:00:00+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "anthropic-leadership_change-2026-12-30-5a2bde1de9db",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_ceo",
+      "title": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing - The Information",
+      "detected_at": "2026-12-29T20:02:00+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "anthropic-funding_event-2026-12-30-001e77021e00",
+      "signal_type": "funding_event",
+      "signal_subtype": "generic",
+      "title": "Anthropic Can Dominate AI And Still Be A Terrible Investment, Warns Analyst - Yahoo Finance",
+      "detected_at": "2026-12-29T22:40:23+00:00",
+      "importance_score": 7.0
+    },
+    {
+      "signal_id": "anthropic-product_launch-2026-12-30-70337eb460a2",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them - Smithsonian Magazine",
+      "detected_at": "2026-12-29T16:38:44+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-product_launch-2026-12-30-122e7cd2344d",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Anthropic Removes Device Fingerprinting Code From Claude Apps Following Public Backlash - Engadget",
+      "detected_at": "2026-12-29T16:40:41+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-funding_event-2026-12-30-e6936dae6787",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "Anthropic and SpaceX Drive Record US IPO Proceeds - The Defiant",
+      "detected_at": "2026-12-30T10:44:32+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-funding_event-2026-12-30-f6489a290580",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "SEC Asked Extensive Questions Around Anthropic’s Compute Deals Before IPO - The Information",
+      "detected_at": "2026-12-30T00:47:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-product_launch-2026-12-30-9267ce561f55",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Arthur Hayes Calls Anthropic and OpenAI “Bad Businesses,” But Won’t Bet Against Them - Yahoo Finance",
+      "detected_at": "2026-12-30T02:42:57+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-funding_event-2026-12-30-723492576d9c",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "Anthropic IPO gave California a $1B tax boost; OpenAI's may not - Dealroom",
+      "detected_at": "2026-12-30T12:59:52+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-github_signal-2026-12-30-00bd5d8bcb5f",
+      "signal_type": "github_signal",
+      "signal_subtype": "new_public_repo",
+      "title": "Elon Musk has a blunt response to troubling new report on Anthropic - TheStreet",
+      "detected_at": "2026-12-28T15:33:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-product_launch-2026-12-30-46e3ca7b42ac",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Anthropic Faces Spyware Allegations Over Claude Desktop - BankInfoSecurity",
+      "detected_at": "2026-12-28T20:01:55+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-funding_event-2026-12-30-eb739256e87a",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "The 2026 IPO market was top-heavy - Axios",
+      "detected_at": "2026-12-30T10:09:54+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-funding_event-2026-12-30-a5cc382e7c5c",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "The SEC Asked Anthropic How Its Confidential IPO Drafts Reached the Press - Deep Quarry",
+      "detected_at": "2026-12-29T19:23:49+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-f9a3dae45f80",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch - CNBC",
+      "detected_at": "2026-12-30T03:26:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-5dfd61d42849",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - The Motley Fool",
+      "detected_at": "2026-12-29T18:03:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-3d03ab5a306f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Life Sciences’ AI Problem Isn’t The Tech. Anthropic’s Study Shows Why - Forbes",
+      "detected_at": "2026-12-30T12:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-3c36447f76b8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "If you think AI in 2026 was wild, get ready for 2027 to be 10x more bananas - Business Insider",
+      "detected_at": "2026-12-30T11:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-e177fd5283a5",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it - The New Stack",
+      "detected_at": "2026-12-29T16:32:08+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-f79c5896d865",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic - The Hacker News",
+      "detected_at": "2026-12-28T15:47:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-378a194de79a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "‘Good Enough’ AI Will Rattle the Top Labs in 2027 - Bloomberg.com",
+      "detected_at": "2026-12-29T10:00:05+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-231b8f7dd5b3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool - Axios",
+      "detected_at": "2026-12-30T02:40:15+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-3d6510f345de",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops - The Guardian",
+      "detected_at": "2026-12-29T21:57:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-70e363ce55e6",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic collected Claude user data. Should you worry? - USA Today",
+      "detected_at": "2026-12-29T22:09:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-552ee067153f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic axes Claude desktop 'fraud prevention test' amid privacy criticism - Yahoo Finance",
+      "detected_at": "2026-12-29T17:59:27+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-e3615afc4f4e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code - The Hacker News",
+      "detected_at": "2026-12-29T16:11:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-625226d443b1",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic removes Claude feature that silently scanned your devices - The Verge",
+      "detected_at": "2026-12-29T11:11:29+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-9fb2fada85d0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
+      "detected_at": "2026-12-28T17:13:59+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-4455869b6ba2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic staffer apologizes for Claude test that critics likened to spyware: 'That wasn't okay at all' - Business Insider",
+      "detected_at": "2026-12-29T16:30:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-6341185a73b2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details - CyberSecurityNews",
+      "detected_at": "2026-12-30T05:51:49+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-8a6f8ef749ad",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash - CNBC",
+      "detected_at": "2026-12-29T14:58:08+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-c1f5bb7880d6",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Should You Buy Anthropic Stock Before Jan. 5? - The Motley Fool",
+      "detected_at": "2026-12-30T11:37:01+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-504d6c6a9f74",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade. - Yahoo Finance",
+      "detected_at": "2026-12-29T19:03:48+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-c22819f9e550",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic’s New Data Policy for Opus Model Sparks Backlash - The Information",
+      "detected_at": "2026-12-29T22:48:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-d52e51ec18c9",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 - The Decoder",
+      "detected_at": "2026-12-30T11:21:33+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-0c958da422c2",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic disables hidden Claude fraud test after spyware accusations - Financial Times",
+      "detected_at": "2026-12-29T17:50:04+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-b011a2069d51",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Could Investing $5,000 in Anthropic Help Make You a Millionaire? - The Motley Fool",
+      "detected_at": "2026-12-29T13:16:01+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-7275e0cb7bf7",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia? - The Motley Fool",
+      "detected_at": "2026-12-29T01:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-a3b2325368ab",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too - Decrypt",
+      "detected_at": "2026-12-29T17:30:20+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-1d031f407076",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park — But Crypto Is Set For A ‘Great Comeback’ - Yahoo Finance",
+      "detected_at": "2026-12-30T10:30:54+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-1bef8ff66765",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic broke down how much device data it collected in its controversial test - Business Insider",
+      "detected_at": "2026-12-29T02:47:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-287ea6bf8631",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Update your Claude install to kill Anthropic's data theft - AppleInsider",
+      "detected_at": "2026-12-30T13:21:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-f55500f86c78",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic Just Got Caught Doing the 1 Thing No Company Should Ever Do - Inc.com",
+      "detected_at": "2026-12-28T18:14:44+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-114c16602541",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Would Warren Buffett Buy Anthropic Right Now? - The Motley Fool",
+      "detected_at": "2026-12-29T21:30:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-1a56c483d4bc",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Here's What $10,000 Invested in Anthropic Could Be Worth by 2030 - The Motley Fool",
+      "detected_at": "2026-12-28T14:00:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-eba47609c12f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth - Yahoo Finance",
+      "detected_at": "2026-12-30T02:26:53+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-3b6ab66e4d9e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Every Time Anthropic Introduces a More Capable Model, Claude Gets Less Useful - Inc.com",
+      "detected_at": "2026-12-28T21:08:27+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-6203a4e37450",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Google follows Anthropic in blocking AI from breaking 'widely used cryptography' - Yahoo Finance",
+      "detected_at": "2026-12-28T14:12:22+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-cb2b879ffa13",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling - The Information",
+      "detected_at": "2026-12-28T22:59:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-0cf9d2f43433",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices - CyberScoop",
+      "detected_at": "2026-12-29T17:37:29+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-1a49b752b292",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "CIFR Stock’s Anthropic Rally Fades As Insider Sales, Rising Data Center Costs Weigh On Investors - Yahoo Finance",
+      "detected_at": "2026-12-30T09:27:40+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-1c20186696c1",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show - The Japan Times",
+      "detected_at": "2026-12-29T22:47:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-c770e6b296d1",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash - BleepingComputer",
+      "detected_at": "2026-12-28T15:23:54+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-037f31da14fb",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "What Citi’s $185 Target Means for Anthropic Stock - Barchart.com",
+      "detected_at": "2026-12-30T11:17:52+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-71d91ff4b37f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic shuts down Claude device-scanning test, admits it went too far - Cybernews",
+      "detected_at": "2026-12-29T08:19:52+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-af6b0c79ac26",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks - TheStreet",
+      "detected_at": "2026-12-29T17:13:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-9906479c990f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Claude Users Are Canceling in Anger, but Anthropic Investors Are Not Selling - BeInCrypto",
+      "detected_at": "2026-12-30T04:28:38+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-35eec0992c5f",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets. Here’s What It Means for Anthropic in 2027. - The Motley Fool",
+      "detected_at": "2026-12-30T08:30:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-59e30880a0ee",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals? - The Motley Fool",
+      "detected_at": "2026-12-29T19:39:02+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-149d5a6e11ec",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic ends Claude data collection test amid privacy concerns - upi",
+      "detected_at": "2026-12-29T17:01:45+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-7ab9f91358db",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data - PCMag",
+      "detected_at": "2026-12-29T13:58:24+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-3117965809f8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices - MacRumors",
+      "detected_at": "2026-12-29T19:23:53+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-99213dea8323",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances' — compares lethal AI autonomy to police, military, and congressionally authorized acts of war - Tom's Hardware",
+      "detected_at": "2026-12-28T16:27:53+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-1e900f266e00",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic Pulls Anti-Fraud Test Over Privacy Worries - PYMNTS.com",
+      "detected_at": "2026-12-29T20:39:48+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-83e230879cd4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic ends zero data retention for Opus 5.6, drawing customer backlash - Dealroom",
+      "detected_at": "2026-12-30T05:28:41+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-5f70a4a88a47",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test - Decrypt",
+      "detected_at": "2026-12-28T18:56:30+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-9c16fdbd44d4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Court Filings Detail OpenAI, Anthropic Safety Claims - The Defiant",
+      "detected_at": "2026-12-29T23:49:12+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-0f524db89630",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Claude's hidden data collection tool draws 'spyware' accusations as Anthropic faces backlash - Ynetnews",
+      "detected_at": "2026-12-29T09:44:57+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-5d8eac3a7fd1",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Patrick Moorhead Calls Anthropic’s Claude Tracking Practices ‘Worse From A Company Who’s Selling Safety’ To Government - Stocktwits",
+      "detected_at": "2026-12-30T08:05:58+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-0311f5b8212b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027 - Stocktwits",
+      "detected_at": "2026-12-30T11:11:09+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-9fd39c4c34ce",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic removes Claude Desktop module that collected user device data - SiliconANGLE",
+      "detected_at": "2026-12-28T23:14:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-c8b95d1d12b8",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Why Wall Street Loves Claude’s New 5.6 Models and What That Means for Anthropic Stock - Barchart.com",
+      "detected_at": "2026-12-30T10:47:33+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-news_mention-2026-12-30-62e165a9ba43",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic Stock $153: 3 Sessions Before a 303M-Share Unlock - FinanceFeeds",
+      "detected_at": "2026-12-30T13:25:43+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "anthropic-github_signal-2026-12-30-fcfc2bf68fac",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Key facts: Anthropic reports revenue; $104 billion nine-month losses; states sue on AI safety - TradingView",
+      "detected_at": "2026-12-30T08:00:00+00:00",
       "importance_score": 3.5
     }
   ],

@@ -1,0 +1,409 @@
+{
+  "schema_version": "2.0",
+  "generated_at": "2026-12-31T14:03:51.233283+00:00",
+  "date": "2026-12-31",
+  "lookback_days": 30,
+  "companies": [
+    {
+      "company_id": "openai",
+      "correlation_detected": true,
+      "highest_confidence": 0.93,
+      "patterns_matched": [
+        {
+          "pattern_id": "triple-signal-conviction",
+          "pattern_name": "Triple Signal \u2014 High Conviction Buy",
+          "confidence_score": 0.93,
+          "priority_boost": 25,
+          "matched_signals": [
+            "openai-leadership_change-2026-12-31-3cfbd0cd78ac",
+            "openai-product_launch-2026-12-31-fea710d5b7a3",
+            "openai-hiring_spike-2026-12-31-01c21e21bdc3"
+          ],
+          "why_matched": [
+            "leadership_change:new_cto detected on 2026-12-30 (0 days ago)",
+            "product_launch:new_product detected on 2026-12-31 (0 days ago)",
+            "hiring_spike:sales_leadership detected on 2026-12-31 (0 days ago)"
+          ],
+          "narrative": "OpenAI has generated 3 independent buying signals in the past 30 days. The convergence of product_launch, hiring_spike, leadership_change from multiple sources indicates a genuine and active buying cycle."
+        },
+        {
+          "pattern_id": "leadership-driven-evaluation",
+          "pattern_name": "Leadership-Driven Tool Evaluation",
+          "confidence_score": 0.91,
+          "priority_boost": 20,
+          "matched_signals": [
+            "openai-hiring_spike-2026-12-31-01c21e21bdc3",
+            "openai-leadership_change-2026-12-31-3cfbd0cd78ac"
+          ],
+          "why_matched": [
+            "hiring_spike detected on 2026-12-31 (within 45-day window)",
+            "leadership_change detected on 2026-12-30 (within 45-day window)"
+          ],
+          "narrative": "A new executive has joined OpenAI. New executives typically evaluate and reshape the technology stack in their first 60-90 days. The concurrent hiring spike confirms a scaling phase is underway."
+        },
+        {
+          "pattern_id": "post-funding-leadership",
+          "pattern_name": "Post-Funding Leadership Restructure",
+          "confidence_score": 0.89,
+          "priority_boost": 22,
+          "matched_signals": [
+            "openai-funding_event-2026-12-31-ec86a5aaf837",
+            "openai-leadership_change-2026-12-31-3cfbd0cd78ac"
+          ],
+          "why_matched": [
+            "funding_event detected on 2026-12-31 (within 90-day window)",
+            "leadership_change detected on 2026-12-30 (within 90-day window)"
+          ],
+          "narrative": "OpenAI closed ipo and subsequently brought in a new executive. This combination \u2014 new capital plus new leadership \u2014 creates a high-conviction window for vendor evaluation before the new executive sets the technology agenda."
+        },
+        {
+          "pattern_id": "post-funding-expansion",
+          "pattern_name": "Post-Funding Expansion",
+          "confidence_score": 0.87,
+          "priority_boost": 15,
+          "matched_signals": [
+            "openai-hiring_spike-2026-12-31-01c21e21bdc3",
+            "openai-funding_event-2026-12-31-ec86a5aaf837"
+          ],
+          "why_matched": [
+            "hiring_spike detected on 2026-12-31 (within 60-day window)",
+            "funding_event detected on 2026-12-31 (within 60-day window)"
+          ],
+          "narrative": "OpenAI recently closed ipo and immediately began expanding headcount. This combination signals a 90-day window during which infrastructure and tooling decisions are actively being made."
+        },
+        {
+          "pattern_id": "product-launch-infrastructure",
+          "pattern_name": "Product Launch Infrastructure Build",
+          "confidence_score": 0.72,
+          "priority_boost": 10,
+          "matched_signals": [
+            "openai-product_launch-2026-12-31-ffe25d618074",
+            "openai-hiring_spike-2026-12-31-01c21e21bdc3"
+          ],
+          "why_matched": [
+            "product_launch detected on 2026-12-31 (within 30-day window)",
+            "hiring_spike detected on 2026-12-31 (within 30-day window)"
+          ],
+          "narrative": "OpenAI launched \u2018OpenAI Acquired Users, Anthropic Acquired Budgets,\u2019 Says Chamath Palihapitiya - Benzinga and is simultaneously scaling their engineering team, indicating a platform build-out is underway."
+        }
+      ],
+      "composite_narrative": "Multiple buying patterns detected for OpenAI: Triple Signal \u2014 High Conviction Buy, Leadership-Driven Tool Evaluation. OpenAI has generated 3 independent buying signals in the past 30 days. The convergence of product_launch, hiring_spike, leadership_change from multiple sources indicates a genuine and active buying cycle.",
+      "total_priority_boost": 92
+    },
+    {
+      "company_id": "ramp",
+      "correlation_detected": true,
+      "highest_confidence": 0.93,
+      "patterns_matched": [
+        {
+          "pattern_id": "triple-signal-conviction",
+          "pattern_name": "Triple Signal \u2014 High Conviction Buy",
+          "confidence_score": 0.93,
+          "priority_boost": 25,
+          "matched_signals": [
+            "ramp-leadership_change-2026-12-31-dfc16606f36f",
+            "ramp-leadership_change-2026-12-31-a0d92aa16259",
+            "ramp-leadership_change-2026-12-31-33016995ea6f"
+          ],
+          "why_matched": [
+            "leadership_change:new_cto detected on 2026-12-31 (0 days ago)",
+            "leadership_change:new_cto detected on 2026-12-29 (1 days ago)",
+            "leadership_change:new_cto detected on 2026-12-29 (1 days ago)"
+          ],
+          "narrative": "Ramp has generated 3 independent buying signals in the past 30 days. The convergence of leadership_change from multiple sources indicates a genuine and active buying cycle."
+        },
+        {
+          "pattern_id": "leadership-driven-evaluation",
+          "pattern_name": "Leadership-Driven Tool Evaluation",
+          "confidence_score": 0.91,
+          "priority_boost": 20,
+          "matched_signals": [
+            "ramp-leadership_change-2026-12-31-dfc16606f36f",
+            "ramp-hiring_spike-2026-12-31-f684bc8c5a14"
+          ],
+          "why_matched": [
+            "leadership_change detected on 2026-12-31 (within 45-day window)",
+            "hiring_spike detected on 2026-12-31 (within 45-day window)"
+          ],
+          "narrative": "A new executive has joined Ramp. New executives typically evaluate and reshape the technology stack in their first 60-90 days. The concurrent hiring spike confirms a scaling phase is underway."
+        },
+        {
+          "pattern_id": "post-funding-leadership",
+          "pattern_name": "Post-Funding Leadership Restructure",
+          "confidence_score": 0.89,
+          "priority_boost": 22,
+          "matched_signals": [
+            "ramp-leadership_change-2026-12-31-dfc16606f36f",
+            "ramp-funding_event-2026-12-31-58c83648712e"
+          ],
+          "why_matched": [
+            "leadership_change detected on 2026-12-31 (within 90-day window)",
+            "funding_event detected on 2026-12-31 (within 90-day window)"
+          ],
+          "narrative": "Ramp closed generic and subsequently brought in a new executive. This combination \u2014 new capital plus new leadership \u2014 creates a high-conviction window for vendor evaluation before the new executive sets the technology agenda."
+        },
+        {
+          "pattern_id": "post-funding-expansion",
+          "pattern_name": "Post-Funding Expansion",
+          "confidence_score": 0.87,
+          "priority_boost": 15,
+          "matched_signals": [
+            "ramp-funding_event-2026-12-31-58c83648712e",
+            "ramp-hiring_spike-2026-12-31-f684bc8c5a14"
+          ],
+          "why_matched": [
+            "funding_event detected on 2026-12-31 (within 60-day window)",
+            "hiring_spike detected on 2026-12-31 (within 60-day window)"
+          ],
+          "narrative": "Ramp recently closed generic and immediately began expanding headcount. This combination signals a 90-day window during which infrastructure and tooling decisions are actively being made."
+        },
+        {
+          "pattern_id": "product-launch-infrastructure",
+          "pattern_name": "Product Launch Infrastructure Build",
+          "confidence_score": 0.72,
+          "priority_boost": 10,
+          "matched_signals": [
+            "ramp-hiring_spike-2026-12-31-f684bc8c5a14",
+            "ramp-product_launch-2026-12-31-5c5854e78d03"
+          ],
+          "why_matched": [
+            "hiring_spike detected on 2026-12-31 (within 30-day window)",
+            "product_launch detected on 2026-12-30 (within 30-day window)"
+          ],
+          "narrative": "Ramp launched Ramp Metals Announces Second Tranche Closing of Non-Brokered Private Placement - TradingView and is simultaneously scaling their engineering team, indicating a platform build-out is underway."
+        }
+      ],
+      "composite_narrative": "Multiple buying patterns detected for Ramp: Triple Signal \u2014 High Conviction Buy, Leadership-Driven Tool Evaluation. Ramp has generated 3 independent buying signals in the past 30 days. The convergence of leadership_change from multiple sources indicates a genuine and active buying cycle.",
+      "total_priority_boost": 92
+    },
+    {
+      "company_id": "snowflake",
+      "correlation_detected": true,
+      "highest_confidence": 0.93,
+      "patterns_matched": [
+        {
+          "pattern_id": "triple-signal-conviction",
+          "pattern_name": "Triple Signal \u2014 High Conviction Buy",
+          "confidence_score": 0.93,
+          "priority_boost": 25,
+          "matched_signals": [
+            "snowflake-funding_event-2026-12-31-dde673fc1a08",
+            "snowflake-funding_event-2026-12-31-bf133325def0",
+            "snowflake-leadership_change-2026-12-31-4b25bef32fed"
+          ],
+          "why_matched": [
+            "funding_event:generic detected on 2026-12-30 (0 days ago)",
+            "funding_event:generic detected on 2026-12-31 (0 days ago)",
+            "leadership_change:generic detected on 2026-12-30 (1 days ago)"
+          ],
+          "narrative": "Snowflake has generated 3 independent buying signals in the past 30 days. The convergence of funding_event, leadership_change from multiple sources indicates a genuine and active buying cycle."
+        },
+        {
+          "pattern_id": "post-funding-leadership",
+          "pattern_name": "Post-Funding Leadership Restructure",
+          "confidence_score": 0.89,
+          "priority_boost": 22,
+          "matched_signals": [
+            "snowflake-funding_event-2026-12-31-bf133325def0",
+            "snowflake-leadership_change-2026-12-31-4b25bef32fed"
+          ],
+          "why_matched": [
+            "funding_event detected on 2026-12-31 (within 90-day window)",
+            "leadership_change detected on 2026-12-30 (within 90-day window)"
+          ],
+          "narrative": "Snowflake closed generic and subsequently brought in a new executive. This combination \u2014 new capital plus new leadership \u2014 creates a high-conviction window for vendor evaluation before the new executive sets the technology agenda."
+        }
+      ],
+      "composite_narrative": "Multiple buying patterns detected for Snowflake: Triple Signal \u2014 High Conviction Buy, Post-Funding Leadership Restructure. Snowflake has generated 3 independent buying signals in the past 30 days. The convergence of funding_event, leadership_change from multiple sources indicates a genuine and active buying cycle.",
+      "total_priority_boost": 47
+    },
+    {
+      "company_id": "anthropic",
+      "correlation_detected": true,
+      "highest_confidence": 0.93,
+      "patterns_matched": [
+        {
+          "pattern_id": "triple-signal-conviction",
+          "pattern_name": "Triple Signal \u2014 High Conviction Buy",
+          "confidence_score": 0.93,
+          "priority_boost": 25,
+          "matched_signals": [
+            "anthropic-funding_event-2026-12-31-9b03ec703bb1",
+            "anthropic-leadership_change-2026-12-31-202ed5593a7d",
+            "anthropic-leadership_change-2026-12-31-cc01bea16771"
+          ],
+          "why_matched": [
+            "funding_event:generic detected on 2026-12-30 (0 days ago)",
+            "leadership_change:new_ceo detected on 2026-12-31 (0 days ago)",
+            "leadership_change:new_ceo detected on 2026-12-30 (0 days ago)"
+          ],
+          "narrative": "Anthropic has generated 3 independent buying signals in the past 30 days. The convergence of funding_event, leadership_change from multiple sources indicates a genuine and active buying cycle."
+        },
+        {
+          "pattern_id": "post-funding-leadership",
+          "pattern_name": "Post-Funding Leadership Restructure",
+          "confidence_score": 0.89,
+          "priority_boost": 22,
+          "matched_signals": [
+            "anthropic-leadership_change-2026-12-31-51d4d3965e00",
+            "anthropic-funding_event-2026-12-31-8b169ec35426"
+          ],
+          "why_matched": [
+            "leadership_change detected on 2026-12-31 (within 90-day window)",
+            "funding_event detected on 2026-12-31 (within 90-day window)"
+          ],
+          "narrative": "Anthropic closed ipo and subsequently brought in a new executive. This combination \u2014 new capital plus new leadership \u2014 creates a high-conviction window for vendor evaluation before the new executive sets the technology agenda."
+        }
+      ],
+      "composite_narrative": "Multiple buying patterns detected for Anthropic: Triple Signal \u2014 High Conviction Buy, Post-Funding Leadership Restructure. Anthropic has generated 3 independent buying signals in the past 30 days. The convergence of funding_event, leadership_change from multiple sources indicates a genuine and active buying cycle.",
+      "total_priority_boost": 47
+    },
+    {
+      "company_id": "plaid",
+      "correlation_detected": true,
+      "highest_confidence": 0.93,
+      "patterns_matched": [
+        {
+          "pattern_id": "triple-signal-conviction",
+          "pattern_name": "Triple Signal \u2014 High Conviction Buy",
+          "confidence_score": 0.93,
+          "priority_boost": 25,
+          "matched_signals": [
+            "plaid-product_launch-2026-12-31-d7931833ede6",
+            "plaid-news_mention-2026-12-31-3f569be591c7",
+            "plaid-news_mention-2026-12-31-be83762fa12f"
+          ],
+          "why_matched": [
+            "product_launch:generic detected on 2026-12-30 (0 days ago)",
+            "news_mention:generic detected on 2026-12-31 (0 days ago)",
+            "news_mention:generic detected on 2026-12-29 (1 days ago)"
+          ],
+          "narrative": "Plaid has generated 3 independent buying signals in the past 30 days. The convergence of product_launch, news_mention from multiple sources indicates a genuine and active buying cycle."
+        }
+      ],
+      "composite_narrative": "Plaid has generated 3 independent buying signals in the past 30 days. The convergence of product_launch, news_mention from multiple sources indicates a genuine and active buying cycle.",
+      "total_priority_boost": 25
+    },
+    {
+      "company_id": "databricks",
+      "correlation_detected": true,
+      "highest_confidence": 0.93,
+      "patterns_matched": [
+        {
+          "pattern_id": "triple-signal-conviction",
+          "pattern_name": "Triple Signal \u2014 High Conviction Buy",
+          "confidence_score": 0.93,
+          "priority_boost": 25,
+          "matched_signals": [
+            "databricks-tech_change-2026-12-31-a745cb3386cd",
+            "databricks-news_mention-2026-12-31-2c836c7e08b8",
+            "databricks-news_mention-2026-12-31-8de9fa9d39a9"
+          ],
+          "why_matched": [
+            "tech_change:generic detected on 2026-12-29 (1 days ago)",
+            "news_mention:generic detected on 2026-12-31 (0 days ago)",
+            "news_mention:generic detected on 2026-12-29 (1 days ago)"
+          ],
+          "narrative": "Databricks has generated 3 independent buying signals in the past 30 days. The convergence of news_mention, tech_change from multiple sources indicates a genuine and active buying cycle."
+        }
+      ],
+      "composite_narrative": "Databricks has generated 3 independent buying signals in the past 30 days. The convergence of news_mention, tech_change from multiple sources indicates a genuine and active buying cycle.",
+      "total_priority_boost": 25
+    },
+    {
+      "company_id": "stripe",
+      "correlation_detected": true,
+      "highest_confidence": 0.93,
+      "patterns_matched": [
+        {
+          "pattern_id": "triple-signal-conviction",
+          "pattern_name": "Triple Signal \u2014 High Conviction Buy",
+          "confidence_score": 0.93,
+          "priority_boost": 25,
+          "matched_signals": [
+            "stripe-product_launch-2026-12-31-cd6db9cfb9b7",
+            "stripe-product_launch-2026-12-31-7ae8e2672f26",
+            "stripe-product_launch-2026-12-31-419628372dd1"
+          ],
+          "why_matched": [
+            "product_launch:generic detected on 2026-12-29 (1 days ago)",
+            "product_launch:generic detected on 2026-12-30 (1 days ago)",
+            "product_launch:generic detected on 2026-12-29 (1 days ago)"
+          ],
+          "narrative": "Stripe has generated 3 independent buying signals in the past 30 days. The convergence of product_launch from multiple sources indicates a genuine and active buying cycle."
+        }
+      ],
+      "composite_narrative": "Stripe has generated 3 independent buying signals in the past 30 days. The convergence of product_launch from multiple sources indicates a genuine and active buying cycle.",
+      "total_priority_boost": 25
+    },
+    {
+      "company_id": "adyen",
+      "correlation_detected": true,
+      "highest_confidence": 0.93,
+      "patterns_matched": [
+        {
+          "pattern_id": "triple-signal-conviction",
+          "pattern_name": "Triple Signal \u2014 High Conviction Buy",
+          "confidence_score": 0.93,
+          "priority_boost": 25,
+          "matched_signals": [
+            "adyen-news_mention-2026-12-31-e31a9ea5ecb3",
+            "adyen-news_mention-2026-12-31-40c56a22726b",
+            "adyen-news_mention-2026-12-31-fa11b7aaa926"
+          ],
+          "why_matched": [
+            "news_mention:generic detected on 2026-12-29 (1 days ago)",
+            "news_mention:generic detected on 2026-12-30 (0 days ago)",
+            "news_mention:generic detected on 2026-12-30 (1 days ago)"
+          ],
+          "narrative": "Adyen has generated 3 independent buying signals in the past 30 days. The convergence of news_mention from multiple sources indicates a genuine and active buying cycle."
+        }
+      ],
+      "composite_narrative": "Adyen has generated 3 independent buying signals in the past 30 days. The convergence of news_mention from multiple sources indicates a genuine and active buying cycle.",
+      "total_priority_boost": 25
+    },
+    {
+      "company_id": "huggingface",
+      "correlation_detected": true,
+      "highest_confidence": 0.93,
+      "patterns_matched": [
+        {
+          "pattern_id": "triple-signal-conviction",
+          "pattern_name": "Triple Signal \u2014 High Conviction Buy",
+          "confidence_score": 0.93,
+          "priority_boost": 25,
+          "matched_signals": [
+            "huggingface-product_launch-2026-12-31-3cf14fb50431",
+            "huggingface-product_launch-2026-12-31-2e6c0839b631",
+            "huggingface-news_mention-2026-12-31-b1cee34a4132"
+          ],
+          "why_matched": [
+            "product_launch:generic detected on 2026-12-30 (0 days ago)",
+            "product_launch:generic detected on 2026-12-30 (1 days ago)",
+            "news_mention:generic detected on 2026-12-30 (1 days ago)"
+          ],
+          "narrative": "Hugging Face has generated 3 independent buying signals in the past 30 days. The convergence of product_launch, news_mention from multiple sources indicates a genuine and active buying cycle."
+        }
+      ],
+      "composite_narrative": "Hugging Face has generated 3 independent buying signals in the past 30 days. The convergence of product_launch, news_mention from multiple sources indicates a genuine and active buying cycle.",
+      "total_priority_boost": 25
+    },
+    {
+      "company_id": "confluent",
+      "correlation_detected": false,
+      "highest_confidence": 0.0,
+      "patterns_matched": [],
+      "composite_narrative": "",
+      "total_priority_boost": 0
+    },
+    {
+      "company_id": "brex",
+      "correlation_detected": false,
+      "highest_confidence": 0.0,
+      "patterns_matched": [],
+      "composite_narrative": "",
+      "total_priority_boost": 0
+    }
+  ],
+  "companies_with_correlations": 9
+}

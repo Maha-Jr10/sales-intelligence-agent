@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "company_id": "openai",
   "created_at": "2026-06-03T17:25:17.679650+00:00",
-  "last_updated": "2026-12-30T13:52:20.949142+00:00",
+  "last_updated": "2026-12-31T14:04:16.107320+00:00",
   "relationship_context": {
     "warm_intro": false,
     "engagement_status": "not_contacted",
@@ -18,366 +18,6 @@
   "known_contacts": [],
   "signal_history": [
     {
-      "signal_id": "openai-funding_event-2026-10-02-32072d8924c9",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "SoftBank completes final phase of $30 billion investment in OpenAI - Reuters",
-      "detected_at": "2026-10-01T19:03:00+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-02-5f6f104dee89",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "California issues investigative subpoena to OpenAI over rogue agents’ hacking - The Guardian",
-      "detected_at": "2026-10-01T19:01:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-02-c8cb849b1a1e",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI rogue AI agents affected more than 100 organizations - qz.com",
-      "detected_at": "2026-10-02T11:11:48+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-02-8b97a57a4780",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "US FTC will investigate Anthropic and OpenAI - Computerworld",
-      "detected_at": "2026-10-02T10:47:45+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-02-933f7b9af42c",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "California AG Bonta issues subpoena against OpenAI over cybersecurity risk - NBC News",
-      "detected_at": "2026-10-02T01:23:13+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-02-6015c6286e71",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "Meta, OpenAI, NVIDIA: What is the White House Accord on AI? - AI Magazine",
-      "detected_at": "2026-10-02T11:38:18+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-02-cc7c4b3e67bf",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "OpenAI Has Sent Notices of Sketchy AI Behavior to Over 100 Organizations So Far - Gizmodo",
-      "detected_at": "2026-10-02T04:17:11+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-7e1042c65984",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The eternal complement",
-      "detected_at": "2026-10-01T17:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-d16a89ca8497",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Exclusive | OpenAI Fires Researchers for Allegedly Sharing Information with AI Safety Group - WSJ",
-      "detected_at": "2026-10-01T23:49:35+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-b2ca8632964d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI alerts more than 100 groups about rogue AI agent activity - Reuters",
-      "detected_at": "2026-10-01T22:26:30+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-f6a4c3766b4c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Google has been playing catch up with OpenAI and Anthropic. Does its new flagship model really compete at the frontier? - CNBC",
-      "detected_at": "2026-10-02T11:00:01+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-86294143bf23",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI disclose another hack on government department in Australia - The Guardian",
-      "detected_at": "2026-10-02T10:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-faf5e54766c7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Inside the AI industry's grassroots rebellion, led by elite researchers at frontier companies - Axios",
-      "detected_at": "2026-10-02T09:30:13+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-1c1fbc95d1ca",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "ChatGPT can now virtually try on clothes for you - TechCrunch",
-      "detected_at": "2026-10-01T19:21:53+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-d27b3016267d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI parts ways with 3 researchers it says mishandled sensitive information - CBS News",
-      "detected_at": "2026-10-01T17:13:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-6079735ccc8e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work - OpenAI",
-      "detected_at": "2026-10-01T21:39:12+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-85d477957435",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "California AG Bonta issues subpoena to OpenAI over AI cybersecurity risks - Reuters",
-      "detected_at": "2026-10-01T21:49:01+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-78d14c083e4b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "How Albertsons Companies is reimagining retail from the inside out - OpenAI",
-      "detected_at": "2026-10-01T16:06:40+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-04e07754e1db",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The eternal complement - OpenAI",
-      "detected_at": "2026-10-01T17:09:59+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-9de8f138cf50",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Warns 100+ Groups About Rogue AI Agents - Technology Org",
-      "detected_at": "2026-10-02T08:57:59+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-1068c57a07c5",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Who’s to Blame When A.I. Goes Rogue? - The New York Times",
-      "detected_at": "2026-10-02T09:21:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-a827d594df9e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "California attorney general subpoenas OpenAI over cyber incidents - WRIC ABC 8News",
-      "detected_at": "2026-10-02T11:29:18+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-4f8189084a4c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Fires Three Safety Researchers Over Alleged Data Sharing - Technology Org",
-      "detected_at": "2026-10-02T09:33:48+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-4e8085b9b429",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI's Undeniable Resurgence and the Coming Liftoff of Personal AI Agents - Key Context by Tae Kim",
-      "detected_at": "2026-10-02T07:03:13+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-d7c80a87b5a0",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "SPUR publishes AI content tracking standard, pitches OpenAI and Google to join advisory board - Digiday",
-      "detected_at": "2026-10-02T07:41:38+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-c795bdbb00d8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI fires 3 researchers over suspected leak of sensitive information - Ynetnews",
-      "detected_at": "2026-10-02T08:21:28+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-a0093255fbf3",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI’s GPT-6 Astra Ultrafast Runs 8x Faster On NVIDIA Blackwell GPUs - Quantum Zeitgeist",
-      "detected_at": "2026-10-02T07:41:48+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-7aacd17be3b8",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI fires three employees following AI security revelations - Yahoo",
-      "detected_at": "2026-10-02T07:18:37+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-927d332246b4",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Trump tells TIME the US might take stakes in OpenAI and Anthropic - The Next Web",
-      "detected_at": "2026-10-01T16:08:58+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-53f23c1dd596",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Blocks 15,000-User Campaign Trying to Extract Hidden AI Reasoning - cybersecuritynews.com",
-      "detected_at": "2026-10-02T08:46:35+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-634c1ceac6d7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI DevDay 2026 Recap for Developers - infoq.com",
-      "detected_at": "2026-10-02T10:39:16+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-e2ca32711e66",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI fires three staffers for mishandling sensitive information - Latest news from Azerbaijan",
-      "detected_at": "2026-10-02T08:13:40+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-b2c34acd0181",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Synopsys Just Wired Itself Into OpenAI and Amazon's Chip Stack - Money Morning",
-      "detected_at": "2026-10-02T07:25:12+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-27bcf61aa120",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI ousts 3 employees who allegedly shared confidential info with AI safety group - New York Post",
-      "detected_at": "2026-10-01T19:17:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-0872d8fb630f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI fires staff for sharing ‘sensitive information’ with AI safety firm - AOL.com",
-      "detected_at": "2026-10-02T11:28:08+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-02-493b58bf2b2c",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Ousts Three Safety Researchers for Allegedly Mishandling ‘Sensitive Information’ - Gizmodo",
-      "detected_at": "2026-10-01T20:50:26+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-github_signal-2026-10-02-bd04f913a2d8",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "How Albertsons Companies is reimagining retail from the inside out",
-      "detected_at": "2026-10-01T16:00:00+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-10-02-691ba6d63571",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI cuts ties with 3 safety researchers, WSJ reports - TechCrunch",
-      "detected_at": "2026-10-01T18:14:42+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-10-02-4f2e7ef5af58",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI Reportedly Fires 3 Researchers Over Allegedly Mishandling Confidential Information - Forbes",
-      "detected_at": "2026-10-01T17:07:42+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-10-02-2254d76c5057",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI fires 3 safety researchers accused of sharing confidential company information: report - Fox Business",
-      "detected_at": "2026-10-02T04:51:00+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-10-02-379a5462c245",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "The Morning Risk Report: OpenAI Fires Researchers After Alleged Information-Sharing - WSJ",
-      "detected_at": "2026-10-02T11:28:00+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-10-02-1703778c02c7",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "Cybersecurity News: AI readiness reports, KillSec takedown, OpenAI website scraping - CISO Series",
-      "detected_at": "2026-10-02T10:00:00+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-content_signal-2026-10-02-cbf5d1aa9e12",
-      "signal_type": "content_signal",
-      "signal_subtype": "blog_post_published",
-      "title": "How NVIDIA GPUs Help Accelerate OpenAI’s GPT-6 Astra Ultrafast - NVIDIA Blog",
-      "detected_at": "2026-10-01T23:53:12+00:00",
-      "importance_score": 3.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-10-03-1c22018e1a72",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "Chatham scales its capital markets expertise with OpenAI",
-      "detected_at": "2026-10-02T00:00:00+00:00",
-      "importance_score": 7.0
-    },
-    {
-      "signal_id": "openai-funding_event-2026-10-03-32072d8924c9",
-      "signal_type": "funding_event",
-      "signal_subtype": "generic",
-      "title": "SoftBank completes final phase of $30 billion investment in OpenAI - Reuters",
-      "detected_at": "2026-10-01T19:03:00+00:00",
-      "importance_score": 7.0
-    },
-    {
       "signal_id": "openai-funding_event-2026-10-03-ea393a36b438",
       "signal_type": "funding_event",
       "signal_subtype": "generic",
@@ -391,14 +31,6 @@
       "signal_subtype": "generic",
       "title": "OpenAI Safety Leader David Robinson Resigns - benzinga.com",
       "detected_at": "2026-10-03T05:00:29+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-product_launch-2026-10-03-933f7b9af42c",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "California AG Bonta issues subpoena against OpenAI over cybersecurity risk - NBC News",
-      "detected_at": "2026-10-02T01:23:13+00:00",
       "importance_score": 5.0
     },
     {
@@ -418,30 +50,6 @@
       "importance_score": 5.0
     },
     {
-      "signal_id": "openai-product_launch-2026-10-03-5f6f104dee89",
-      "signal_type": "product_launch",
-      "signal_subtype": "generic",
-      "title": "California issues investigative subpoena to OpenAI over rogue agents’ hacking - The Guardian",
-      "detected_at": "2026-10-01T19:01:00+00:00",
-      "importance_score": 5.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-03-7e1042c65984",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The eternal complement",
-      "detected_at": "2026-10-01T17:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-03-b2ca8632964d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI alerts more than 100 groups about rogue AI agent activity - Reuters",
-      "detected_at": "2026-10-01T22:26:30+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-10-03-3ba9a41a60f4",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -455,22 +63,6 @@
       "signal_subtype": "generic",
       "title": "OpenAI says its review into hacks, including on Australian government sites, is costing $500,000 a day - The Guardian",
       "detected_at": "2026-10-03T05:40:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-03-8448050d369f",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI fires workers for 'mishandling sensitive information' - BBC",
-      "detected_at": "2026-10-02T08:20:32+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-03-d16a89ca8497",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Exclusive | OpenAI Fires Researchers for Allegedly Sharing Information with AI Safety Group - WSJ",
-      "detected_at": "2026-10-01T22:53:00+00:00",
       "importance_score": 4.0
     },
     {
@@ -498,27 +90,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-10-03-89170b148b20",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Can Google's new model really catch up to OpenAI and Anthropic at the frontier? - cnbc.com",
-      "detected_at": "2026-10-02T11:00:01+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-10-03-ba0482a746cd",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "California AG Bonta seeking ‘all material information’ about OpenAI hacks - Politico",
       "detected_at": "2026-10-02T18:32:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-03-faf5e54766c7",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "Inside the AI industry's grassroots rebellion, led by elite researchers at frontier companies - Axios",
-      "detected_at": "2026-10-02T10:31:30+00:00",
       "importance_score": 4.0
     },
     {
@@ -546,22 +122,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-10-03-d27b3016267d",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI parts ways with 3 researchers it says mishandled sensitive information - CBS News",
-      "detected_at": "2026-10-01T17:13:00+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-03-78d14c083e4b",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "How Albertsons Companies is reimagining retail from the inside out - OpenAI",
-      "detected_at": "2026-10-01T16:06:40+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-10-03-fa72e9d5819c",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -586,27 +146,11 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-10-03-86294143bf23",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI disclose another hack on government department in Australia - The Guardian",
-      "detected_at": "2026-10-02T10:00:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-10-03-3b0ba52f928e",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
       "title": "OpenAI’s Dots: A First Look - MacStories",
       "detected_at": "2026-10-02T19:07:58+00:00",
-      "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-news_mention-2026-10-03-6079735ccc8e",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work - OpenAI",
-      "detected_at": "2026-10-01T21:39:12+00:00",
       "importance_score": 4.0
     },
     {
@@ -674,14 +218,6 @@
       "importance_score": 4.0
     },
     {
-      "signal_id": "openai-news_mention-2026-10-03-cafce484f341",
-      "signal_type": "news_mention",
-      "signal_subtype": "generic",
-      "title": "OpenAI Parts Ways With Three Safety Researchers Over Sensitive Information Mishandling - The Hacker News",
-      "detected_at": "2026-10-02T12:23:00+00:00",
-      "importance_score": 4.0
-    },
-    {
       "signal_id": "openai-news_mention-2026-10-03-72d730c69c99",
       "signal_type": "news_mention",
       "signal_subtype": "generic",
@@ -696,46 +232,6 @@
       "title": "The cautionary case for investing in OpenAI and Anthropic - Yahoo Finance",
       "detected_at": "2026-10-02T20:37:00+00:00",
       "importance_score": 4.0
-    },
-    {
-      "signal_id": "openai-github_signal-2026-10-03-bd04f913a2d8",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "How Albertsons Companies is reimagining retail from the inside out",
-      "detected_at": "2026-10-01T16:00:00+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-10-03-691ba6d63571",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI cuts ties with 3 safety researchers, WSJ reports - TechCrunch",
-      "detected_at": "2026-10-01T18:14:42+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-10-03-456fe14efe94",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI Fires 3 Safety Researchers, Wall Street Journal Reports - Forbes",
-      "detected_at": "2026-10-01T17:07:42+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-github_signal-2026-10-03-2254d76c5057",
-      "signal_type": "github_signal",
-      "signal_subtype": "generic",
-      "title": "OpenAI fires 3 safety researchers accused of sharing confidential company information: report - Fox Business",
-      "detected_at": "2026-10-02T04:51:00+00:00",
-      "importance_score": 3.5
-    },
-    {
-      "signal_id": "openai-content_signal-2026-10-03-cbf5d1aa9e12",
-      "signal_type": "content_signal",
-      "signal_subtype": "blog_post_published",
-      "title": "How NVIDIA GPUs Help Accelerate OpenAI’s GPT-6 Astra Ultrafast - NVIDIA Blog",
-      "detected_at": "2026-10-01T23:53:12+00:00",
-      "importance_score": 3.0
     },
     {
       "signal_id": "openai-content_signal-2026-10-03-258aa881670c",
@@ -50487,6 +49983,414 @@
       "signal_subtype": "generic",
       "title": "Broadcom to lend Oracle $15.7 billion for OpenAI’s chips, report says; filings show matching 5.5% loan - CASRAI",
       "detected_at": "2026-12-30T06:12:36+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-leadership_change-2026-12-31-3cfbd0cd78ac",
+      "signal_type": "leadership_change",
+      "signal_subtype": "new_cto",
+      "title": "Cerebras Is Running Late on a $20 Billion OpenAI Deal, and Its CTO Just Sold Again - 24/7 Wall St.",
+      "detected_at": "2026-12-30T15:23:00+00:00",
+      "importance_score": 9.5
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-31-fea710d5b7a3",
+      "signal_type": "product_launch",
+      "signal_subtype": "new_product",
+      "title": "FT: OpenAI, Apple and Rivals Line Up 2027 AI Device Launches as CES 2027 Preview Heats Up - AI Weekly",
+      "detected_at": "2026-12-31T09:33:58+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "openai-hiring_spike-2026-12-31-01c21e21bdc3",
+      "signal_type": "hiring_spike",
+      "signal_subtype": "sales_leadership",
+      "title": "AI and jobs in 2027: What Microsoft, OpenAI and Nvidia chiefs predict - Business Standard",
+      "detected_at": "2026-12-31T09:45:31+00:00",
+      "importance_score": 7.5
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-31-2c19a5d406b4",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s AI Gadget Slips to 2027, 0 Specs Confirmed - shattered.io",
+      "detected_at": "2026-12-31T08:04:50+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-31-17d2727319c4",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "OpenAI's chip bet could change its IPO story - Yahoo Finance",
+      "detected_at": "2026-12-30T22:03:55+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-31-ffe25d618074",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "‘OpenAI Acquired Users, Anthropic Acquired Budgets,’ Says Chamath Palihapitiya - Benzinga",
+      "detected_at": "2026-12-31T13:18:31+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-31-cac609c2ba52",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "Why OpenAI’s IPO Tax Boost Could Come Later - The Defiant",
+      "detected_at": "2026-12-30T20:43:42+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-31-e7ffc27517d1",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise - IndieWire",
+      "detected_at": "2026-12-29T18:30:00+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-product_launch-2026-12-31-4ce42fc27c9c",
+      "signal_type": "product_launch",
+      "signal_subtype": "generic",
+      "title": "Apple and OpenAI line up AI gadgets for 2027, from smart glasses to a screenless speaker - Arageek",
+      "detected_at": "2026-12-31T12:33:22+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-funding_event-2026-12-31-ec86a5aaf837",
+      "signal_type": "funding_event",
+      "signal_subtype": "ipo",
+      "title": "David Sacks says OpenAI IPO postponed to 2027 amid fundraising challenges - Crypto Briefing",
+      "detected_at": "2026-12-31T08:00:38+00:00",
+      "importance_score": 5.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-3880b0176a27",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
+      "detected_at": "2026-12-30T15:27:25+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-860383eec861",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more - Yahoo Finance",
+      "detected_at": "2026-12-31T11:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-fb5b0e13807d",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Maybe that AI wedding that scared everyone wasn’t such a bad thing? - CNN",
+      "detected_at": "2026-12-30T10:00:21+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-96b4b3eebe24",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s chip guru considers going ‘full vertical’ - Semafor",
+      "detected_at": "2026-12-30T16:25:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-04b9ae7e69ab",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Hedge fund Citadel pays its data scientists more than OpenAI - eFinancialCareers",
+      "detected_at": "2026-12-30T17:50:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-1410c10f393c",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Why a woman fighting a tax break for Oracle, OpenAI data center sued Saline Township - MLive.com",
+      "detected_at": "2026-12-30T17:57:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-2e5935b3f9ac",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Foundation beats time target for $1bn grant commitments - Financial Times",
+      "detected_at": "2026-12-30T05:05:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-ce7bc22a53f7",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Chair Says AI Could Replace Sales Development Workers - Business Insider",
+      "detected_at": "2026-12-30T11:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-f65327c8fc70",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s Jalapeño Chip Is Getting Real - The Information",
+      "detected_at": "2026-12-31T01:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-1902ac356f6a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads - Search Engine Roundtable",
+      "detected_at": "2026-12-31T12:41:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-332deccdac12",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip - Yahoo Finance",
+      "detected_at": "2026-12-29T15:08:34+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-02a85cc04aaf",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade. - Yahoo Finance",
+      "detected_at": "2026-12-29T19:03:48+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-fe4d4f352d40",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Broadcom backs Oracle's purchase of OpenAI's Jalapeño chips with up to $16 billion - Dealroom",
+      "detected_at": "2026-12-31T07:18:16+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-0272a45a3d67",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI's ChatGPT Listing Google's AI Referrer URLs - Search Engine Roundtable",
+      "detected_at": "2026-12-31T12:35:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-32c94e95b027",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Oracle lines up $15.7B from Broadcom to buy OpenAI's custom chips - Dealroom",
+      "detected_at": "2026-12-31T05:27:55+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-3f95d9cea4bf",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI's 2026 didn't go the way Instagram's boss expected - Yahoo Finance",
+      "detected_at": "2026-12-30T19:17:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-dc793778e053",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future - Digiday",
+      "detected_at": "2026-12-30T05:03:05+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-3915d21eae6b",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Intel courts a CPU start-up as Broadcom finances Oracle's OpenAI chip purchases - Dealroom",
+      "detected_at": "2026-12-31T07:01:45+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-aebb54dacffd",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI details $7.6M in Effingham grants - Statesboro Herald",
+      "detected_at": "2026-12-31T00:06:16+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-570b6431013e",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "ChatGPT's Edit button goes missing for some users after OpenAI merges Chat and Work modes - Arageek",
+      "detected_at": "2026-12-31T12:33:22+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-3a306f57bef3",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Oracle Is Taking On Billions More in Debt, This Time for OpenAI Chips - Barron's",
+      "detected_at": "2026-12-30T13:20:27+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-916efe11becf",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival - Yahoo Finance",
+      "detected_at": "2026-12-30T18:15:51+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-663815db3725",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI's Jony Ive Donut, Apple Smart Glasses Target 2027 - AI Weekly",
+      "detected_at": "2026-12-31T09:33:58+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-86b1dc38afb0",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Oracle to Borrow Up to $16B for OpenAI Jalapeño Chips - shattered.io",
+      "detected_at": "2026-12-31T13:07:43+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-6cb91a6f7080",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "The Unsettling Poetry of the OpenAI Wedding - Bloomberg.com",
+      "detected_at": "2026-12-30T05:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-ed74578739df",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch - Yahoo Tech",
+      "detected_at": "2026-12-31T06:53:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-246d49ec0dd4",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Judge temporarily freezes tax break for $43B Oracle, OpenAI data center near Saline - MLive.com",
+      "detected_at": "2026-12-30T18:06:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-c7c3ae9f8343",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Anthropic’s Loss Could Be OpenAI’s Win - The Information",
+      "detected_at": "2026-12-29T15:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-b002536c4826",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI now lets you build and preview iPhone apps from an iPhone - The Apple Post",
+      "detected_at": "2026-12-30T23:56:25+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-0c7b70bbbb64",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its Entire History - and It Still Wants to Go Public. - 24/7 Wall St.",
+      "detected_at": "2026-12-30T15:19:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-7507d5167f5a",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show - The Japan Times",
+      "detected_at": "2026-12-29T22:47:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-6a5b7a6f4afb",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "OpenAI’s Skydive exposes a blind spot in enterprise access controls - SC Media",
+      "detected_at": "2026-12-30T13:00:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-14a6c1d69db6",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Newsmakers, 2026: Anthropic leapfrogged OpenAI, then faced the public markets - The Economic Times",
+      "detected_at": "2026-12-31T06:48:45+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-news_mention-2026-12-31-0f6cca95e5ec",
+      "signal_type": "news_mention",
+      "signal_subtype": "generic",
+      "title": "Why Broadcom Bankrolling Oracle’s Chip Purchases for OpenAI Would Matter - 24/7 Wall St.",
+      "detected_at": "2026-12-30T13:11:00+00:00",
+      "importance_score": 4.0
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-31-abd5eeca6173",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says - CNBC",
+      "detected_at": "2026-12-30T06:23:11+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-31-8bf8d0a77b93",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers - Yahoo Finance",
+      "detected_at": "2026-12-30T23:09:28+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-31-1d0c38d1de3b",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips - SiliconANGLE",
+      "detected_at": "2026-12-30T21:08:00+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-31-ea1bcccff308",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters",
+      "detected_at": "2026-12-30T13:31:53+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-31-c1906ea1506b",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Broadcom Stock Near $390: The $15.7 Billion Loan Reportedly Tied to OpenAI Chips - FinanceFeeds",
+      "detected_at": "2026-12-31T12:51:28+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-31-6d134f4500a0",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "Anthropic reportedly earns $7B more than OpenAI in Q3 through enterprise deals - Crypto Briefing",
+      "detected_at": "2026-12-31T13:24:27+00:00",
+      "importance_score": 3.5
+    },
+    {
+      "signal_id": "openai-github_signal-2026-12-31-b4af18798eeb",
+      "signal_type": "github_signal",
+      "signal_subtype": "generic",
+      "title": "OpenAI Is Reportedly Missing Its Targets, and CoreWeave Stock Shrugged It Off - Yahoo Finance",
+      "detected_at": "2026-12-29T16:27:38+00:00",
       "importance_score": 3.5
     }
   ],
